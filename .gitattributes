@@ -1,0 +1,31 @@
+# Normalise line endings for the repository.
+* text=auto eol=lf
+
+# Frozen evidence: keep every byte, including CRLF in the CSV files.
+artifacts/** -text
+third_party/** -text
+
+# Source code
+*.py   text diff=python
+*.sh   text eol=lf
+*.md   text
+*.yml  text
+*.yaml text
+*.json text
+
+# Binary assets
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.ttf  binary
+*.otf  binary
+*.woff binary
+*.woff2 binary
+*.zip  binary
+*.nii  binary
+*.nii.gz binary
+*.pt   binary
+
+docs/**   linguist-documentation
+artifacts/** linguist-generated

@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Main test results (250 patients, one fixed point per patient). Failures are counted as Dice, IoU and sensitivity $=0$; precision, HD95 and NSD (2\,mm tolerance) are averaged over definable outputs. The fallback chain was proposed after analysing the results of this same test set.}
+\label{tab:test}
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+Configuration & Dice (95\% CI) & IoU & Sens. & Prec. & Rel.\ vol.\ err. & HD95 (mm) & NSD & Failures (rate) \\
+\midrule
+State 2 & 0.219 (0.192--0.247) & 0.147 & 0.910 & 0.221 & 828.88 & 68.78 & 0.121 & 0 (0.000) \\
+State 3 & 0.881 (0.864--0.896) & 0.804 & 0.876 & 0.911 & 29.76 & 5.97 & 0.859 & 1 (0.004) \\
+State 4 & 0.863 (0.838--0.886) & 0.792 & 0.866 & 0.909 & 26.92 & 5.46 & 0.880 & 7 (0.028) \\
+State 5 & 0.863 (0.837--0.886) & 0.793 & 0.854 & 0.924 & 26.81 & 5.79 & 0.873 & 6 (0.024) \\
+Chain 5$\rightarrow$4$\rightarrow$3 & 0.882 (0.862--0.899) & 0.810 & 0.872 & 0.924 & 26.79 & 5.72 & 0.875 & 1 (0.004) \\
+\bottomrule
+\end{tabular}
+\end{table}

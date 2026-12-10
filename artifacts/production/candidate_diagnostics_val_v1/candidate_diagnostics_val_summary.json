@@ -1,0 +1,1645 @@
+{
+  "candidate_order": [
+    "t1/axial",
+    "t1/coronal",
+    "t1/sagittal",
+    "t1ce/axial",
+    "t1ce/coronal",
+    "t1ce/sagittal",
+    "t2/axial",
+    "t2/coronal",
+    "t2/sagittal",
+    "flair/axial",
+    "flair/coronal",
+    "flair/sagittal"
+  ],
+  "fusion_selection_accuracy_and_regret": {
+    "state4": {
+      "argmax_candidate_accuracy": 0.188,
+      "argmax_candidate_frequency": {
+        "flair/axial": 250
+      },
+      "argmax_candidate_regret_dice_mean": 0.04292900485758685,
+      "argmax_candidate_regret_dice_median": 0.011477012166431766,
+      "fusion_output_regret_dice_mean": 0.024673957126823166,
+      "fusion_output_regret_dice_median": -0.0017275767131251785,
+      "modality_accuracy": 0.816,
+      "modality_regret_dice_mean": 0.0050221587953449285,
+      "n_prompts": 250,
+      "view_accuracy": 0.303,
+      "view_regret_dice_mean": 0.04267799764447403
+    },
+    "state5": {
+      "argmax_candidate_accuracy": 0.184,
+      "argmax_candidate_frequency": {
+        "flair/axial": 249,
+        "flair/coronal": 1
+      },
+      "argmax_candidate_regret_dice_mean": 0.04321729859557323,
+      "argmax_candidate_regret_dice_median": 0.011785305079477781,
+      "fusion_output_regret_dice_mean": 0.019869319761722147,
+      "fusion_output_regret_dice_median": -0.003975366214245379,
+      "modality_accuracy": 0.816,
+      "modality_regret_dice_mean": 0.0050221587953449285,
+      "n_prompts": 250,
+      "view_accuracy": 0.3,
+      "view_regret_dice_mean": 0.04298016847603303
+    }
+  },
+  "kind": "validation_12candidate_diagnostics",
+  "n_patients": 125,
+  "n_prompts": 250,
+  "notes": [
+    "Oracle uses GT only after candidate generation and is diagnostic, not a deployable method.",
+    "Hierarchical Oracle has the same final candidate as flat best-of-12; it decomposes view and modality selection.",
+    "All scores are validation-only and must not alter the locked test method."
+  ],
+  "oracle_best_of_12": {
+    "failure_rate_prompt": 0.0,
+    "n_failure_prompt": 0,
+    "n_patients": 125,
+    "n_prompts": 250,
+    "patient_mean": {
+      "dice": {
+        "mean": 0.8996442955845677,
+        "median": 0.9237245158730198,
+        "n_defined": 125,
+        "n_total": 125
+      },
+      "hd95": {
+        "mean": 3.954752379738107,
+        "median": 2.53224755112299,
+        "n_defined": 125,
+        "n_total": 125
+      },
+      "iou": {
+        "mean": 0.8256497130126137,
+        "median": 0.8582604530722069,
+        "n_defined": 125,
+        "n_total": 125
+      },
+      "nsd": {
+        "mean": 0.8980369339958484,
+        "median": 0.930876793784687,
+        "n_defined": 125,
+        "n_total": 125
+      },
+      "precision": {
+        "mean": 0.8852526502167544,
+        "median": 0.9161214938919737,
+        "n_defined": 125,
+        "n_total": 125
+      },
+      "sensitivity": {
+        "mean": 0.9218623197252367,
+        "median": 0.9443470566629937,
+        "n_defined": 125,
+        "n_total": 125
+      },
+      "volume_rel_err": {
+        "mean": 0.10166799033069096,
+        "median": 0.06569682385594552,
+        "n_defined": 125,
+        "n_total": 125
+      }
+    },
+    "prompt_mean": {
+      "dice": {
+        "mean": 0.8996442955845676,
+        "n_defined": 250,
+        "n_total": 250
+      },
+      "hd95": {
+        "mean": 3.9547523797381072,
+        "n_defined": 250,
+        "n_total": 250
+      },
+      "iou": {
+        "mean": 0.8256497130126138,
+        "n_defined": 250,
+        "n_total": 250
+      },
+      "nsd": {
+        "mean": 0.8980369339958484,
+        "n_defined": 250,
+        "n_total": 250
+      },
+      "precision": {
+        "mean": 0.8852526502167543,
+        "n_defined": 250,
+        "n_total": 250
+      },
+      "sensitivity": {
+        "mean": 0.9218623197252367,
+        "n_defined": 250,
+        "n_total": 250
+      },
+      "volume_rel_err": {
+        "mean": 0.10166799033069095,
+        "n_defined": 250,
+        "n_total": 250
+      }
+    }
+  },
+  "oracle_hierarchical": {
+    "best_view_per_modality": {
+      "flair": {
+        "failure_rate_prompt": 0.0,
+        "n_failure_prompt": 0,
+        "n_patients": 125,
+        "n_prompts": 250,
+        "patient_mean": {
+          "dice": {
+            "mean": 0.8946221367892229,
+            "median": 0.9237245158730198,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "hd95": {
+            "mean": 4.447087036658837,
+            "median": 2.6389584337646843,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "iou": {
+            "mean": 0.8190307588281622,
+            "median": 0.8582604530722069,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "nsd": {
+            "mean": 0.8897381798226286,
+            "median": 0.9271446545089571,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "precision": {
+            "mean": 0.8777567183643268,
+            "median": 0.9120129394963472,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "sensitivity": {
+            "mean": 0.9235037294970352,
+            "median": 0.9452135493372607,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "volume_rel_err": {
+            "mean": 0.12220995930756905,
+            "median": 0.06934664376699586,
+            "n_defined": 125,
+            "n_total": 125
+          }
+        },
+        "prompt_mean": {
+          "dice": {
+            "mean": 0.8946221367892226,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "hd95": {
+            "mean": 4.447087036658837,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "iou": {
+            "mean": 0.8190307588281622,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "nsd": {
+            "mean": 0.8897381798226285,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "precision": {
+            "mean": 0.8777567183643268,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "sensitivity": {
+            "mean": 0.9235037294970352,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "volume_rel_err": {
+            "mean": 0.12220995930756905,
+            "n_defined": 250,
+            "n_total": 250
+          }
+        }
+      },
+      "t1": {
+        "failure_rate_prompt": 0.004,
+        "n_failure_prompt": 1,
+        "n_patients": 125,
+        "n_prompts": 250,
+        "patient_mean": {
+          "dice": {
+            "mean": 0.7729983975852122,
+            "median": 0.8149643329253395,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "hd95": {
+            "mean": 11.442651448668748,
+            "median": 7.385230840398959,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "iou": {
+            "mean": 0.6469853321726472,
+            "median": 0.6881601916633744,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "nsd": {
+            "mean": 0.6538014703819682,
+            "median": 0.6548916481150366,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "precision": {
+            "mean": 0.7823441285324839,
+            "median": 0.823470119735945,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "sensitivity": {
+            "mean": 0.7956682906652673,
+            "median": 0.8302920633846882,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "volume_rel_err": {
+            "mean": 0.27660850186,
+            "median": 0.12080603753541078,
+            "n_defined": 125,
+            "n_total": 125
+          }
+        },
+        "prompt_mean": {
+          "dice": {
+            "mean": 0.7729983975852123,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "hd95": {
+            "mean": 11.438929900764393,
+            "n_defined": 249,
+            "n_total": 250
+          },
+          "iou": {
+            "mean": 0.6469853321726471,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "nsd": {
+            "mean": 0.6538295769535564,
+            "n_defined": 249,
+            "n_total": 250
+          },
+          "precision": {
+            "mean": 0.781996357393108,
+            "n_defined": 249,
+            "n_total": 250
+          },
+          "sensitivity": {
+            "mean": 0.7956682906652672,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "volume_rel_err": {
+            "mean": 0.27660850186,
+            "n_defined": 250,
+            "n_total": 250
+          }
+        }
+      },
+      "t1ce": {
+        "failure_rate_prompt": 0.0,
+        "n_failure_prompt": 0,
+        "n_patients": 125,
+        "n_prompts": 250,
+        "patient_mean": {
+          "dice": {
+            "mean": 0.7885821227762388,
+            "median": 0.8454560677266565,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "hd95": {
+            "mean": 10.422844218049184,
+            "median": 6.512336267909273,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "iou": {
+            "mean": 0.6727494234163102,
+            "median": 0.7325907538156853,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "nsd": {
+            "mean": 0.6975006486733614,
+            "median": 0.7366591406061433,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "precision": {
+            "mean": 0.8143579906907543,
+            "median": 0.860105223783018,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "sensitivity": {
+            "mean": 0.7942490347631089,
+            "median": 0.8426478687080075,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "volume_rel_err": {
+            "mean": 0.22623763591811613,
+            "median": 0.10914149769616757,
+            "n_defined": 125,
+            "n_total": 125
+          }
+        },
+        "prompt_mean": {
+          "dice": {
+            "mean": 0.7885821227762388,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "hd95": {
+            "mean": 10.422844218049184,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "iou": {
+            "mean": 0.6727494234163103,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "nsd": {
+            "mean": 0.6975006486733614,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "precision": {
+            "mean": 0.8143579906907543,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "sensitivity": {
+            "mean": 0.794249034763109,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "volume_rel_err": {
+            "mean": 0.22623763591811616,
+            "n_defined": 250,
+            "n_total": 250
+          }
+        }
+      },
+      "t2": {
+        "failure_rate_prompt": 0.0,
+        "n_failure_prompt": 0,
+        "n_patients": 125,
+        "n_prompts": 250,
+        "patient_mean": {
+          "dice": {
+            "mean": 0.8631153427602873,
+            "median": 0.891036826781868,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "hd95": {
+            "mean": 6.065291249070619,
+            "median": 3.605551275463989,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "iou": {
+            "mean": 0.7739091894121414,
+            "median": 0.8035841908903332,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "nsd": {
+            "mean": 0.8363488374136231,
+            "median": 0.8645362807627158,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "precision": {
+            "mean": 0.860835007528979,
+            "median": 0.8994766763551318,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "sensitivity": {
+            "mean": 0.8820076486445979,
+            "median": 0.9247906024639423,
+            "n_defined": 125,
+            "n_total": 125
+          },
+          "volume_rel_err": {
+            "mean": 0.1413994077883868,
+            "median": 0.08010857659888566,
+            "n_defined": 125,
+            "n_total": 125
+          }
+        },
+        "prompt_mean": {
+          "dice": {
+            "mean": 0.8631153427602873,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "hd95": {
+            "mean": 6.065291249070619,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "iou": {
+            "mean": 0.7739091894121414,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "nsd": {
+            "mean": 0.836348837413623,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "precision": {
+            "mean": 0.8608350075289791,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "sensitivity": {
+            "mean": 0.8820076486445978,
+            "n_defined": 250,
+            "n_total": 250
+          },
+          "volume_rel_err": {
+            "mean": 0.14139940778838686,
+            "n_defined": 250,
+            "n_total": 250
+          }
+        }
+      }
+    },
+    "metrics": {
+      "failure_rate_prompt": 0.0,
+      "n_failure_prompt": 0,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.8996442955845677,
+          "median": 0.9237245158730198,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 3.954752379738107,
+          "median": 2.53224755112299,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.8256497130126137,
+          "median": 0.8582604530722069,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.8980369339958484,
+          "median": 0.930876793784687,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.8852526502167544,
+          "median": 0.9161214938919737,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.9218623197252367,
+          "median": 0.9443470566629937,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.10166799033069096,
+          "median": 0.06569682385594552,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.8996442955845676,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 3.9547523797381072,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.8256497130126138,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.8980369339958484,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.8852526502167543,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.9218623197252367,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.10166799033069095,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "same_as_flat_by_construction": true
+  },
+  "oracle_winner_frequency": {
+    "flair/axial": 47,
+    "flair/coronal": 106,
+    "flair/sagittal": 51,
+    "t1/axial": 1,
+    "t1/sagittal": 1,
+    "t1ce/axial": 2,
+    "t1ce/coronal": 3,
+    "t1ce/sagittal": 2,
+    "t2/axial": 14,
+    "t2/coronal": 10,
+    "t2/sagittal": 13
+  },
+  "protocol": "post-hoc, validation-only, saved candidates and GT; no SAM or fusion inference",
+  "schema_version": 1,
+  "standalone_candidates": {
+    "flair/axial": {
+      "failure_rate_prompt": 0.004,
+      "n_failure_prompt": 1,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.8567152907269807,
+          "median": 0.9041982758681778,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 7.695230052214748,
+          "median": 3.6736043311189652,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.7708764870149662,
+          "median": 0.8251640648572314,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.8397073131780407,
+          "median": 0.8879681717635364,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.8397529196843482,
+          "median": 0.8849638351275397,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.9035744763322364,
+          "median": 0.9477851191251139,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.20888595172156507,
+          "median": 0.09490244881027671,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.8567152907269808,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 7.719178563237423,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.7708764870149664,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.8391668105305455,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.8393621955357385,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.9035744763322362,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.20888595172156507,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "flair/coronal": {
+      "failure_rate_prompt": 0.004,
+      "n_failure_prompt": 1,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.8663693193976995,
+          "median": 0.9143372261083935,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 7.480205076003824,
+          "median": 3.0,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.7855158917866194,
+          "median": 0.8422126016414433,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.857129994801309,
+          "median": 0.9083968005362684,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.8623620857134348,
+          "median": 0.9002873424484961,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.8973225823808987,
+          "median": 0.9497776401469209,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.20533356363797498,
+          "median": 0.08271470625879943,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.8663693193976996,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 7.500408752040855,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.7855158917866194,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.8568476939415725,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.8620672060708701,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.8973225823808987,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.20533356363797503,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "flair/sagittal": {
+      "failure_rate_prompt": 0.0,
+      "n_failure_prompt": 0,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.8727540589652402,
+          "median": 0.8983692754975947,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 6.984028931336384,
+          "median": 3.6736043311189652,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.7861163078202363,
+          "median": 0.8157549337257946,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.849883462201148,
+          "median": 0.8742488990738517,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.8469703728140665,
+          "median": 0.8758087253973137,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.9165612232067345,
+          "median": 0.9502664298401422,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.16999758257602426,
+          "median": 0.11562990417042306,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.8727540589652402,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 6.984028931336384,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.7861163078202362,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.849883462201148,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.8469703728140666,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.9165612232067345,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.16999758257602424,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "t1/axial": {
+      "failure_rate_prompt": 0.008,
+      "n_failure_prompt": 2,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.729449729114089,
+          "median": 0.7794400087893361,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 16.548723956962558,
+          "median": 11.401669916930071,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.5966351205615231,
+          "median": 0.6385921334530198,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.6032439565477126,
+          "median": 0.606183070338794,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.7226997386044683,
+          "median": 0.7738930980887279,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.7799271727618795,
+          "median": 0.8292932937529727,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.3622722114591031,
+          "median": 0.1581958893681807,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.729449729114089,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 16.605558156383363,
+          "n_defined": 248,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.596635120561523,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.6028828588758433,
+          "n_defined": 248,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.721286766200566,
+          "n_defined": 248,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.7799271727618794,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.3622722114591031,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "t1/coronal": {
+      "failure_rate_prompt": 0.008,
+      "n_failure_prompt": 2,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.7075081316148246,
+          "median": 0.7655967989888501,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 23.074524923600556,
+          "median": 17.675906467338947,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.5723295404000015,
+          "median": 0.6202245731080768,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.5763085040784763,
+          "median": 0.5745915782476315,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.692107005217744,
+          "median": 0.7421745253599494,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.7650548661414833,
+          "median": 0.8141842139258494,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.40315779737018365,
+          "median": 0.18657725840215317,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.7075081316148246,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 22.869022515168933,
+          "n_defined": 248,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.5723295404000016,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.5784445041083779,
+          "n_defined": 248,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.6939771803813767,
+          "n_defined": 248,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.7650548661414833,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.40315779737018365,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "t1/sagittal": {
+      "failure_rate_prompt": 0.008,
+      "n_failure_prompt": 2,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.7222128780687352,
+          "median": 0.787525315373753,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 15.921359093662701,
+          "median": 9.092676385936226,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.5914486618468602,
+          "median": 0.6557698761976464,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.597724943727642,
+          "median": 0.6072078041457959,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.7427825925661402,
+          "median": 0.7938242518794686,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.749549086532534,
+          "median": 0.7877360798512575,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.3614177166263847,
+          "median": 0.1767874947734071,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.7222128780687351,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 15.695603058522803,
+          "n_defined": 248,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.5914486618468602,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.5992040650978342,
+          "n_defined": 248,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.7438388832280749,
+          "n_defined": 248,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.7495490865325342,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.3614177166263847,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "t1ce/axial": {
+      "failure_rate_prompt": 0.004,
+      "n_failure_prompt": 1,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.7456019324574118,
+          "median": 0.8150152035105531,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 15.05170506812617,
+          "median": 9.137792484527989,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.6225685826559364,
+          "median": 0.6879213863392737,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.6440030999243049,
+          "median": 0.6859013787006079,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.762004345170993,
+          "median": 0.8149389406526684,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.7718005629961044,
+          "median": 0.8318190018532794,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.31437017016444674,
+          "median": 0.1575194255926035,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.7456019324574118,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 15.10317349017688,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.6225685826559364,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.6428080815565729,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.7612083908655971,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.7718005629961044,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.31437017016444674,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "t1ce/coronal": {
+      "failure_rate_prompt": 0.004,
+      "n_failure_prompt": 1,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.7335212930480828,
+          "median": 0.8019547993765986,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 19.798898027460375,
+          "median": 13.397436129441056,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.6093747280204486,
+          "median": 0.6711171620705467,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.6286567789291132,
+          "median": 0.6530260432811565,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.7573045727094878,
+          "median": 0.8135495550124443,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.7529219953355408,
+          "median": 0.8211722355955036,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.3082029541809575,
+          "median": 0.16108144912643732,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.7335212930480829,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 19.582093892970335,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.6093747280204487,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.6304279215713926,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.760031518114376,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.7529219953355409,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.3082029541809575,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "t1ce/sagittal": {
+      "failure_rate_prompt": 0.0,
+      "n_failure_prompt": 0,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.7414854707614074,
+          "median": 0.8082174749887028,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 15.337665125854516,
+          "median": 9.14801998609365,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.619643528038623,
+          "median": 0.6781682828576479,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.6375272112890233,
+          "median": 0.6705187147951273,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.7869164947301032,
+          "median": 0.8325926167511821,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.7437353467986653,
+          "median": 0.8035042459421692,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.30946221974392774,
+          "median": 0.15794968637172851,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.7414854707614073,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 15.337665125854517,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.6196435280386229,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.6375272112890233,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.7869164947301032,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.7437353467986655,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.3094622197439278,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "t2/axial": {
+      "failure_rate_prompt": 0.004,
+      "n_failure_prompt": 1,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.8212996979777725,
+          "median": 0.8732003812925792,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 11.648786330320231,
+          "median": 5.242092160363644,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.7210215516763603,
+          "median": 0.7749635765785698,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.7761386176304312,
+          "median": 0.8126010613431864,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.8009157854389866,
+          "median": 0.8585581977330661,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.8760170117253753,
+          "median": 0.9221894445174312,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.313448161990975,
+          "median": 0.11228482003129892,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.8212996979777725,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 11.652877256093673,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.7210215516763603,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.7762927097115849,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.8010798196859477,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.8760170117253752,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.313448161990975,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "t2/coronal": {
+      "failure_rate_prompt": 0.004,
+      "n_failure_prompt": 1,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.8297757606688139,
+          "median": 0.8748050322414296,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 11.38346062635657,
+          "median": 5.192582403567252,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.7317790102015629,
+          "median": 0.7774697447703864,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.7856950314914843,
+          "median": 0.8117330208964699,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.8222922114418656,
+          "median": 0.8702151597136911,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.8663467952984596,
+          "median": 0.9155871631298007,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.22532579347027937,
+          "median": 0.11320549402717997,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.8297757606688139,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 11.417129142928284,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.7317790102015628,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.7852349785803281,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.8217925554404034,
+          "n_defined": 249,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.8663467952984595,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.22532579347027937,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    },
+    "t2/sagittal": {
+      "failure_rate_prompt": 0.012,
+      "n_failure_prompt": 3,
+      "n_patients": 125,
+      "n_prompts": 250,
+      "patient_mean": {
+        "dice": {
+          "mean": 0.8236744960221192,
+          "median": 0.878246572513588,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "hd95": {
+          "mean": 8.7681569484673,
+          "median": 4.7912878474779195,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "iou": {
+          "mean": 0.7265327026151073,
+          "median": 0.7829243038761973,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "nsd": {
+          "mean": 0.7961422682232921,
+          "median": 0.82676532038226,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "precision": {
+          "mean": 0.835478117388801,
+          "median": 0.886163283497205,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "sensitivity": {
+          "mean": 0.851516505951108,
+          "median": 0.9071816820726468,
+          "n_defined": 125,
+          "n_total": 125
+        },
+        "volume_rel_err": {
+          "mean": 0.22923101368935966,
+          "median": 0.1072619412907845,
+          "n_defined": 125,
+          "n_total": 125
+        }
+      },
+      "prompt_mean": {
+        "dice": {
+          "mean": 0.8236744960221192,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "hd95": {
+          "mean": 8.840444321352395,
+          "n_defined": 247,
+          "n_total": 250
+        },
+        "iou": {
+          "mean": 0.7265327026151072,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "nsd": {
+          "mean": 0.794846547230784,
+          "n_defined": 247,
+          "n_total": 250
+        },
+        "precision": {
+          "mean": 0.8344072132019783,
+          "n_defined": 247,
+          "n_total": 250
+        },
+        "sensitivity": {
+          "mean": 0.851516505951108,
+          "n_defined": 250,
+          "n_total": 250
+        },
+        "volume_rel_err": {
+          "mean": 0.2292310136893597,
+          "n_defined": 250,
+          "n_total": 250
+        }
+      }
+    }
+  }
+}

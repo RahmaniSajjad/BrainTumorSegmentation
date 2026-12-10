@@ -1,0 +1,44 @@
+{
+  "source_sha256": "02bc156e064a0c98bd05bb8d4f01af6ff0156807d29e36db3924efee9c1347af",
+  "sam21_local_source": {
+    "path": "/workspace/sajjad/sam_bts/env/sam2_repo",
+    "source_tree_sha256": "d93664d763bde7e2115a555baaba58c7f6762ebbbbad220c4d20e7d13e414071",
+    "n_source_files": 103,
+    "git_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4"
+  },
+  "python": "3.10.12",
+  "torch": "2.14.0+cu130",
+  "numpy": "2.2.6",
+  "nibabel": "5.4.2",
+  "scipy": "1.15.3",
+  "cuda": "13.0",
+  "gpu_names": [],
+  "sam21_config": "configs/sam2.1/sam2.1_hiera_b+.yaml",
+  "sam21_base_checkpoint": "/workspace/sajjad/downloads/sam2/sam2.1_hiera_base_plus.pt",
+  "sam21_base_checkpoint_sha256": "a2345aede8715ab1d5d31b4a509fb160c5a4af1970f199d9054ccfb746c004c5",
+  "args": {
+    "kind": "test",
+    "parts": [
+      "runs/metrics/prod_test_state4_part0.json",
+      "runs/metrics/prod_test_state4_part1.json",
+      "runs/metrics/prod_test_state4_part2.json",
+      "runs/metrics/prod_test_state4_part3.json"
+    ],
+    "tag": "prod_test_state4",
+    "selection_lock": "runs/metrics/prod_val_selection_lock.json",
+    "bootstrap": 10000,
+    "compare_with": null,
+    "paired_reference": [],
+    "method_state": "state4"
+  },
+  "records_sha256": "42c921fb978e8075b41b1ac61bb39924d0f4addcfb260ef3147da748acda7f03",
+  "summary_sha256": "691a87fbdfea3a48b89e99495cb907436f622063aec860fd20552841a0701465",
+  "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+  "center_failed_runtime_hotfix": {
+    "hotfix_id": "center_failed_v1",
+    "rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "hotfix_lock_sha256": "ad452338e0b251726ba3c3c797f857f91e128407dd194d25e838f1ce82f8c0d2",
+    "runtime_adapter_sha256": "f3d2e9e9ac4f8715b6f6c827dcffa51abe00308b5db2175036ccef42231327bf",
+    "sitecustomize_sha256": "3880e0cefc70b4ea14e33f61426b9a0cd1c5bf846653a0b1e19dc818b6eeb7b6"
+  }
+}

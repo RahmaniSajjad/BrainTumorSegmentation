@@ -1,0 +1,17 @@
+# Conda environment for the production method (GPU).
+#
+#   conda env create -f environment.yml
+#   conda activate single-point-bts
+#   bash scripts/setup_env.sh
+#
+# The pip section is authoritative; conda is used only for Python itself and
+# the CUDA runtime. See requirements/method.txt for the exact pins.
+name: single-point-bts
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10.12
+  - pip
+  - pip:
+      - -r requirements/method.txt

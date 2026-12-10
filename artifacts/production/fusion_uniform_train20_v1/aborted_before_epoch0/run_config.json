@@ -1,0 +1,20 @@
+{
+  "candidate_root": "/workspace/sajjad/sam_bts/runs/candidates/prod_lora_train",
+  "candidate_root_read_only": true,
+  "device": "cuda:0",
+  "diagnostic_only": true,
+  "epochs": 9,
+  "initialization": "stage1.head and stage2.head weights/biases set to zero; softmax outputs exactly 1/3 and 1/4, effective 1/12",
+  "kind": "uniform_train20_v1",
+  "lam_prompt": 0.1,
+  "lam_smooth": 0.001,
+  "lr": 0.001,
+  "prefetch_workers": 2,
+  "seed": 42,
+  "stability_root": "/workspace/sajjad/sam_bts/runs/production/hotfix_center_failed_v1/bundle/train",
+  "stability_root_read_only": true,
+  "subset_sha256": "09d84a41fa598cca5cfbb2f63e892084c664542b32919ba04de0be4b96d49c0e",
+  "test_used": false,
+  "validation_used": false,
+  "weight_decay": 0.01
+}

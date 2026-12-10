@@ -1,0 +1,19 @@
+{
+  "combined_robustness_schema_version": 1,
+  "purpose": "external shared 50-case Stage-07/08 execution; source tree untouched",
+  "external_files": {
+    "run_combined.py": "e1a3af69808329e6f2b78f8b6bf8c2df279737f75e740f335cbef62a02b1f561",
+    "make_chunks50.py": "5007bb91c9fcacb55e95d123601a80fbc779a09ac4ea01e962e414e5815783d1",
+    "finalize_combined.py": "106b6a964f5cf72392b8f832ef5cd7b71d173c21d22174a3cd43ae8ee8ee194f",
+    "verify_run_lock.py": "445669d068c2be86cd7816295ab13f26df5740993b2701d14ac0f925b3231afd",
+    "run_4gpu.sh": "9ec8a71e55b4178136a5de4fca44957cca7ca71cc37bf6c315310457a6bce100"
+  },
+  "states": [
+    "state3",
+    "state4",
+    "state5"
+  ],
+  "subset": "locked manifest multiprompt_test (50 cases)",
+  "jitter": "central + six physical \u00b12mm prompts",
+  "sensitivity": "10 locked points/case"
+}

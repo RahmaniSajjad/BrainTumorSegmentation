@@ -1,0 +1,173 @@
+{
+ "train": {
+  "n": 876,
+  "wt_mL": {
+   "median": 89.4855,
+   "iqr": [
+    48.253750000000004,
+    137.542
+   ]
+  },
+  "has_et_frac": 0.9771689497716894,
+  "has_ncr_frac": 0.9691780821917808,
+  "multifocal_frac": 0.5821917808219178,
+  "span_gt64_frac": {
+   "axial(k)": 0.5616438356164384,
+   "coronal(j)": 0.7751141552511416,
+   "sagittal(i)": 0.3801369863013699
+  },
+  "span_median": {
+   "axial(k)": 67.0,
+   "coronal(j)": 81.5,
+   "sagittal(i)": 60.0
+  }
+ },
+ "val": {
+  "n": 125,
+  "wt_mL": {
+   "median": 88.075,
+   "iqr": [
+    45.408,
+    130.34
+   ]
+  },
+  "has_et_frac": 0.96,
+  "has_ncr_frac": 0.952,
+  "multifocal_frac": 0.584,
+  "span_gt64_frac": {
+   "axial(k)": 0.528,
+   "coronal(j)": 0.848,
+   "sagittal(i)": 0.416
+  },
+  "span_median": {
+   "axial(k)": 66.0,
+   "coronal(j)": 85.0,
+   "sagittal(i)": 60.0
+  }
+ },
+ "test": {
+  "n": 250,
+  "wt_mL": {
+   "median": 90.2315,
+   "iqr": [
+    49.470749999999995,
+    136.20625
+   ]
+  },
+  "has_et_frac": 0.968,
+  "has_ncr_frac": 0.96,
+  "multifocal_frac": 0.616,
+  "span_gt64_frac": {
+   "axial(k)": 0.572,
+   "coronal(j)": 0.82,
+   "sagittal(i)": 0.368
+  },
+  "span_median": {
+   "axial(k)": 67.5,
+   "coronal(j)": 86.0,
+   "sagittal(i)": 60.0
+  }
+ },
+ "clip64_coverage": {
+  "train": {
+   "n_cases": 876,
+   "n_points": 17520,
+   "target": "26-connected WT component containing the prompt",
+   "clip_definition": "64 slices centered on prompt; identical to build_clip",
+   "by_view": {
+    "axial(k)": {
+     "n_points": 17520,
+     "fully_covered_frac": 0.23133561643835615,
+     "not_fully_covered_frac": 0.7686643835616438,
+     "covered_voxel_frac": {
+      "mean": 0.9124405016547272,
+      "median": 0.9636255202449571,
+      "iqr": [
+       0.8696288115665981,
+       0.9996434993805625
+      ],
+      "min": 0.21567327792790497
+     }
+    },
+    "coronal(j)": {
+     "n_points": 17520,
+     "fully_covered_frac": 0.14018264840182648,
+     "not_fully_covered_frac": 0.8598173515981735,
+     "covered_voxel_frac": {
+      "mean": 0.8417268346679863,
+      "median": 0.8839220498731273,
+      "iqr": [
+       0.7546239257600436,
+       0.9804373877737946
+      ],
+      "min": 0.10258998914940794
+     }
+    },
+    "sagittal(i)": {
+     "n_points": 17520,
+     "fully_covered_frac": 0.3299086757990868,
+     "not_fully_covered_frac": 0.6700913242009132,
+     "covered_voxel_frac": {
+      "mean": 0.9410947484735954,
+      "median": 0.9906657000077678,
+      "iqr": [
+       0.9251517386190369,
+       1.0
+      ],
+      "min": 0.13659245546515972
+     }
+    }
+   }
+  },
+  "val": {
+   "n_cases": 125,
+   "n_points": 250,
+   "target": "26-connected WT component containing the prompt",
+   "clip_definition": "64 slices centered on prompt; identical to build_clip",
+   "by_view": {
+    "axial(k)": {
+     "n_points": 250,
+     "fully_covered_frac": 0.176,
+     "not_fully_covered_frac": 0.824,
+     "covered_voxel_frac": {
+      "mean": 0.9035290913338698,
+      "median": 0.9556741829988403,
+      "iqr": [
+       0.8614840145818803,
+       0.9958783025204719
+      ],
+      "min": 0.3393118628575692
+     }
+    },
+    "coronal(j)": {
+     "n_points": 250,
+     "fully_covered_frac": 0.108,
+     "not_fully_covered_frac": 0.892,
+     "covered_voxel_frac": {
+      "mean": 0.8265632767164213,
+      "median": 0.8686631597965995,
+      "iqr": [
+       0.7207347005508973,
+       0.9555230271234794
+      ],
+      "min": 0.3270959162187621
+     }
+    },
+    "sagittal(i)": {
+     "n_points": 250,
+     "fully_covered_frac": 0.336,
+     "not_fully_covered_frac": 0.664,
+     "covered_voxel_frac": {
+      "mean": 0.9519063564489831,
+      "median": 0.9914051545741194,
+      "iqr": [
+       0.9284313868470164,
+       1.0
+      ],
+      "min": 0.45263195614003654
+     }
+    }
+   }
+  }
+ }
+}

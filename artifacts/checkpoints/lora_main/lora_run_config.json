@@ -1,0 +1,39 @@
+{
+  "source_sha256": "1cd93ade7d75d7c42d90a5ef898a26e6dea9dba5f059f3cf03d4b8e13b526845",
+  "sam21_local_source": {
+    "path": "/workspace/sajjad/sam_bts/env/sam2_repo",
+    "source_tree_sha256": "d93664d763bde7e2115a555baaba58c7f6762ebbbbad220c4d20e7d13e414071",
+    "n_source_files": 103,
+    "git_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4"
+  },
+  "python": "3.10.12",
+  "torch": "2.14.0+cu130",
+  "numpy": "2.2.6",
+  "nibabel": "5.4.2",
+  "scipy": "1.15.3",
+  "cuda": "13.0",
+  "gpu_names": [],
+  "sam21_config": "configs/sam2.1/sam2.1_hiera_b+.yaml",
+  "sam21_base_checkpoint": "/workspace/sajjad/downloads/sam2/sam2.1_hiera_base_plus.pt",
+  "sam21_base_checkpoint_sha256": "a2345aede8715ab1d5d31b4a509fb160c5a4af1970f199d9054ccfb746c004c5",
+  "args": {
+    "device": "cuda:1",
+    "epochs": 12,
+    "patience": 2,
+    "lambda_dice": 1.0,
+    "lambda_bce": 1.0,
+    "lora_lr": 0.0001,
+    "full_lr": 1e-05,
+    "wd": 0.01,
+    "bptt_chunk_slices": 4,
+    "eval_cases": null,
+    "train_limit": null,
+    "out_dir": "runs/checkpoints/lora_main",
+    "resume": false
+  },
+  "manifest": "manifest_v1.json",
+  "points": "points_train.json",
+  "seed": 42,
+  "loss": "weighted_soft_dice_plus_bce",
+  "world_size": 4
+}

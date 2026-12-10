@@ -1,0 +1,1102 @@
+[
+  {
+    "case_id": "BraTS2021_00035",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      45346.0,
+      0.0,
+      31939.0,
+      45081.0,
+      0.0,
+      36889.0
+    ],
+    "point_index": 10,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "6056871cbe0fb57a4305d119870dc1942f74f3272c0b2413bce9c08943ebbfda",
+    "sha256_before": "fee5a529baf502a8d2abab90f8bc62f8fdb5233a8dbcc3f64dc267e143f050bc"
+  },
+  {
+    "case_id": "BraTS2021_00090",
+    "center_failed": true,
+    "modality": "flair",
+    "old_relative_volume_changes": [
+      0.0,
+      0.0,
+      98488.0,
+      102497.0,
+      0.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "sha256_after": "67714ae292f4d7a5c46730f2e1b29f25514d8bb0593d1875636acb1ee4288f5e",
+    "sha256_before": "00c6af18ecb29e2b339c8055b383a7370bfa4fc9e0714c20a861411ba0c7fa7e"
+  },
+  {
+    "case_id": "BraTS2021_00104",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      106091.0,
+      86172.0,
+      0.0,
+      89528.0,
+      0.0,
+      85622.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "0499d8178de123580af480abb5e9f8955aae24f3da160d6b7387712de6fde318",
+    "sha256_before": "4779d5e573a84196b8ac6c2bcbf0e23237c3f7b7eceba49ee47f337744cb7133"
+  },
+  {
+    "case_id": "BraTS2021_00111",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      150999.0,
+      0.0,
+      0.0,
+      151107.0,
+      0.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "sha256_after": "d8a1e062194bd5ba9aa6d86d65cb99e6845c96a87d2d2fa3a0bbafbb9eb4b081",
+    "sha256_before": "78e1b18b8e6fbb7b3e8809fec2059e1ed548b111549a2e2b0ccc6009888dc26f"
+  },
+  {
+    "case_id": "BraTS2021_00111",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      142615.0,
+      0.0,
+      0.0,
+      142846.0,
+      0.0,
+      144399.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "d8a1e062194bd5ba9aa6d86d65cb99e6845c96a87d2d2fa3a0bbafbb9eb4b081",
+    "sha256_before": "78e1b18b8e6fbb7b3e8809fec2059e1ed548b111549a2e2b0ccc6009888dc26f"
+  },
+  {
+    "case_id": "BraTS2021_00111",
+    "center_failed": true,
+    "modality": "flair",
+    "old_relative_volume_changes": [
+      149849.0,
+      155129.0,
+      0.0,
+      150041.0,
+      0.0,
+      151106.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "d8a1e062194bd5ba9aa6d86d65cb99e6845c96a87d2d2fa3a0bbafbb9eb4b081",
+    "sha256_before": "78e1b18b8e6fbb7b3e8809fec2059e1ed548b111549a2e2b0ccc6009888dc26f"
+  },
+  {
+    "case_id": "BraTS2021_00126",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      0.0,
+      174830.0,
+      173481.0,
+      184759.0,
+      0.0,
+      171190.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "f0a650b0bf86918f89d4fc1ad5909a820908398142040a696b7c7c97a43d8851",
+    "sha256_before": "90dd1d4a6f0571cddc877599b8c8aa75acb39dc60412ed3f2a19a39289b85ca1"
+  },
+  {
+    "case_id": "BraTS2021_00127",
+    "center_failed": true,
+    "modality": "t1ce",
+    "old_relative_volume_changes": [
+      112499.0,
+      117033.0,
+      0.0,
+      115183.0,
+      112953.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "sha256_after": "752b63e5a11f6d2eb97b36cf99c8838b1f3b5faaffe50a6930e7be32e1efb4bf",
+    "sha256_before": "c8c85f7d11dfbd995ede4c75b83eeba5955dd045d173ee56650d3260296ea6bf"
+  },
+  {
+    "case_id": "BraTS2021_00127",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      110480.0,
+      116978.0,
+      0.0,
+      111433.0,
+      112697.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "sha256_after": "752b63e5a11f6d2eb97b36cf99c8838b1f3b5faaffe50a6930e7be32e1efb4bf",
+    "sha256_before": "c8c85f7d11dfbd995ede4c75b83eeba5955dd045d173ee56650d3260296ea6bf"
+  },
+  {
+    "case_id": "BraTS2021_00134",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      132900.0,
+      143690.0,
+      133418.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "point_index": 10,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sha256_after": "c7fbae27fd003035a7162964190a830995ea4ce40bda1b9c3b12a982371f0889",
+    "sha256_before": "b4795af66fde671ed4dbdfbd060146ff0be9bf8c8d5e22c8e0aabee6b982acae"
+  },
+  {
+    "case_id": "BraTS2021_00134",
+    "center_failed": true,
+    "modality": "t1ce",
+    "old_relative_volume_changes": [
+      134900.0,
+      152251.0,
+      136336.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "point_index": 10,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sha256_after": "c7fbae27fd003035a7162964190a830995ea4ce40bda1b9c3b12a982371f0889",
+    "sha256_before": "b4795af66fde671ed4dbdfbd060146ff0be9bf8c8d5e22c8e0aabee6b982acae"
+  },
+  {
+    "case_id": "BraTS2021_00138",
+    "center_failed": true,
+    "modality": "t1ce",
+    "old_relative_volume_changes": [
+      139302.0,
+      162249.0,
+      161939.0,
+      141937.0,
+      0.0,
+      135098.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "8314fac1b1a88a406eeee8acc6178d5b20fd4e16aa14cb0c30c974a3d19e2a42",
+    "sha256_before": "c826ed1dfc90c80d6c5e004c571d07ad712f60852c84787157139dcb081e1457"
+  },
+  {
+    "case_id": "BraTS2021_00152",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      46881.0,
+      52648.0,
+      54045.0,
+      43401.0,
+      51130.0,
+      42577.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "7f8a0b7bab2153a8c7cd39d55e998d6b68433e8e6583a13575f2d819a8318195",
+    "sha256_before": "5fbe4960cafcbae750b0509a0419385e556988a033de79d7cdf99dcba01a7f24"
+  },
+  {
+    "case_id": "BraTS2021_00170",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      19782.0,
+      21772.0,
+      0.0,
+      21365.0,
+      21008.0,
+      22365.0
+    ],
+    "point_index": 10,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "9c4e4a8f7f3c3b213b821b0e5c4078331c48c433fb9f7765fc0c522e1d2ac271",
+    "sha256_before": "8c7963f283cad1d4f815861ffb32384390df0522ffc21c6cd4185fc809b6f511"
+  },
+  {
+    "case_id": "BraTS2021_00239",
+    "center_failed": true,
+    "modality": "t1ce",
+    "old_relative_volume_changes": [
+      59342.0,
+      76962.0,
+      0.0,
+      0.0,
+      0.0,
+      59127.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "740b190b609c18fe6170a67516292862851f4d0a739e7866a8a81616cae9d13c",
+    "sha256_before": "f2321282b7e54cc26539eb0c42fbfac46656d2710d6a66e621edcdb1598735ce"
+  },
+  {
+    "case_id": "BraTS2021_00538",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      142460.0,
+      0.0,
+      142125.0,
+      0.0,
+      145668.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "sha256_after": "cc3bd8d4d423f62a6fcec98ad14258d5c35f5084ae8d7b27ff203f31ac6348cf",
+    "sha256_before": "cc58564f67bc75bec9b3e461c14ed2e8b347670aa62c2536a54cbabd3868284b"
+  },
+  {
+    "case_id": "BraTS2021_00679",
+    "center_failed": true,
+    "modality": "t1ce",
+    "old_relative_volume_changes": [
+      0.0,
+      0.0,
+      0.0,
+      185877.0,
+      0.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "sha256_after": "70a8ac42c7db242aa82ff5ba35f7238c496235329a1eff667f24c75e23dcf3e7",
+    "sha256_before": "5fd541f27f5ea912dc972dfd930cffd34e72cdaaec6431842ff3e1a2d6e2f09f"
+  },
+  {
+    "case_id": "BraTS2021_00679",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      183079.0,
+      0.0,
+      0.0,
+      180649.0,
+      0.0,
+      181401.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "70a8ac42c7db242aa82ff5ba35f7238c496235329a1eff667f24c75e23dcf3e7",
+    "sha256_before": "5fd541f27f5ea912dc972dfd930cffd34e72cdaaec6431842ff3e1a2d6e2f09f"
+  },
+  {
+    "case_id": "BraTS2021_00679",
+    "center_failed": true,
+    "modality": "flair",
+    "old_relative_volume_changes": [
+      0.0,
+      0.0,
+      0.0,
+      205864.0,
+      0.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "sha256_after": "70a8ac42c7db242aa82ff5ba35f7238c496235329a1eff667f24c75e23dcf3e7",
+    "sha256_before": "5fd541f27f5ea912dc972dfd930cffd34e72cdaaec6431842ff3e1a2d6e2f09f"
+  },
+  {
+    "case_id": "BraTS2021_00753",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      60422.0,
+      0.0,
+      60050.0,
+      61748.0,
+      0.0,
+      77606.0
+    ],
+    "point_index": 10,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "d1d51de20d5043097cd56c47d00674f863a040fab9755098d9f75ccd63b0a84a",
+    "sha256_before": "0e6d3750f973b886c591c09abd4697c1aa2a534a56f7c771c413b659e4d096f0"
+  },
+  {
+    "case_id": "BraTS2021_01053",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      166066.0,
+      171626.0,
+      171447.0,
+      162239.0,
+      162377.0,
+      168123.0
+    ],
+    "point_index": 10,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "fcf3b9f1c3bcb6197121c981eb1a8e179bd31756763e7eec0690db929fb2b924",
+    "sha256_before": "924f4b432045e6d304a4cfb680911f68b2c91266185a14724ab52f12e8682c4b"
+  },
+  {
+    "case_id": "BraTS2021_01125",
+    "center_failed": true,
+    "modality": "flair",
+    "old_relative_volume_changes": [
+      168371.0,
+      0.0,
+      167504.0,
+      0.0,
+      167106.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "sha256_after": "5f1d9b93f4cabd9b8a0639ad381fa8ddc95d3279f2120d4738fe301f37c95dcb",
+    "sha256_before": "c0e63d2405cef3605ff3c09fe86b89e228ec4423952882bf1007835959a83d9f"
+  },
+  {
+    "case_id": "BraTS2021_01139",
+    "center_failed": true,
+    "modality": "t1ce",
+    "old_relative_volume_changes": [
+      211442.0,
+      205300.0,
+      206439.0,
+      184614.0,
+      196623.0,
+      147544.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "f0410e274b67d3f4be7286ef51447af1630c3611a730654175d6f9111b315ce7",
+    "sha256_before": "65cc44dab098ffb5e881a8ed7d7144594e06a8f2e445aa5e8c17b65411b652e8"
+  },
+  {
+    "case_id": "BraTS2021_01143",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      175416.0,
+      188168.0,
+      175938.0,
+      182347.0,
+      0.0,
+      179131.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "0da14cace1df0a140d05aea798e8c3cb682526351838f7188d733abb9fa4b782",
+    "sha256_before": "a5977133bb546e7f3cd7f2389961a9d09cd98f5418e385b2ab76067eac8b505b"
+  },
+  {
+    "case_id": "BraTS2021_01154",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      26143.0,
+      27835.0,
+      27327.0,
+      26048.0,
+      23995.0,
+      13620.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "55cbc71ba8948642a20001d45f943c78127d8d1500175f4d25647719eb12d1fe",
+    "sha256_before": "09a5da13783cf70626af207c9fd35f3a4ce098c202c8a248ddfd1d6097d8772e"
+  },
+  {
+    "case_id": "BraTS2021_01285",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      0.0,
+      105182.0,
+      116339.0,
+      104736.0,
+      109113.0,
+      113277.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "2188d7df25e60c6ef7dd1aab21e0a5d44a79d24bd643c8b8efe3eb9f1878c756",
+    "sha256_before": "951a546bc25ec230b3b8884b7c6358f78dec3c46d34f3b4c5796066e453ed54a"
+  },
+  {
+    "case_id": "BraTS2021_01333",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      0.0,
+      115661.0,
+      113706.0,
+      117198.0,
+      118230.0,
+      117291.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "1a6fd865dec542f4565d09a3340e33ed35216e21818670ab548f7f25a1a31ea8",
+    "sha256_before": "32f9d332021b78745838308b5d92d323a6c0662a1b22ade9fe949c9c000badfa"
+  },
+  {
+    "case_id": "BraTS2021_01364",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      54630.0,
+      59603.0,
+      55561.0,
+      61869.0,
+      53631.0,
+      50704.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "03469ec081b8479f8d5197ef6dee8857e54b96bf46a1d175e51f73014e778c8d",
+    "sha256_before": "b03aa2603aa3a19b35f3ae2f7871576b1c89381128e066845322654185430c82"
+  },
+  {
+    "case_id": "BraTS2021_01371",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      203073.0,
+      197200.0,
+      198182.0,
+      0.0,
+      0.0,
+      199132.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "1e568b25155550d68b67ad6cc86295a633e8528924d1b0973ee98b6a136d9ea2",
+    "sha256_before": "a11f9a12ea46116a9444eb0dfcfc941ca7ef2309d8c29db8fa6b0d79cda1f2f4"
+  },
+  {
+    "case_id": "BraTS2021_01421",
+    "center_failed": true,
+    "modality": "flair",
+    "old_relative_volume_changes": [
+      144031.0,
+      0.0,
+      142099.0,
+      147498.0,
+      0.0,
+      142041.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "35b6dfd29f84b9989e072ec84096b244c34127558455b59dc8cad5972c1a99b9",
+    "sha256_before": "b30374a6e95de137fe7226716df30ea2e216d5300d472c28bedc896bbc23c11f"
+  },
+  {
+    "case_id": "BraTS2021_01429",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      2590.0,
+      2782.0,
+      1898.0,
+      18336.0,
+      13940.0,
+      8892.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "ebeecd86bb4ec94d8fa8081120038a043e585e27b6984132f85bf5e05facfff4",
+    "sha256_before": "cb01bef735a23777893416b18408fe9ba9ca4d0e3b85a6b55c25685483ef819f"
+  },
+  {
+    "case_id": "BraTS2021_01469",
+    "center_failed": true,
+    "modality": "t1ce",
+    "old_relative_volume_changes": [
+      74685.0,
+      37031.0,
+      36236.0,
+      76649.0,
+      62531.0,
+      44232.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "ff05aa9ea7ac133659ed901864ed3fb15413941a389ccd69b16dfc7dc34e97b6",
+    "sha256_before": "7796563ec22f3cfb5affca71f451161690cd26327da694c5c709287b5e18d07a"
+  },
+  {
+    "case_id": "BraTS2021_01512",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      0.0,
+      142405.0,
+      0.0,
+      143831.0,
+      144173.0,
+      148195.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "a1be589e306e43e7be1538a42ee612a88e7d5035b04c50943814e3a729293ae4",
+    "sha256_before": "1e0bfbff1e757e8dd119595e728b5e23973bdd1211ce179841a784fb12d4b1f8"
+  },
+  {
+    "case_id": "BraTS2021_01512",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      0.0,
+      132783.0,
+      0.0,
+      133359.0,
+      133811.0,
+      136231.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "a1be589e306e43e7be1538a42ee612a88e7d5035b04c50943814e3a729293ae4",
+    "sha256_before": "1e0bfbff1e757e8dd119595e728b5e23973bdd1211ce179841a784fb12d4b1f8"
+  },
+  {
+    "case_id": "BraTS2021_01512",
+    "center_failed": true,
+    "modality": "flair",
+    "old_relative_volume_changes": [
+      129644.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      128370.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "a1be589e306e43e7be1538a42ee612a88e7d5035b04c50943814e3a729293ae4",
+    "sha256_before": "1e0bfbff1e757e8dd119595e728b5e23973bdd1211ce179841a784fb12d4b1f8"
+  },
+  {
+    "case_id": "BraTS2021_01551",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      21004.0,
+      21367.0,
+      0.0,
+      0.0,
+      0.0,
+      21444.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "11974e064ad3c819568cca1f9ca32f007e23844fff0564dfe3abc62d6854bfbd",
+    "sha256_before": "37b203342a4f862206f539485664fb1cd3178962cc81e999fac2724e089361a0"
+  },
+  {
+    "case_id": "BraTS2021_01561",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      62970.0,
+      74228.0,
+      69730.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sha256_after": "f7e31ec565308893963a53881dddbe84e806a6c10a9745ebc516a3e6e0ebf305",
+    "sha256_before": "d7f475dd691fd751aca11440b8db08fdeed38ba53558c1bb8d31ea00ad8d5daf"
+  },
+  {
+    "case_id": "BraTS2021_01606",
+    "center_failed": true,
+    "modality": "flair",
+    "old_relative_volume_changes": [
+      54148.0,
+      0.0,
+      55356.0,
+      0.0,
+      79159.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "sha256_after": "a785e917f569724ce46184487347af353da3fcc1d47eeb2f1c26617125b54592",
+    "sha256_before": "e59e87e197d199a6a0a191638afa0d70b58a5f79600f79e82cb38fb55b4ad5c1"
+  },
+  {
+    "case_id": "BraTS2021_01615",
+    "center_failed": true,
+    "modality": "t1ce",
+    "old_relative_volume_changes": [
+      10383.0,
+      27887.0,
+      10949.0,
+      0.0,
+      10327.0,
+      15460.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "57e98aba36e7c488fee9f8038bc978b4e9f8642c5a63cc7c8362a3d03123473f",
+    "sha256_before": "b35be6769d24ffda76d444b0b4cd744c8c261a973c8ac280e52294321f2acc4b"
+  },
+  {
+    "case_id": "BraTS2021_00410",
+    "center_failed": true,
+    "modality": "t2",
+    "old_relative_volume_changes": [
+      53104.0,
+      0.0,
+      59115.0,
+      54300.0,
+      53768.0,
+      52617.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sha256_after": "acb4184290a8fdf5caaf6640622c1198e56298d5dbc0aa463e343f9295fa1b06",
+    "sha256_before": "91bc27bc28f93245c087061f56a9b92d6670cdabac347c9c47a6e41d7bd5397a"
+  },
+  {
+    "case_id": "BraTS2021_01029",
+    "center_failed": true,
+    "modality": "flair",
+    "old_relative_volume_changes": [
+      164358.0,
+      0.0,
+      0.0,
+      0.0,
+      158607.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "sha256_after": "1241f915fc75081a635d49827ee717eaeb18cefd98a93120963a713a3f6e00b3",
+    "sha256_before": "d407293d6938892476b8830339246e22ac60bde8c7c5c1ea4ff12242fb8657bc"
+  },
+  {
+    "case_id": "BraTS2021_01281",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      153536.0,
+      0.0,
+      0.0,
+      150991.0,
+      0.0,
+      152012.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "sha256_after": "1e5322a95ba441a197c03c8dc91c5fc1b40c1648935c94a876536fdcd88bd5e2",
+    "sha256_before": "cf06ae1553e49ca4fa05e1739f10e45305f7fd956cf5086a837fbe399ac73f98"
+  },
+  {
+    "case_id": "BraTS2021_01652",
+    "center_failed": true,
+    "modality": "t1",
+    "old_relative_volume_changes": [
+      96472.0,
+      0.0,
+      94006.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sha256_after": "8d9cb406b82e2e4cf2b8a0939d60fe1d3aaaf6b598fe72839571cfaf6ed33f33",
+    "sha256_before": "636379fc8bf18248bd730a36f9814cc6827552502ec76f25e19fea943d365e22"
+  },
+  {
+    "case_id": "BraTS2021_01652",
+    "center_failed": true,
+    "modality": "t1ce",
+    "old_relative_volume_changes": [
+      108461.0,
+      0.0,
+      108211.0,
+      0.0,
+      110227.0,
+      0.0
+    ],
+    "point_index": 0,
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "repaired_relative_volume_changes": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "sha256_after": "8d9cb406b82e2e4cf2b8a0939d60fe1d3aaaf6b598fe72839571cfaf6ed33f33",
+    "sha256_before": "636379fc8bf18248bd730a36f9814cc6827552502ec76f25e19fea943d365e22"
+  }
+]

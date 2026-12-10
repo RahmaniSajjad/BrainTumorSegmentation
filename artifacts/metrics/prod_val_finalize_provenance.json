@@ -1,0 +1,45 @@
+{
+  "source_sha256": "edbed53d2fe18494f2e509fca05e878a89363dd2320043122836d5fbe1efd036",
+  "sam21_local_source": {
+    "path": "/workspace/sajjad/sam_bts/env/sam2_repo",
+    "source_tree_sha256": "d93664d763bde7e2115a555baaba58c7f6762ebbbbad220c4d20e7d13e414071",
+    "n_source_files": 103,
+    "git_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4"
+  },
+  "python": "3.10.12",
+  "torch": "2.14.0+cu130",
+  "numpy": "2.2.6",
+  "nibabel": "5.4.2",
+  "scipy": "1.15.3",
+  "cuda": "13.0",
+  "gpu_names": [],
+  "sam21_config": "configs/sam2.1/sam2.1_hiera_b+.yaml",
+  "sam21_base_checkpoint": "/workspace/sajjad/downloads/sam2/sam2.1_hiera_base_plus.pt",
+  "sam21_base_checkpoint_sha256": "a2345aede8715ab1d5d31b4a509fb160c5a4af1970f199d9054ccfb746c004c5",
+  "args": {
+    "finalize": true,
+    "device": null,
+    "cases": null,
+    "parts": [
+      "runs/metrics/prod_val_part0.json",
+      "runs/metrics/prod_val_part1.json",
+      "runs/metrics/prod_val_part2.json",
+      "runs/metrics/prod_val_part3.json"
+    ],
+    "tag": "prod_val",
+    "lora_ckpt": "runs/checkpoints/lora_main/lora_best.pt",
+    "fusion_basic_ckpt": "runs/checkpoints/fusion_basic_main/fusion_final.pt",
+    "fusion_full_ckpt": "runs/checkpoints/fusion_full_main/fusion_final.pt",
+    "frozen_results": [
+      "runs/metrics/prod_frozen_val_part0_val.json",
+      "runs/metrics/prod_frozen_val_part1_val.json",
+      "runs/metrics/prod_frozen_val_part2_val.json",
+      "runs/metrics/prod_frozen_val_part3_val.json"
+    ],
+    "lora_candidates": "/workspace/sajjad/sam_bts/runs/candidates/lora_val",
+    "stability_root": "/workspace/sajjad/sam_bts/runs/candidates/lora_val_stab",
+    "bootstrap": 10000
+  },
+  "validation_schema_version": 2,
+  "selection_lock_sha256": "892de7dcb94312520f4682d34dcc372e01df529d9cdc4317a7d2aec5c9b73ac7"
+}

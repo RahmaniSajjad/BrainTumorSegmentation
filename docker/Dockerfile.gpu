@@ -1,0 +1,43 @@
+# GPU image for the full pipeline.
+#
+#   docker build -f docker/Dockerfile.gpu -t single-point-bts:gpu .
+#   docker run --gpus all -it --rm \
+#       -v /data/brats2021:/repo/data/brats2021 \
+#       -v /data/checkpoints:/repo/checkpoints \
+#       single-point-bts:gpu bash
+#
+# The base tag may need to change with the driver; override with
+#   --build-arg CUDA_IMAGE=nvidia/cuda:13.0.0-cudnn-devel-ubuntu22.04
+ARG CUDA_IMAGE=nvidia/cuda:13.0.1-cudnn-devel-ubuntu22.04
+FROM ${CUDA_IMAGE}
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        python3.10 \
+        python3.10-venv \
+        python3-pip \
+        git \
+        curl \
+        ca-certificates \
+        libgl1 \
+        libglib2.0-0 \
+        make \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /repo
+COPY requirements/ /repo/requirements/
+RUN python3.10 -m venv /opt/venv \
+    && /opt/venv/bin/pip install --upgrade pip \
+    && /opt/venv/bin/pip install -r /repo/requirements/method.txt
+ENV PATH=/opt/venv/bin:${PATH} \
+    PIP=/opt/venv/bin/pip
+
+COPY . /repo
+
+# Install the pinned SAM 2.1 source; the checkpoint is mounted, not baked in.
+RUN bash scripts/setup_env.sh
+
+CMD ["bash"]

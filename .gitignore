@@ -1,0 +1,69 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+ipython_profile/
+
+# ---------------------------------------------------------------------------
+# Local environment (large, path-dependent). Rebuild with scripts/setup_env.sh.
+# ---------------------------------------------------------------------------
+/env/
+/checkpoints/
+/data/
+/runs/
+/downloads/
+/private/
+/.local/
+
+# ---------------------------------------------------------------------------
+# Model weights and medical volumes — never commit.
+# Checkpoints are not stored in Git (see artifacts/checkpoints/README.md).
+# ---------------------------------------------------------------------------
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+*.mha
+*.mhd
+
+# ---------------------------------------------------------------------------
+# PHI — MUST NOT be committed.
+#
+# The private clinical case is identifiable. Film photographs, marker overlays,
+# DICOM files and any rendering that contains the private MRI are kept out of
+# version control.
+# ---------------------------------------------------------------------------
+private_preprocessing/private_data/
+private_preprocessing/**/derivatives/click/
+private_preprocessing/**/derivatives/markers/
+private_preprocessing/**/derivatives/qc/markers/
+private_preprocessing/**/derivatives/nifti/
+private_preprocessing/**/derivatives/preproc/
+private_preprocessing/**/data/
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/

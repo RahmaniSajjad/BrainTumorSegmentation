@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Prompt-location and prompt-shift analyses on 50 test patients. Ten-point rows are patient-level means over 500 prompts; shift rows are means over 300 shifted prompts ($\pm2$\,mm along each axis).}
+\label{tab:stability}
+\small
+\begin{tabular}{llcccccc}
+\toprule
+Analysis & State & Dice & IoU & HD95 (mm) & NSD & Rel.\ vol.\ err. & Failure rate \\
+\midrule
+Ten points & State 3 & 0.871 & 0.786 & 5.51 & 0.840 & 0.139 & 0.002 \\
+ & State 4 & 0.870 & 0.793 & 4.47 & 0.875 & 0.135 & 0.016 \\
+ & State 5 & 0.867 & 0.792 & 4.61 & 0.875 & 0.132 & 0.020 \\
+\midrule
+$\pm2$\,mm shift & State 3 & 0.856 & 0.771 & 5.68 & 0.836 & 0.152 & 0.013 \\
+ & State 4 & 0.846 & 0.767 & 4.95 & 0.862 & 0.159 & 0.030 \\
+ & State 5 & 0.854 & 0.776 & 5.13 & 0.863 & 0.145 & 0.023 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,2720 @@
+{
+  "schema_version": 1,
+  "kind": "stage06_all_failure_audit",
+  "input_records_sha256": {
+    "state2": "af460f68f80965ac947c8e4baf868236c6f3837575bb4525e829a8b39ba917b4",
+    "state3": "1361d900e112bafa36e9c7294c792f2cb5bfbbb5f9d8f6da3a099f4f16b7aeef",
+    "state4": "42c921fb978e8075b41b1ac61bb39924d0f4addcfb260ef3147da748acda7f03",
+    "state5": "885b4848f38e3a19a0baf40ca79ee93402100f46bca561e6375cddaecd4253fc"
+  },
+  "n_failure_rows": 14,
+  "n_unique_failure_cases": 9,
+  "unique_failure_cases": [
+    "BraTS2021_00044",
+    "BraTS2021_00066",
+    "BraTS2021_00117",
+    "BraTS2021_00336",
+    "BraTS2021_00402",
+    "BraTS2021_00805",
+    "BraTS2021_00840",
+    "BraTS2021_01179",
+    "BraTS2021_01640"
+  ],
+  "rows": [
+    {
+      "case_id": "BraTS2021_00044",
+      "state": "state5",
+      "fallback_route": "state4",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 189.20643963851035,
+        "shared_execution_seconds": 189.20643963851035,
+        "case_load_seconds": 0.7011853605508804,
+        "point_ijk": [
+          168,
+          117,
+          84
+        ],
+        "point_bank_index": 7,
+        "point_type": "inner",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 16.636,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.0,
+        "stability_failure_by_modality": {
+          "t1": 0.0,
+          "t1ce": 0.0,
+          "t2": 0.0,
+          "flair": 0.0
+        },
+        "center_failed_runtime_hotfix_count": 0
+      }
+    },
+    {
+      "case_id": "BraTS2021_00066",
+      "state": "state4",
+      "fallback_route": "state3",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 189.15526647213846,
+        "shared_execution_seconds": 189.15526647213846,
+        "case_load_seconds": 0.7163413250818849,
+        "point_ijk": [
+          68,
+          100,
+          77
+        ],
+        "point_bank_index": 8,
+        "point_type": "inner",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 38.714,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      }
+    },
+    {
+      "case_id": "BraTS2021_00066",
+      "state": "state5",
+      "fallback_route": "state3",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 189.15526647213846,
+        "shared_execution_seconds": 189.15526647213846,
+        "case_load_seconds": 0.7163413250818849,
+        "point_ijk": [
+          68,
+          100,
+          77
+        ],
+        "point_bank_index": 8,
+        "point_type": "inner",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 38.714,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.0,
+        "stability_failure_by_modality": {
+          "t1": 0.0,
+          "t1ce": 0.0,
+          "t2": 0.0,
+          "flair": 0.0
+        },
+        "center_failed_runtime_hotfix_count": 0
+      }
+    },
+    {
+      "case_id": "BraTS2021_00117",
+      "state": "state4",
+      "fallback_route": "state5",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 188.8357799462974,
+        "shared_execution_seconds": 188.8357799462974,
+        "case_load_seconds": 0.6837227595970035,
+        "point_ijk": [
+          119,
+          164,
+          81
+        ],
+        "point_bank_index": 2,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 73.693,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      }
+    },
+    {
+      "case_id": "BraTS2021_00336",
+      "state": "state4",
+      "fallback_route": "state5",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 188.66332673840225,
+        "shared_execution_seconds": 188.66332673840225,
+        "case_load_seconds": 0.6975898304954171,
+        "point_ijk": [
+          156,
+          62,
+          65
+        ],
+        "point_bank_index": 3,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 145.124,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      }
+    },
+    {
+      "case_id": "BraTS2021_00402",
+      "state": "state4",
+      "fallback_route": "state3",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 188.06088329013437,
+        "shared_execution_seconds": 188.06088329013437,
+        "case_load_seconds": 0.6509629366919398,
+        "point_ijk": [
+          104,
+          103,
+          29
+        ],
+        "point_bank_index": 4,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 231.388,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      }
+    },
+    {
+      "case_id": "BraTS2021_00402",
+      "state": "state5",
+      "fallback_route": "state3",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 188.06088329013437,
+        "shared_execution_seconds": 188.06088329013437,
+        "case_load_seconds": 0.6509629366919398,
+        "point_ijk": [
+          104,
+          103,
+          29
+        ],
+        "point_bank_index": 4,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 231.388,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.625,
+        "stability_failure_by_modality": {
+          "t1": 0.5,
+          "t1ce": 0.5,
+          "t2": 0.6666666666666666,
+          "flair": 0.8333333333333334
+        },
+        "center_failed_runtime_hotfix_count": 1
+      }
+    },
+    {
+      "case_id": "BraTS2021_00805",
+      "state": "state5",
+      "fallback_route": "state4",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 186.411469922401,
+        "shared_execution_seconds": 186.411469922401,
+        "case_load_seconds": 0.9030023207888007,
+        "point_ijk": [
+          123,
+          75,
+          78
+        ],
+        "point_bank_index": 2,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 85.07000000000001,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.0,
+        "stability_failure_by_modality": {
+          "t1": 0.0,
+          "t1ce": 0.0,
+          "t2": 0.0,
+          "flair": 0.0
+        },
+        "center_failed_runtime_hotfix_count": 0
+      }
+    },
+    {
+      "case_id": "BraTS2021_00840",
+      "state": "state4",
+      "fallback_route": "state3",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 187.99592771939933,
+        "shared_execution_seconds": 187.99592771939933,
+        "case_load_seconds": 0.6807267963886261,
+        "point_ijk": [
+          113,
+          115,
+          97
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 121.324,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      }
+    },
+    {
+      "case_id": "BraTS2021_00840",
+      "state": "state5",
+      "fallback_route": "state3",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 187.99592771939933,
+        "shared_execution_seconds": 187.99592771939933,
+        "case_load_seconds": 0.6807267963886261,
+        "point_ijk": [
+          113,
+          115,
+          97
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 121.324,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.08333333333333333,
+        "stability_failure_by_modality": {
+          "t1": 0.0,
+          "t1ce": 0.0,
+          "t2": 0.16666666666666666,
+          "flair": 0.16666666666666666
+        },
+        "center_failed_runtime_hotfix_count": 1
+      }
+    },
+    {
+      "case_id": "BraTS2021_01179",
+      "state": "state3",
+      "fallback_route": "state3_failed_all",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "d60cadd973391744db2d0c6a93252ce2c0f4875c42a798ea9a31ce05dc70a52f",
+        "seconds": 185.66858165431768,
+        "shared_execution_seconds": 185.66858165431768,
+        "case_load_seconds": 0.6678917286917567,
+        "point_ijk": [
+          150,
+          88,
+          32
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 101.486,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      }
+    },
+    {
+      "case_id": "BraTS2021_01179",
+      "state": "state4",
+      "fallback_route": "state3_failed_all",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 185.66858165431768,
+        "shared_execution_seconds": 185.66858165431768,
+        "case_load_seconds": 0.6678917286917567,
+        "point_ijk": [
+          150,
+          88,
+          32
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 101.486,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      }
+    },
+    {
+      "case_id": "BraTS2021_01179",
+      "state": "state5",
+      "fallback_route": "state3_failed_all",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 185.66858165431768,
+        "shared_execution_seconds": 185.66858165431768,
+        "case_load_seconds": 0.6678917286917567,
+        "point_ijk": [
+          150,
+          88,
+          32
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 101.486,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.2916666666666667,
+        "stability_failure_by_modality": {
+          "t1": 0.16666666666666666,
+          "t1ce": 0.3333333333333333,
+          "t2": 0.3333333333333333,
+          "flair": 0.3333333333333333
+        },
+        "center_failed_runtime_hotfix_count": 0
+      }
+    },
+    {
+      "case_id": "BraTS2021_01640",
+      "state": "state4",
+      "fallback_route": "state5",
+      "record": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 186.26236581336707,
+        "shared_execution_seconds": 186.26236581336707,
+        "case_load_seconds": 0.7884323662146926,
+        "point_ijk": [
+          163,
+          120,
+          91
+        ],
+        "point_bank_index": 8,
+        "point_type": "inner",
+        "subregion": "NCR",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 18.151,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      }
+    }
+  ],
+  "all_state_records_for_unique_failure_cases": {
+    "BraTS2021_00044": {
+      "state2": {
+        "evaluation_schema_version": 4,
+        "run_signature": "8ae48487adab45d2cde81273e1930a888bf3b29d482034b029c95cfb9d209f69",
+        "seconds": 70.04634643439204,
+        "case_load_seconds": 0.6953679379075766,
+        "point_ijk": [
+          168,
+          117,
+          84
+        ],
+        "point_bank_index": 7,
+        "point_type": "inner",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 57755537408,
+        "gpu_peak_reserved_bytes": 58848182272,
+        "dice": 0.5846088794926004,
+        "iou": 0.41303698392782456,
+        "sensitivity": 0.41554460206780475,
+        "precision": 0.9856002281151982,
+        "volume_rel_err": 0.5783842269776388,
+        "pred_volume_ml": 7.014,
+        "gt_volume_ml": 16.636,
+        "hd95": 10.770329614269007,
+        "nsd": 0.57072169925175,
+        "drift_outside_extent_frac": 0.0,
+        "drift_max_mm": 0.0,
+        "failed": false,
+        "state1_modality_three_view": {
+          "t1": {
+            "dice": 0.022918230849239205,
+            "iou": 0.011591948905119661,
+            "sensitivity": 1.0,
+            "precision": 0.011591948905119661,
+            "volume_rel_err": 85.26677085837942,
+            "pred_volume_ml": 1435.134,
+            "gt_volume_ml": 16.636,
+            "hd95": 96.6385016440135,
+            "nsd": 0.00024836786829406755,
+            "drift_outside_extent_frac": 0.9706368882626988,
+            "drift_max_mm": 91.0,
+            "failed": false
+          },
+          "t1ce": {
+            "dice": 0.47208448117539026,
+            "iou": 0.30897289500570946,
+            "sensitivity": 0.309028612647271,
+            "precision": 0.9994167962674961,
+            "volume_rel_err": 0.6907910555421977,
+            "pred_volume_ml": 5.144,
+            "gt_volume_ml": 16.636,
+            "hd95": 13.0,
+            "nsd": 0.41145266594124047,
+            "drift_outside_extent_frac": 0.0,
+            "drift_max_mm": 0.0,
+            "failed": false
+          },
+          "t2": {
+            "dice": 0.6747378832838774,
+            "iou": 0.5091354191545259,
+            "sensitivity": 0.512563116133686,
+            "precision": 0.9870355365204306,
+            "volume_rel_err": 0.4807044962731426,
+            "pred_volume_ml": 8.639,
+            "gt_volume_ml": 16.636,
+            "hd95": 8.94427190999916,
+            "nsd": 0.6846524124034479,
+            "drift_outside_extent_frac": 0.0,
+            "drift_max_mm": 0.0,
+            "failed": false
+          },
+          "flair": {
+            "dice": 0.5585934141518356,
+            "iou": 0.3875335520429466,
+            "sensitivity": 0.3905385910074537,
+            "precision": 0.9805312405674615,
+            "volume_rel_err": 0.601707141139697,
+            "pred_volume_ml": 6.626,
+            "gt_volume_ml": 16.636,
+            "hd95": 11.489125293076057,
+            "nsd": 0.5533547907897994,
+            "drift_outside_extent_frac": 0.0,
+            "drift_max_mm": 0.0,
+            "failed": false
+          }
+        },
+        "state1_modality_view": {
+          "t1": {
+            "axial": {
+              "dice": 0.023110562844171793,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.022980296978483254,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.022956371027724,
+              "failed": false
+            }
+          },
+          "t1ce": {
+            "axial": {
+              "dice": 0.4772488224264874,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.470561198694673,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.4821314904064745,
+              "failed": false
+            }
+          },
+          "t2": {
+            "axial": {
+              "dice": 0.8473825503355704,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.531356993736952,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.6961275969986048,
+              "failed": false
+            }
+          },
+          "flair": {
+            "axial": {
+              "dice": 0.851490514905149,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.581297122330557,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.5608053116298993,
+              "failed": false
+            }
+          }
+        }
+      },
+      "state3": {
+        "evaluation_schema_version": 4,
+        "run_signature": "d60cadd973391744db2d0c6a93252ce2c0f4875c42a798ea9a31ce05dc70a52f",
+        "seconds": 189.20643963851035,
+        "shared_execution_seconds": 189.20643963851035,
+        "case_load_seconds": 0.7011853605508804,
+        "point_ijk": [
+          168,
+          117,
+          84
+        ],
+        "point_bank_index": 7,
+        "point_type": "inner",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.9393859417612387,
+        "iou": 0.8857000663570007,
+        "sensitivity": 0.9627915364270258,
+        "precision": 0.9170913255081592,
+        "volume_rel_err": 0.04983169031017071,
+        "pred_volume_ml": 17.465,
+        "gt_volume_ml": 16.636,
+        "hd95": 1.4142135623730951,
+        "nsd": 0.9911971830985915,
+        "drift_outside_extent_frac": 0.0017749785284855424,
+        "drift_max_mm": 1.0,
+        "failed": false
+      },
+      "state4": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 189.20643963851035,
+        "shared_execution_seconds": 189.20643963851035,
+        "case_load_seconds": 0.7011853605508804,
+        "point_ijk": [
+          168,
+          117,
+          84
+        ],
+        "point_bank_index": 7,
+        "point_type": "inner",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.9510459998794236,
+        "iou": 0.9066613023736997,
+        "sensitivity": 0.9482447703774946,
+        "precision": 0.9538638287580119,
+        "volume_rel_err": 0.005890839144025006,
+        "pred_volume_ml": 16.538,
+        "gt_volume_ml": 16.636,
+        "hd95": 1.0,
+        "nsd": 0.9967904630903255,
+        "drift_outside_extent_frac": 0.0014512032893941227,
+        "drift_max_mm": 1.0,
+        "failed": false
+      },
+      "state5": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 189.20643963851035,
+        "shared_execution_seconds": 189.20643963851035,
+        "case_load_seconds": 0.7011853605508804,
+        "point_ijk": [
+          168,
+          117,
+          84
+        ],
+        "point_bank_index": 7,
+        "point_type": "inner",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 16.636,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.0,
+        "stability_failure_by_modality": {
+          "t1": 0.0,
+          "t1ce": 0.0,
+          "t2": 0.0,
+          "flair": 0.0
+        },
+        "center_failed_runtime_hotfix_count": 0
+      }
+    },
+    "BraTS2021_00066": {
+      "state2": {
+        "evaluation_schema_version": 4,
+        "run_signature": "8ae48487adab45d2cde81273e1930a888bf3b29d482034b029c95cfb9d209f69",
+        "seconds": 70.2516276370734,
+        "case_load_seconds": 0.7266751145943999,
+        "point_ijk": [
+          68,
+          100,
+          77
+        ],
+        "point_bank_index": 8,
+        "point_type": "inner",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 57755537408,
+        "gpu_peak_reserved_bytes": 58848182272,
+        "dice": 0.05282894252051669,
+        "iou": 0.027131125597615005,
+        "sensitivity": 1.0,
+        "precision": 0.027131125597615005,
+        "volume_rel_err": 35.85803585266312,
+        "pred_volume_ml": 1426.922,
+        "gt_volume_ml": 38.714,
+        "hd95": 95.13148795220224,
+        "nsd": 0.0031849796027552998,
+        "drift_outside_extent_frac": 0.9124983706187164,
+        "drift_max_mm": 81.0,
+        "failed": false,
+        "state1_modality_three_view": {
+          "t1": {
+            "dice": 0.05254229006970532,
+            "iou": 0.026979938923339174,
+            "sensitivity": 1.0,
+            "precision": 0.026979938923339174,
+            "volume_rel_err": 36.06457612233301,
+            "pred_volume_ml": 1434.9180000000001,
+            "gt_volume_ml": 38.714,
+            "hd95": 95.1892851112981,
+            "nsd": 0.0021218349295634015,
+            "drift_outside_extent_frac": 0.9126653927262742,
+            "drift_max_mm": 81.0,
+            "failed": false
+          },
+          "t1ce": {
+            "dice": 0.052466276858067706,
+            "iou": 0.026939855384596114,
+            "sensitivity": 1.0,
+            "precision": 0.026939855384596114,
+            "volume_rel_err": 36.119724130805395,
+            "pred_volume_ml": 1437.053,
+            "gt_volume_ml": 38.714,
+            "hd95": 95.34149149242423,
+            "nsd": 0.002036863064605971,
+            "drift_outside_extent_frac": 0.9129948582272192,
+            "drift_max_mm": 81.0,
+            "failed": false
+          },
+          "t2": {
+            "dice": 0.05288776138895605,
+            "iou": 0.02716215343943557,
+            "sensitivity": 1.0,
+            "precision": 0.02716215343943557,
+            "volume_rel_err": 35.815932220902,
+            "pred_volume_ml": 1425.292,
+            "gt_volume_ml": 38.714,
+            "hd95": 95.26279441628824,
+            "nsd": 0.0017143665582010801,
+            "drift_outside_extent_frac": 0.9124123337533642,
+            "drift_max_mm": 80.0,
+            "failed": false
+          },
+          "flair": {
+            "dice": 0.9297861424298925,
+            "iou": 0.8687853701884851,
+            "sensitivity": 0.9596270083174046,
+            "precision": 0.9017451879899998,
+            "volume_rel_err": 0.06418866559900811,
+            "pred_volume_ml": 41.199,
+            "gt_volume_ml": 38.714,
+            "hd95": 2.449489742783178,
+            "nsd": 0.9373895895813648,
+            "drift_outside_extent_frac": 0.03449112842544722,
+            "drift_max_mm": 6.0,
+            "failed": false
+          }
+        },
+        "state1_modality_view": {
+          "t1": {
+            "axial": {
+              "dice": 0.05275242171414712,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.052616986286475396,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.05260093655591176,
+              "failed": false
+            }
+          },
+          "t1ce": {
+            "axial": {
+              "dice": 0.05267167887064868,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.05251495694177763,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.05256461956027335,
+              "failed": false
+            }
+          },
+          "t2": {
+            "axial": {
+              "dice": 0.057388379572084945,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.052935526104390215,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.05299186246261455,
+              "failed": false
+            }
+          },
+          "flair": {
+            "axial": {
+              "dice": 0.9248933817722319,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.05271367016579739,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.9246618269180551,
+              "failed": false
+            }
+          }
+        }
+      },
+      "state3": {
+        "evaluation_schema_version": 4,
+        "run_signature": "d60cadd973391744db2d0c6a93252ce2c0f4875c42a798ea9a31ce05dc70a52f",
+        "seconds": 189.15526647213846,
+        "shared_execution_seconds": 189.15526647213846,
+        "case_load_seconds": 0.7163413250818849,
+        "point_ijk": [
+          68,
+          100,
+          77
+        ],
+        "point_bank_index": 8,
+        "point_type": "inner",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.9619277232701159,
+        "iou": 0.9266481196283969,
+        "sensitivity": 0.9636048974531177,
+        "precision": 0.9602563772555278,
+        "volume_rel_err": 0.003487110605982332,
+        "pred_volume_ml": 38.849000000000004,
+        "gt_volume_ml": 38.714,
+        "hd95": 1.0,
+        "nsd": 0.993340782122905,
+        "drift_outside_extent_frac": 0.0,
+        "drift_max_mm": 0.0,
+        "failed": false
+      },
+      "state4": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 189.15526647213846,
+        "shared_execution_seconds": 189.15526647213846,
+        "case_load_seconds": 0.7163413250818849,
+        "point_ijk": [
+          68,
+          100,
+          77
+        ],
+        "point_bank_index": 8,
+        "point_type": "inner",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 38.714,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      },
+      "state5": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 189.15526647213846,
+        "shared_execution_seconds": 189.15526647213846,
+        "case_load_seconds": 0.7163413250818849,
+        "point_ijk": [
+          68,
+          100,
+          77
+        ],
+        "point_bank_index": 8,
+        "point_type": "inner",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 38.714,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.0,
+        "stability_failure_by_modality": {
+          "t1": 0.0,
+          "t1ce": 0.0,
+          "t2": 0.0,
+          "flair": 0.0
+        },
+        "center_failed_runtime_hotfix_count": 0
+      }
+    },
+    "BraTS2021_00117": {
+      "state2": {
+        "evaluation_schema_version": 4,
+        "run_signature": "8ae48487adab45d2cde81273e1930a888bf3b29d482034b029c95cfb9d209f69",
+        "seconds": 69.95620631147176,
+        "case_load_seconds": 0.736560633406043,
+        "point_ijk": [
+          119,
+          164,
+          81
+        ],
+        "point_bank_index": 2,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 57755537408,
+        "gpu_peak_reserved_bytes": 58848182272,
+        "dice": 0.10420906012033966,
+        "iou": 0.054968645502100864,
+        "sensitivity": 1.0,
+        "precision": 0.054968645502100864,
+        "volume_rel_err": 17.192189217429064,
+        "pred_volume_ml": 1340.637,
+        "gt_volume_ml": 73.693,
+        "hd95": 64.27285585688566,
+        "nsd": 5.671092819586334e-05,
+        "drift_outside_extent_frac": 0.7633020720746928,
+        "drift_max_mm": 59.0,
+        "failed": false,
+        "state1_modality_three_view": {
+          "t1": {
+            "dice": 0.10241959749583229,
+            "iou": 0.053973785437851744,
+            "sensitivity": 1.0,
+            "precision": 0.053973785437851744,
+            "volume_rel_err": 17.527512789545817,
+            "pred_volume_ml": 1365.348,
+            "gt_volume_ml": 73.693,
+            "hd95": 64.91532946846992,
+            "nsd": 0.0,
+            "drift_outside_extent_frac": 0.767025696013031,
+            "drift_max_mm": 60.0,
+            "failed": false
+          },
+          "t1ce": {
+            "dice": 0.07062347804379465,
+            "iou": 0.03660430052926587,
+            "sensitivity": 0.6103971883353915,
+            "precision": 0.03747997143716551,
+            "volume_rel_err": 15.285956603747982,
+            "pred_volume_ml": 1200.161,
+            "gt_volume_ml": 73.693,
+            "hd95": 63.05553108173778,
+            "nsd": 0.061830357142857145,
+            "drift_outside_extent_frac": 0.7865669689316683,
+            "drift_max_mm": 59.0,
+            "failed": false
+          },
+          "t2": {
+            "dice": 0.09065211804937832,
+            "iou": 0.047478052012589034,
+            "sensitivity": 0.06223114814161453,
+            "precision": 0.16685464798981262,
+            "volume_rel_err": 0.6270337752568087,
+            "pred_volume_ml": 27.485,
+            "gt_volume_ml": 73.693,
+            "hd95": 33.77869150810907,
+            "nsd": 0.20384101130424212,
+            "drift_outside_extent_frac": 0.5392395852283064,
+            "drift_max_mm": 39.0,
+            "failed": false
+          },
+          "flair": {
+            "dice": 0.1047078608338064,
+            "iou": 0.055246290885726516,
+            "sensitivity": 0.9999321509505652,
+            "precision": 0.05524649798621087,
+            "volume_rel_err": 17.099466706471443,
+            "pred_volume_ml": 1333.804,
+            "gt_volume_ml": 73.693,
+            "hd95": 63.60031446463138,
+            "nsd": 0.001586087975013014,
+            "drift_outside_extent_frac": 0.7621757019772021,
+            "drift_max_mm": 58.0,
+            "failed": false
+          }
+        },
+        "state1_modality_view": {
+          "t1": {
+            "axial": {
+              "dice": 0.1025854832625004,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.10404640599883802,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.10270550892486943,
+              "failed": false
+            }
+          },
+          "t1ce": {
+            "axial": {
+              "dice": 0.02791984900789188,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.06994183589268822,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.10252989058033674,
+              "failed": false
+            }
+          },
+          "t2": {
+            "axial": {
+              "dice": 0.06905325505490266,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.08775976004684344,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.102595337803221,
+              "failed": false
+            }
+          },
+          "flair": {
+            "axial": {
+              "dice": 0.10320525928063035,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.10262098276235415,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.00892988830935493,
+              "failed": false
+            }
+          }
+        }
+      },
+      "state3": {
+        "evaluation_schema_version": 4,
+        "run_signature": "d60cadd973391744db2d0c6a93252ce2c0f4875c42a798ea9a31ce05dc70a52f",
+        "seconds": 188.8357799462974,
+        "shared_execution_seconds": 188.8357799462974,
+        "case_load_seconds": 0.6837227595970035,
+        "point_ijk": [
+          119,
+          164,
+          81
+        ],
+        "point_bank_index": 2,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.8865264131638331,
+        "iou": 0.7961809095829714,
+        "sensitivity": 0.8583040451603273,
+        "precision": 0.9166678743786322,
+        "volume_rel_err": 0.06366954798963266,
+        "pred_volume_ml": 69.001,
+        "gt_volume_ml": 73.693,
+        "hd95": 5.0990195135927845,
+        "nsd": 0.8515738741904714,
+        "drift_outside_extent_frac": 0.0014057767278735092,
+        "drift_max_mm": 3.0,
+        "failed": false
+      },
+      "state4": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 188.8357799462974,
+        "shared_execution_seconds": 188.8357799462974,
+        "case_load_seconds": 0.6837227595970035,
+        "point_ijk": [
+          119,
+          164,
+          81
+        ],
+        "point_bank_index": 2,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 73.693,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      },
+      "state5": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 188.8357799462974,
+        "shared_execution_seconds": 188.8357799462974,
+        "case_load_seconds": 0.6837227595970035,
+        "point_ijk": [
+          119,
+          164,
+          81
+        ],
+        "point_bank_index": 2,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 2.7139251499443645e-05,
+        "iou": 1.3569809886963484e-05,
+        "sensitivity": 1.3569809886963484e-05,
+        "precision": 1.0,
+        "volume_rel_err": 0.999986430190113,
+        "pred_volume_ml": 0.001,
+        "gt_volume_ml": 73.693,
+        "hd95": 57.79359762030912,
+        "nsd": 0.000700218818380744,
+        "drift_outside_extent_frac": 0.0,
+        "drift_max_mm": 0.0,
+        "failed": false,
+        "stability_failure_rate": 0.041666666666666664,
+        "stability_failure_by_modality": {
+          "t1": 0.0,
+          "t1ce": 0.0,
+          "t2": 0.0,
+          "flair": 0.16666666666666666
+        },
+        "center_failed_runtime_hotfix_count": 1
+      }
+    },
+    "BraTS2021_00336": {
+      "state2": {
+        "evaluation_schema_version": 4,
+        "run_signature": "8ae48487adab45d2cde81273e1930a888bf3b29d482034b029c95cfb9d209f69",
+        "seconds": 69.98642001114786,
+        "case_load_seconds": 0.7358880704268813,
+        "point_ijk": [
+          156,
+          62,
+          65
+        ],
+        "point_bank_index": 3,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 57755537408,
+        "gpu_peak_reserved_bytes": 58848182272,
+        "dice": 0.16690694147894658,
+        "iou": 0.0910520830915195,
+        "sensitivity": 1.0,
+        "precision": 0.0910520830915195,
+        "volume_rel_err": 9.982725117830269,
+        "pred_volume_ml": 1593.857,
+        "gt_volume_ml": 145.124,
+        "hd95": 91.81911538434913,
+        "nsd": 0.03948577954817683,
+        "drift_outside_extent_frac": 0.7662418899562508,
+        "drift_max_mm": 76.0,
+        "failed": false,
+        "state1_modality_three_view": {
+          "t1": {
+            "dice": 0.16787665940208313,
+            "iou": 0.09162956209449101,
+            "sensitivity": 1.0,
+            "precision": 0.09162956209449101,
+            "volume_rel_err": 9.913508447947962,
+            "pred_volume_ml": 1583.8120000000001,
+            "gt_volume_ml": 145.124,
+            "hd95": 91.48223871331527,
+            "nsd": 0.04260181862523081,
+            "drift_outside_extent_frac": 0.7654096572067897,
+            "drift_max_mm": 76.0,
+            "failed": false
+          },
+          "t1ce": {
+            "dice": 0.16664111772321596,
+            "iou": 0.0908938884438546,
+            "sensitivity": 1.0,
+            "precision": 0.0908938884438546,
+            "volume_rel_err": 10.001839805959042,
+            "pred_volume_ml": 1596.631,
+            "gt_volume_ml": 145.124,
+            "hd95": 91.96140493347913,
+            "nsd": 0.03914744030623233,
+            "drift_outside_extent_frac": 0.7666261020862053,
+            "drift_max_mm": 76.0,
+            "failed": false
+          },
+          "t2": {
+            "dice": 0.1668190703242778,
+            "iou": 0.09099978492236827,
+            "sensitivity": 1.0,
+            "precision": 0.09099978492236827,
+            "volume_rel_err": 9.989036961494998,
+            "pred_volume_ml": 1594.7730000000001,
+            "gt_volume_ml": 145.124,
+            "hd95": 91.79324593890337,
+            "nsd": 0.037653446647780926,
+            "drift_outside_extent_frac": 0.7660438194025105,
+            "drift_max_mm": 77.0,
+            "failed": false
+          },
+          "flair": {
+            "dice": 0.16735685628718347,
+            "iou": 0.09131993692352418,
+            "sensitivity": 1.0,
+            "precision": 0.09131993692352418,
+            "volume_rel_err": 9.950511286899479,
+            "pred_volume_ml": 1589.182,
+            "gt_volume_ml": 145.124,
+            "hd95": 91.71150418568,
+            "nsd": 0.03904862344582593,
+            "drift_outside_extent_frac": 0.7657134299281014,
+            "drift_max_mm": 75.0,
+            "failed": false
+          }
+        },
+        "state1_modality_view": {
+          "t1": {
+            "axial": {
+              "dice": 0.16727660854640958,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.253662367688391,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.16737741286078658,
+              "failed": false
+            }
+          },
+          "t1ce": {
+            "axial": {
+              "dice": 0.16680028021490806,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.17431319440605825,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.1668431393513393,
+              "failed": false
+            }
+          },
+          "t2": {
+            "axial": {
+              "dice": 0.16720106087715922,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.17025909477264314,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.1673086212521746,
+              "failed": false
+            }
+          },
+          "flair": {
+            "axial": {
+              "dice": 0.1668712446524656,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.1672792115317118,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.2457074346012794,
+              "failed": false
+            }
+          }
+        }
+      },
+      "state3": {
+        "evaluation_schema_version": 4,
+        "run_signature": "d60cadd973391744db2d0c6a93252ce2c0f4875c42a798ea9a31ce05dc70a52f",
+        "seconds": 188.66332673840225,
+        "shared_execution_seconds": 188.66332673840225,
+        "case_load_seconds": 0.6975898304954171,
+        "point_ijk": [
+          156,
+          62,
+          65
+        ],
+        "point_bank_index": 3,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.956438384630596,
+        "iou": 0.916513572887627,
+        "sensitivity": 0.9831661200077175,
+        "precision": 0.9311253956341566,
+        "volume_rel_err": 0.0558901353325432,
+        "pred_volume_ml": 153.235,
+        "gt_volume_ml": 145.124,
+        "hd95": 1.4142135623730951,
+        "nsd": 0.9726344793036509,
+        "drift_outside_extent_frac": 0.0,
+        "drift_max_mm": 0.0,
+        "failed": false
+      },
+      "state4": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 188.66332673840225,
+        "shared_execution_seconds": 188.66332673840225,
+        "case_load_seconds": 0.6975898304954171,
+        "point_ijk": [
+          156,
+          62,
+          65
+        ],
+        "point_bank_index": 3,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 145.124,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      },
+      "state5": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 188.66332673840225,
+        "shared_execution_seconds": 188.66332673840225,
+        "case_load_seconds": 0.6975898304954171,
+        "point_ijk": [
+          156,
+          62,
+          65
+        ],
+        "point_bank_index": 3,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.9660335590066751,
+        "iou": 0.9342987554592322,
+        "sensitivity": 0.9802720432182134,
+        "precision": 0.952202781756603,
+        "volume_rel_err": 0.02947823929880654,
+        "pred_volume_ml": 149.40200000000002,
+        "gt_volume_ml": 145.124,
+        "hd95": 1.4142135623730951,
+        "nsd": 0.9808447481524999,
+        "drift_outside_extent_frac": 0.0,
+        "drift_max_mm": 0.0,
+        "failed": false,
+        "stability_failure_rate": 0.125,
+        "stability_failure_by_modality": {
+          "t1": 0.16666666666666666,
+          "t1ce": 0.0,
+          "t2": 0.16666666666666666,
+          "flair": 0.16666666666666666
+        },
+        "center_failed_runtime_hotfix_count": 0
+      }
+    },
+    "BraTS2021_00402": {
+      "state2": {
+        "evaluation_schema_version": 4,
+        "run_signature": "8ae48487adab45d2cde81273e1930a888bf3b29d482034b029c95cfb9d209f69",
+        "seconds": 70.10007790941745,
+        "case_load_seconds": 0.7628831174224615,
+        "point_ijk": [
+          104,
+          103,
+          29
+        ],
+        "point_bank_index": 4,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 57755537408,
+        "gpu_peak_reserved_bytes": 58848182272,
+        "dice": 0.5319730743532158,
+        "iou": 0.3623728319007765,
+        "sensitivity": 0.762148426020364,
+        "precision": 0.4085787828730165,
+        "volume_rel_err": 0.8653646688678756,
+        "pred_volume_ml": 431.623,
+        "gt_volume_ml": 231.388,
+        "hd95": 38.54867053479276,
+        "nsd": 0.26125785088308445,
+        "drift_outside_extent_frac": 0.1396751331601884,
+        "drift_max_mm": 50.0,
+        "failed": false,
+        "state1_modality_three_view": {
+          "t1": {
+            "dice": 0.25668812279919323,
+            "iou": 0.14724165317530624,
+            "sensitivity": 0.9999308520753021,
+            "precision": 0.1472431524284696,
+            "volume_rel_err": 5.791017684581742,
+            "pred_volume_ml": 1571.3600000000001,
+            "gt_volume_ml": 231.388,
+            "hd95": 64.45153217728807,
+            "nsd": 0.06875774987338235,
+            "drift_outside_extent_frac": 0.5764980653701253,
+            "drift_max_mm": 53.0,
+            "failed": false
+          },
+          "t1ce": {
+            "dice": 0.2655862606903084,
+            "iou": 0.1531273966937171,
+            "sensitivity": 0.16480975677217488,
+            "precision": 0.6835699433569943,
+            "volume_rel_err": 0.7588984735595623,
+            "pred_volume_ml": 55.788000000000004,
+            "gt_volume_ml": 231.388,
+            "hd95": 59.42221806698232,
+            "nsd": 0.14477312306501547,
+            "drift_outside_extent_frac": 0.11032838603283861,
+            "drift_max_mm": 43.0,
+            "failed": false
+          },
+          "t2": {
+            "dice": 0.2528760756082887,
+            "iou": 0.14473848825367752,
+            "sensitivity": 0.9999783912735319,
+            "precision": 0.144738940951056,
+            "volume_rel_err": 5.908841426521686,
+            "pred_volume_ml": 1598.623,
+            "gt_volume_ml": 231.388,
+            "hd95": 64.50581369148055,
+            "nsd": 0.05799461499570846,
+            "drift_outside_extent_frac": 0.5780568651896038,
+            "drift_max_mm": 53.0,
+            "failed": false
+          },
+          "flair": {
+            "dice": 0.31420144562297486,
+            "iou": 0.18638137089818885,
+            "sensitivity": 0.19612944491503448,
+            "precision": 0.7894718530373669,
+            "volume_rel_err": 0.7515687935415838,
+            "pred_volume_ml": 57.484,
+            "gt_volume_ml": 231.388,
+            "hd95": 56.96490147450446,
+            "nsd": 0.2162016035446777,
+            "drift_outside_extent_frac": 0.002365875721940018,
+            "drift_max_mm": 2.0,
+            "failed": false
+          }
+        },
+        "state1_modality_view": {
+          "t1": {
+            "axial": {
+              "dice": 0.42526746750504435,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.25392519333778885,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.24558256631457392,
+              "failed": false
+            }
+          },
+          "t1ce": {
+            "axial": {
+              "dice": 0.27185891657701144,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.24683529787643727,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.24510737635070784,
+              "failed": false
+            }
+          },
+          "t2": {
+            "axial": {
+              "dice": 0.6277514907088715,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.25031265281041337,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.24473407954476342,
+              "failed": false
+            }
+          },
+          "flair": {
+            "axial": {
+              "dice": 0.31353304001270904,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.24793059884852894,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.0017423932029413667,
+              "failed": false
+            }
+          }
+        }
+      },
+      "state3": {
+        "evaluation_schema_version": 4,
+        "run_signature": "d60cadd973391744db2d0c6a93252ce2c0f4875c42a798ea9a31ce05dc70a52f",
+        "seconds": 188.06088329013437,
+        "shared_execution_seconds": 188.06088329013437,
+        "case_load_seconds": 0.6509629366919398,
+        "point_ijk": [
+          104,
+          103,
+          29
+        ],
+        "point_bank_index": 4,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.8882079106636683,
+        "iou": 0.7988974909813141,
+        "sensitivity": 0.8517987103912044,
+        "precision": 0.927868636367916,
+        "volume_rel_err": 0.08198350821995955,
+        "pred_volume_ml": 212.418,
+        "gt_volume_ml": 231.388,
+        "hd95": 5.0990195135927845,
+        "nsd": 0.8310742091604124,
+        "drift_outside_extent_frac": 0.0,
+        "drift_max_mm": 0.0,
+        "failed": false
+      },
+      "state4": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 188.06088329013437,
+        "shared_execution_seconds": 188.06088329013437,
+        "case_load_seconds": 0.6509629366919398,
+        "point_ijk": [
+          104,
+          103,
+          29
+        ],
+        "point_bank_index": 4,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 231.388,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      },
+      "state5": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 188.06088329013437,
+        "shared_execution_seconds": 188.06088329013437,
+        "case_load_seconds": 0.6509629366919398,
+        "point_ijk": [
+          104,
+          103,
+          29
+        ],
+        "point_bank_index": 4,
+        "point_type": "boundary",
+        "subregion": "ET",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 231.388,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.625,
+        "stability_failure_by_modality": {
+          "t1": 0.5,
+          "t1ce": 0.5,
+          "t2": 0.6666666666666666,
+          "flair": 0.8333333333333334
+        },
+        "center_failed_runtime_hotfix_count": 1
+      }
+    },
+    "BraTS2021_00805": {
+      "state2": {
+        "evaluation_schema_version": 4,
+        "run_signature": "8ae48487adab45d2cde81273e1930a888bf3b29d482034b029c95cfb9d209f69",
+        "seconds": 69.67693046852946,
+        "case_load_seconds": 0.9810849223285913,
+        "point_ijk": [
+          123,
+          75,
+          78
+        ],
+        "point_bank_index": 2,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 57755537408,
+        "gpu_peak_reserved_bytes": 58848182272,
+        "dice": 0.0979404944747501,
+        "iou": 0.051491814104787446,
+        "sensitivity": 0.99996473492418,
+        "precision": 0.051491907610320777,
+        "volume_rel_err": 18.419842482661338,
+        "pred_volume_ml": 1652.046,
+        "gt_volume_ml": 85.07000000000001,
+        "hd95": 87.86922100485471,
+        "nsd": 0.01838102470710541,
+        "drift_outside_extent_frac": 0.8120040241010238,
+        "drift_max_mm": 74.0,
+        "failed": false,
+        "state1_modality_three_view": {
+          "t1": {
+            "dice": 0.09819600183770481,
+            "iou": 0.051633082027691166,
+            "sensitivity": 0.99996473492418,
+            "precision": 0.0516331760469941,
+            "volume_rel_err": 18.366709768426002,
+            "pred_volume_ml": 1647.526,
+            "gt_volume_ml": 85.07000000000001,
+            "hd95": 87.86922100485471,
+            "nsd": 0.01831539658771548,
+            "drift_outside_extent_frac": 0.8114481956582172,
+            "drift_max_mm": 74.0,
+            "failed": false
+          },
+          "t1ce": {
+            "dice": 0.0983838630340258,
+            "iou": 0.05173697315747283,
+            "sensitivity": 0.9999412248736335,
+            "precision": 0.05173713049142519,
+            "volume_rel_err": 18.327342188785707,
+            "pred_volume_ml": 1644.1770000000001,
+            "gt_volume_ml": 85.07000000000001,
+            "hd95": 87.89766777338293,
+            "nsd": 0.018547507585930604,
+            "drift_outside_extent_frac": 0.8111146184382825,
+            "drift_max_mm": 74.0,
+            "failed": false
+          },
+          "t2": {
+            "dice": 0.09744187445053136,
+            "iou": 0.05121624046171501,
+            "sensitivity": 0.99996473492418,
+            "precision": 0.051216332969080666,
+            "volume_rel_err": 18.52433290231574,
+            "pred_volume_ml": 1660.935,
+            "gt_volume_ml": 85.07000000000001,
+            "hd95": 87.82169431652753,
+            "nsd": 0.018089767023529754,
+            "drift_outside_extent_frac": 0.8129469244732636,
+            "drift_max_mm": 74.0,
+            "failed": false
+          },
+          "flair": {
+            "dice": 0.09803939646787109,
+            "iou": 0.05154649170219522,
+            "sensitivity": 0.9999764899494534,
+            "precision": 0.05154655417090324,
+            "volume_rel_err": 18.399482778887975,
+            "pred_volume_ml": 1650.314,
+            "gt_volume_ml": 85.07000000000001,
+            "hd95": 87.77243302996676,
+            "nsd": 0.01820426470695663,
+            "drift_outside_extent_frac": 0.8121139371053023,
+            "drift_max_mm": 74.0,
+            "failed": false
+          }
+        },
+        "state1_modality_view": {
+          "t1": {
+            "axial": {
+              "dice": 0.09819212717673105,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.09946563066878408,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.09829916619901298,
+              "failed": false
+            }
+          },
+          "t1ce": {
+            "axial": {
+              "dice": 0.0980044389324212,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.09965629495928575,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.09863702722407472,
+              "failed": false
+            }
+          },
+          "t2": {
+            "axial": {
+              "dice": 0.09786218741839257,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.09777463265329606,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.09781992309399992,
+              "failed": false
+            }
+          },
+          "flair": {
+            "axial": {
+              "dice": 0.09749017270820678,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.10949750349676471,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.09794434802237503,
+              "failed": false
+            }
+          }
+        }
+      },
+      "state3": {
+        "evaluation_schema_version": 4,
+        "run_signature": "d60cadd973391744db2d0c6a93252ce2c0f4875c42a798ea9a31ce05dc70a52f",
+        "seconds": 186.411469922401,
+        "shared_execution_seconds": 186.411469922401,
+        "case_load_seconds": 0.9030023207888007,
+        "point_ijk": [
+          123,
+          75,
+          78
+        ],
+        "point_bank_index": 2,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.9109696991242727,
+        "iou": 0.8364961915125136,
+        "sensitivity": 0.9036558128599976,
+        "precision": 0.918402943706394,
+        "volume_rel_err": 0.016057364523333725,
+        "pred_volume_ml": 83.70400000000001,
+        "gt_volume_ml": 85.07000000000001,
+        "hd95": 3.1622776601683795,
+        "nsd": 0.8924202952487285,
+        "drift_outside_extent_frac": 0.007741565516582242,
+        "drift_max_mm": 7.0,
+        "failed": false
+      },
+      "state4": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 186.411469922401,
+        "shared_execution_seconds": 186.411469922401,
+        "case_load_seconds": 0.9030023207888007,
+        "point_ijk": [
+          123,
+          75,
+          78
+        ],
+        "point_bank_index": 2,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.9533507859441132,
+        "iou": 0.9108598880514787,
+        "sensitivity": 0.9717409192429763,
+        "precision": 0.9356437884824339,
+        "volume_rel_err": 0.03857999294698484,
+        "pred_volume_ml": 88.352,
+        "gt_volume_ml": 85.07000000000001,
+        "hd95": 1.4142135623730951,
+        "nsd": 0.972585469557264,
+        "drift_outside_extent_frac": 0.0025805867439333574,
+        "drift_max_mm": 5.0,
+        "failed": false
+      },
+      "state5": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 186.411469922401,
+        "shared_execution_seconds": 186.411469922401,
+        "case_load_seconds": 0.9030023207888007,
+        "point_ijk": [
+          123,
+          75,
+          78
+        ],
+        "point_bank_index": 2,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 85.07000000000001,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.0,
+        "stability_failure_by_modality": {
+          "t1": 0.0,
+          "t1ce": 0.0,
+          "t2": 0.0,
+          "flair": 0.0
+        },
+        "center_failed_runtime_hotfix_count": 0
+      }
+    },
+    "BraTS2021_00840": {
+      "state2": {
+        "evaluation_schema_version": 4,
+        "run_signature": "8ae48487adab45d2cde81273e1930a888bf3b29d482034b029c95cfb9d209f69",
+        "seconds": 70.07731477636844,
+        "case_load_seconds": 0.7084298320114613,
+        "point_ijk": [
+          113,
+          115,
+          97
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 57755537408,
+        "gpu_peak_reserved_bytes": 58848182272,
+        "dice": 0.15616424250225255,
+        "iou": 0.08469531077658543,
+        "sensitivity": 1.0,
+        "precision": 0.08469531077658543,
+        "volume_rel_err": 10.807029112129504,
+        "pred_volume_ml": 1432.476,
+        "gt_volume_ml": 121.324,
+        "hd95": 78.21764506810467,
+        "nsd": 0.027788453868410938,
+        "drift_outside_extent_frac": 0.6551949212412633,
+        "drift_max_mm": 61.0,
+        "failed": false,
+        "state1_modality_three_view": {
+          "t1": {
+            "dice": 0.15640915399128638,
+            "iou": 0.08483940692692457,
+            "sensitivity": 1.0,
+            "precision": 0.08483940692692457,
+            "volume_rel_err": 10.786975371731891,
+            "pred_volume_ml": 1430.0430000000001,
+            "gt_volume_ml": 121.324,
+            "hd95": 78.26237921249263,
+            "nsd": 0.028464735113771757,
+            "drift_outside_extent_frac": 0.6550082759749183,
+            "drift_max_mm": 61.0,
+            "failed": false
+          },
+          "t1ce": {
+            "dice": 0.15638180486949707,
+            "iou": 0.0848233138957643,
+            "sensitivity": 0.9999340608618246,
+            "precision": 0.08482378836144572,
+            "volume_rel_err": 10.788368336025847,
+            "pred_volume_ml": 1430.212,
+            "gt_volume_ml": 121.324,
+            "hd95": 78.19207120929845,
+            "nsd": 0.03214327213571926,
+            "drift_outside_extent_frac": 0.6554874382259414,
+            "drift_max_mm": 60.0,
+            "failed": false
+          },
+          "t2": {
+            "dice": 0.15615750897599345,
+            "iou": 0.08469134957903532,
+            "sensitivity": 1.0,
+            "precision": 0.08469134957903532,
+            "volume_rel_err": 10.807581352411724,
+            "pred_volume_ml": 1432.5430000000001,
+            "gt_volume_ml": 121.324,
+            "hd95": 78.22148020640266,
+            "nsd": 0.02712478706824689,
+            "drift_outside_extent_frac": 0.6550023280278497,
+            "drift_max_mm": 61.0,
+            "failed": false
+          },
+          "flair": {
+            "dice": 0.15606330054251177,
+            "iou": 0.08463593169354879,
+            "sensitivity": 1.0,
+            "precision": 0.08463593169354879,
+            "volume_rel_err": 10.815312716362797,
+            "pred_volume_ml": 1433.481,
+            "gt_volume_ml": 121.324,
+            "hd95": 78.28793010419933,
+            "nsd": 0.026602991477766826,
+            "drift_outside_extent_frac": 0.6551694790513443,
+            "drift_max_mm": 61.0,
+            "failed": false
+          }
+        },
+        "state1_modality_view": {
+          "t1": {
+            "axial": {
+              "dice": 0.15795627052179054,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.15678594182315367,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.15687047799211373,
+              "failed": false
+            }
+          },
+          "t1ce": {
+            "axial": {
+              "dice": 0.1438800758540373,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.15666896528568736,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.15667920668559937,
+              "failed": false
+            }
+          },
+          "t2": {
+            "axial": {
+              "dice": 0.15844433996761217,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.1563803459565363,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.15626344356087243,
+              "failed": false
+            }
+          },
+          "flair": {
+            "axial": {
+              "dice": 0.15392783134387147,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.1560557727927557,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.1563045931697664,
+              "failed": false
+            }
+          }
+        }
+      },
+      "state3": {
+        "evaluation_schema_version": 4,
+        "run_signature": "d60cadd973391744db2d0c6a93252ce2c0f4875c42a798ea9a31ce05dc70a52f",
+        "seconds": 187.99592771939933,
+        "shared_execution_seconds": 187.99592771939933,
+        "case_load_seconds": 0.6807267963886261,
+        "point_ijk": [
+          113,
+          115,
+          97
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.9088376783323139,
+        "iou": 0.8329078637386278,
+        "sensitivity": 0.9062757574758498,
+        "precision": 0.911414124668435,
+        "volume_rel_err": 0.005637796314002176,
+        "pred_volume_ml": 120.64,
+        "gt_volume_ml": 121.324,
+        "hd95": 3.605551275463989,
+        "nsd": 0.8742924644386474,
+        "drift_outside_extent_frac": 0.0008372015915119363,
+        "drift_max_mm": 2.0,
+        "failed": false
+      },
+      "state4": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 187.99592771939933,
+        "shared_execution_seconds": 187.99592771939933,
+        "case_load_seconds": 0.6807267963886261,
+        "point_ijk": [
+          113,
+          115,
+          97
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 121.324,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      },
+      "state5": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 187.99592771939933,
+        "shared_execution_seconds": 187.99592771939933,
+        "case_load_seconds": 0.6807267963886261,
+        "point_ijk": [
+          113,
+          115,
+          97
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 121.324,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.08333333333333333,
+        "stability_failure_by_modality": {
+          "t1": 0.0,
+          "t1ce": 0.0,
+          "t2": 0.16666666666666666,
+          "flair": 0.16666666666666666
+        },
+        "center_failed_runtime_hotfix_count": 1
+      }
+    },
+    "BraTS2021_01179": {
+      "state2": {
+        "evaluation_schema_version": 4,
+        "run_signature": "8ae48487adab45d2cde81273e1930a888bf3b29d482034b029c95cfb9d209f69",
+        "seconds": 70.15909302979708,
+        "case_load_seconds": 0.7372692236676812,
+        "point_ijk": [
+          150,
+          88,
+          32
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 57755537408,
+        "gpu_peak_reserved_bytes": 58848182272,
+        "dice": 0.1273714217199348,
+        "iou": 0.06801745054906744,
+        "sensitivity": 0.9996452712689435,
+        "precision": 0.06801909227867647,
+        "volume_rel_err": 13.696539424157027,
+        "pred_volume_ml": 1491.493,
+        "gt_volume_ml": 101.486,
+        "hd95": 76.16429609731846,
+        "nsd": 0.10502821796384275,
+        "drift_outside_extent_frac": 0.8163611897608638,
+        "drift_max_mm": 76.0,
+        "failed": false,
+        "state1_modality_three_view": {
+          "t1": {
+            "dice": 0.12690105805082996,
+            "iou": 0.0677492551027631,
+            "sensitivity": 0.9997043927241196,
+            "precision": 0.06775061235719457,
+            "volume_rel_err": 13.755651025757247,
+            "pred_volume_ml": 1497.492,
+            "gt_volume_ml": 101.486,
+            "hd95": 76.23122715211328,
+            "nsd": 0.10387788582705247,
+            "drift_outside_extent_frac": 0.8167569509553306,
+            "drift_max_mm": 76.0,
+            "failed": false
+          },
+          "t1ce": {
+            "dice": 0.1270633200213893,
+            "iou": 0.06784175961722334,
+            "sensitivity": 0.999783221331021,
+            "precision": 0.06784275757300197,
+            "volume_rel_err": 13.73677157440435,
+            "pred_volume_ml": 1495.576,
+            "gt_volume_ml": 101.486,
+            "hd95": 76.24303246854758,
+            "nsd": 0.10384700911718923,
+            "drift_outside_extent_frac": 0.8164967878596607,
+            "drift_max_mm": 76.0,
+            "failed": false
+          },
+          "t2": {
+            "dice": 0.12827722519362225,
+            "iou": 0.06853430802907873,
+            "sensitivity": 0.999536881934454,
+            "precision": 0.06853648434908279,
+            "volume_rel_err": 13.584011587805215,
+            "pred_volume_ml": 1480.073,
+            "gt_volume_ml": 101.486,
+            "hd95": 75.96940167031417,
+            "nsd": 0.10587849824987614,
+            "drift_outside_extent_frac": 0.8152854622711178,
+            "drift_max_mm": 76.0,
+            "failed": false
+          },
+          "flair": {
+            "dice": 0.1283201601408065,
+            "iou": 0.06855881941350611,
+            "sensitivity": 0.9992708353861617,
+            "precision": 0.06856224938696782,
+            "volume_rel_err": 13.574650690735668,
+            "pred_volume_ml": 1479.123,
+            "gt_volume_ml": 101.486,
+            "hd95": 75.9670981412348,
+            "nsd": 0.10818911572217749,
+            "drift_outside_extent_frac": 0.815869944554983,
+            "drift_max_mm": 75.0,
+            "failed": false
+          }
+        },
+        "state1_modality_view": {
+          "t1": {
+            "axial": {
+              "dice": 0.17737604859386635,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.12635590206299546,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.12625232667188996,
+              "failed": false
+            }
+          },
+          "t1ce": {
+            "axial": {
+              "dice": 0.1627285849987122,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.12646429005582552,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.12655020128676298,
+              "failed": false
+            }
+          },
+          "t2": {
+            "axial": {
+              "dice": 0.7030775132040955,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.12661817500702402,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.12671289597779994,
+              "failed": false
+            }
+          },
+          "flair": {
+            "axial": {
+              "dice": 0.818981669680446,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.1267250792031745,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.1266180257135488,
+              "failed": false
+            }
+          }
+        }
+      },
+      "state3": {
+        "evaluation_schema_version": 4,
+        "run_signature": "d60cadd973391744db2d0c6a93252ce2c0f4875c42a798ea9a31ce05dc70a52f",
+        "seconds": 185.66858165431768,
+        "shared_execution_seconds": 185.66858165431768,
+        "case_load_seconds": 0.6678917286917567,
+        "point_ijk": [
+          150,
+          88,
+          32
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 101.486,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      },
+      "state4": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 185.66858165431768,
+        "shared_execution_seconds": 185.66858165431768,
+        "case_load_seconds": 0.6678917286917567,
+        "point_ijk": [
+          150,
+          88,
+          32
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 101.486,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      },
+      "state5": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 185.66858165431768,
+        "shared_execution_seconds": 185.66858165431768,
+        "case_load_seconds": 0.6678917286917567,
+        "point_ijk": [
+          150,
+          88,
+          32
+        ],
+        "point_bank_index": 1,
+        "point_type": "boundary",
+        "subregion": "ED",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 101.486,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true,
+        "stability_failure_rate": 0.2916666666666667,
+        "stability_failure_by_modality": {
+          "t1": 0.16666666666666666,
+          "t1ce": 0.3333333333333333,
+          "t2": 0.3333333333333333,
+          "flair": 0.3333333333333333
+        },
+        "center_failed_runtime_hotfix_count": 0
+      }
+    },
+    "BraTS2021_01640": {
+      "state2": {
+        "evaluation_schema_version": 4,
+        "run_signature": "8ae48487adab45d2cde81273e1930a888bf3b29d482034b029c95cfb9d209f69",
+        "seconds": 69.84912091027945,
+        "case_load_seconds": 0.9556520823389292,
+        "point_ijk": [
+          163,
+          120,
+          91
+        ],
+        "point_bank_index": 8,
+        "point_type": "inner",
+        "subregion": "NCR",
+        "gpu_peak_allocated_bytes": 57755537408,
+        "gpu_peak_reserved_bytes": 58848182272,
+        "dice": 0.5747549980399843,
+        "iou": 0.40326750646350185,
+        "sensitivity": 0.4038895928598975,
+        "precision": 0.9961951352085882,
+        "volume_rel_err": 0.5945677924081317,
+        "pred_volume_ml": 7.359,
+        "gt_volume_ml": 18.151,
+        "hd95": 14.594519519326424,
+        "nsd": 0.43332178732248006,
+        "drift_outside_extent_frac": 0.0,
+        "drift_max_mm": 0.0,
+        "failed": false,
+        "state1_modality_three_view": {
+          "t1": {
+            "dice": 0.5250010008407062,
+            "iou": 0.35593312343936595,
+            "sensitivity": 0.3612473141975649,
+            "precision": 0.9603104862331576,
+            "volume_rel_err": 0.6238223789322902,
+            "pred_volume_ml": 6.828,
+            "gt_volume_ml": 18.151,
+            "hd95": 13.0,
+            "nsd": 0.42095254559598927,
+            "drift_outside_extent_frac": 0.0,
+            "drift_max_mm": 0.0,
+            "failed": false
+          },
+          "t1ce": {
+            "dice": 0.4806227504812924,
+            "iou": 0.31632877919788455,
+            "sensitivity": 0.31634620682056086,
+            "precision": 0.9998258749782344,
+            "volume_rel_err": 0.6835986997961545,
+            "pred_volume_ml": 5.743,
+            "gt_volume_ml": 18.151,
+            "hd95": 16.283423471229753,
+            "nsd": 0.33036191834551615,
+            "drift_outside_extent_frac": 0.0,
+            "drift_max_mm": 0.0,
+            "failed": false
+          },
+          "t2": {
+            "dice": 0.6018063336000915,
+            "iou": 0.4304170073589534,
+            "sensitivity": 0.4350173544157347,
+            "precision": 0.9760197775030902,
+            "volume_rel_err": 0.5542945292270398,
+            "pred_volume_ml": 8.09,
+            "gt_volume_ml": 18.151,
+            "hd95": 13.490737563232042,
+            "nsd": 0.47050298380221656,
+            "drift_outside_extent_frac": 0.0,
+            "drift_max_mm": 0.0,
+            "failed": false
+          },
+          "flair": {
+            "dice": 0.6687178019461935,
+            "iou": 0.5023110824465227,
+            "sensitivity": 0.5149027601785026,
+            "precision": 0.9535761656973778,
+            "volume_rel_err": 0.4600297504269737,
+            "pred_volume_ml": 9.801,
+            "gt_volume_ml": 18.151,
+            "hd95": 10.816653826391969,
+            "nsd": 0.5659722222222222,
+            "drift_outside_extent_frac": 0.0,
+            "drift_max_mm": 0.0,
+            "failed": false
+          }
+        },
+        "state1_modality_view": {
+          "t1": {
+            "axial": {
+              "dice": 0.4981607128259626,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.4244492440604752,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.02486750051547557,
+              "failed": false
+            }
+          },
+          "t1ce": {
+            "axial": {
+              "dice": 0.4819446164004787,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.4925670625363342,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.4727456258411844,
+              "failed": false
+            }
+          },
+          "t2": {
+            "axial": {
+              "dice": 0.6036443953616786,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.6126810380133288,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.5731541009156439,
+              "failed": false
+            }
+          },
+          "flair": {
+            "axial": {
+              "dice": 0.6738279860567689,
+              "failed": false
+            },
+            "coronal": {
+              "dice": 0.7141506268492817,
+              "failed": false
+            },
+            "sagittal": {
+              "dice": 0.6006200776878943,
+              "failed": false
+            }
+          }
+        }
+      },
+      "state3": {
+        "evaluation_schema_version": 4,
+        "run_signature": "d60cadd973391744db2d0c6a93252ce2c0f4875c42a798ea9a31ce05dc70a52f",
+        "seconds": 186.26236581336707,
+        "shared_execution_seconds": 186.26236581336707,
+        "case_load_seconds": 0.7884323662146926,
+        "point_ijk": [
+          163,
+          120,
+          91
+        ],
+        "point_bank_index": 8,
+        "point_type": "inner",
+        "subregion": "NCR",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.7095268693564206,
+        "iou": 0.5498191729126265,
+        "sensitivity": 0.5779295906561622,
+        "precision": 0.9187248204589245,
+        "volume_rel_err": 0.37094374965566634,
+        "pred_volume_ml": 11.418000000000001,
+        "gt_volume_ml": 18.151,
+        "hd95": 10.198039027185569,
+        "nsd": 0.6554362104937794,
+        "drift_outside_extent_frac": 0.00017516202487300754,
+        "drift_max_mm": 1.0,
+        "failed": false
+      },
+      "state4": {
+        "evaluation_schema_version": 4,
+        "run_signature": "b81c31776dec8a7f51dbe32a49e2f26a8d371259bfad9f950efded71a8f5456d",
+        "seconds": 186.26236581336707,
+        "shared_execution_seconds": 186.26236581336707,
+        "case_load_seconds": 0.7884323662146926,
+        "point_ijk": [
+          163,
+          120,
+          91
+        ],
+        "point_bank_index": 8,
+        "point_type": "inner",
+        "subregion": "NCR",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.0,
+        "iou": 0.0,
+        "sensitivity": 0.0,
+        "precision": null,
+        "volume_rel_err": 1.0,
+        "pred_volume_ml": 0.0,
+        "gt_volume_ml": 18.151,
+        "hd95": null,
+        "nsd": null,
+        "drift_outside_extent_frac": null,
+        "drift_max_mm": null,
+        "failed": true
+      },
+      "state5": {
+        "evaluation_schema_version": 4,
+        "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+        "seconds": 186.26236581336707,
+        "shared_execution_seconds": 186.26236581336707,
+        "case_load_seconds": 0.7884323662146926,
+        "point_ijk": [
+          163,
+          120,
+          91
+        ],
+        "point_bank_index": 8,
+        "point_type": "inner",
+        "subregion": "NCR",
+        "gpu_peak_allocated_bytes": 76463432192,
+        "gpu_peak_reserved_bytes": 80807460864,
+        "dice": 0.7231013705886248,
+        "iou": 0.5662950479647394,
+        "sensitivity": 0.6016748388518539,
+        "precision": 0.905931148900871,
+        "volume_rel_err": 0.33584926450333313,
+        "pred_volume_ml": 12.055,
+        "gt_volume_ml": 18.151,
+        "hd95": 8.306623862918075,
+        "nsd": 0.6724241513968159,
+        "drift_outside_extent_frac": 0.002903359601824969,
+        "drift_max_mm": 2.0,
+        "failed": false,
+        "stability_failure_rate": 0.0,
+        "stability_failure_by_modality": {
+          "t1": 0.0,
+          "t1ce": 0.0,
+          "t2": 0.0,
+          "flair": 0.0
+        },
+        "center_failed_runtime_hotfix_count": 0
+      }
+    }
+  }
+}

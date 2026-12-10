@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Validation results (125 patients, patient-level). HD95 is computed over definable outputs only. CI, confidence interval.}
+\label{tab:val}
+\small
+\begin{tabular}{lccc}
+\toprule
+Configuration & Dice (95\% CI) & HD95 (mm) & Failure rate \\
+\midrule
+State 2: frozen model, equal averaging & 0.188 (0.164--0.215) & -- & 0.000 \\
+State 3: adapted model, equal averaging & 0.879 (0.857--0.899) & 6.32 & 0.000 \\
+State 4: learned fusion & 0.875 (0.847--0.898) & 5.16 & 0.012 \\
+State 5: stability-aware fusion & 0.880 (0.856--0.901) & 5.31 & 0.008 \\
+\bottomrule
+\end{tabular}
+\end{table}

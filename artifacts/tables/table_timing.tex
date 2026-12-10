@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Computational cost of State~5 on one validation patient (one warm-up, three measured repeats; mean of the repeats).}
+\label{tab:timing}
+\small
+\begin{tabular}{lrr}
+\toprule
+Component & Seconds & Share \\
+\midrule
+Load and normalise four sequences & 0.70 & 0.4\% \\
+12 candidates + 24 shifted propagations & 164.75 & 93.1\% \\
+Fusion feature construction and inference & 11.42 & 6.5\% \\
+Post-processing & 0.07 & 0.0\% \\
+Center-failed repair & 0.00 & 0.0\% \\
+\textbf{Total end-to-end} & \textbf{176.94} & 100.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}

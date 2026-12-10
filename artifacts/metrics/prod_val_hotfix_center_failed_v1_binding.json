@@ -1,0 +1,62 @@
+{
+  "binding_schema_version": 2,
+  "checkpoints": {
+    "fusion_full": {
+      "path": "/workspace/sajjad/sam_bts/runs/checkpoints/fusion_full_main/fusion_final.pt",
+      "sha256": "a9d3ad70adf7801c54eb6f6b0f39cf2afb7010da2d6e0d9a797645c09b2686a6"
+    },
+    "fusion_full_training_provenance": {
+      "copied_hotfix_lock_path": "/workspace/sajjad/sam_bts/runs/checkpoints/fusion_full_main/HOTFIX_LOCK.json",
+      "copied_hotfix_lock_sha256": "3ef563991b48bd271de7765314dc475c6764fe91dd457c13511dcf983b499749",
+      "external_hotfix_lock_sha256": "bfc8746b573339e743a666c8aa27580dfe7036de4828b44e9950a7947f95255a",
+      "path": "/workspace/sajjad/sam_bts/runs/checkpoints/fusion_full_main/fusion_run_config.json",
+      "sha256": "d3454b8a38432bb806591df17c3f8812e3bf57726e86fce6c2315832e5b39b3c",
+      "source_drift_compatibility": true,
+      "source_sha256": "edbed53d2fe18494f2e509fca05e878a89363dd2320043122836d5fbe1efd036",
+      "stage05_launcher_changed_after_stage04": true,
+      "stage05_launcher_hash_active": "79019bf8d27c1e964f27bd7675da3c42c9672fe7bf4ac6bfb6cf3158d602b1ad",
+      "stage05_launcher_hash_at_stage04": "1d903bf38e50802e65ffe73b436ab069e6f5fadcff1133bff031d8ae0372c824"
+    },
+    "lora": {
+      "path": "/workspace/sajjad/sam_bts/runs/checkpoints/lora_main/lora_best.pt",
+      "sha256": "f57b9c73b93fecc99e9fa86e5a6589eaf770b4f0c83a8d60bacc87f51b4b4f7c"
+    }
+  },
+  "contract": "Full Fusion trained with repaired train/validation bundles; all four State-5 validation shards consumed repaired validation packets; online State-5 evaluation must use center_failed_v1.",
+  "fusion_source_drift_compatibility": true,
+  "hotfix_id": "center_failed_v1",
+  "hotfix_lock_path": "/workspace/sajjad/sam_bts/runs/production/hotfix_center_failed_v1/HOTFIX_LOCK.json",
+  "hotfix_lock_sha256": "bfc8746b573339e743a666c8aa27580dfe7036de4828b44e9950a7947f95255a",
+  "repaired_validation_bundle": {
+    "packet_count": 250,
+    "packet_tree_sha256": "7a0afe48a628e36cb981def8d8923b767b6e54e6be9222c51d078d0facd7f8d8",
+    "path": "/workspace/sajjad/sam_bts/runs/production/hotfix_center_failed_v1/bundle/val"
+  },
+  "selected_state": "state5",
+  "selection_lock_path": "/workspace/sajjad/sam_bts/runs/metrics/prod_val_selection_lock.json",
+  "selection_lock_sha256": "892de7dcb94312520f4682d34dcc372e01df529d9cdc4317a7d2aec5c9b73ac7",
+  "source_sha256": "edbed53d2fe18494f2e509fca05e878a89363dd2320043122836d5fbe1efd036",
+  "upstream_artifact_source_sha256": "1cd93ade7d75d7c42d90a5ef898a26e6dea9dba5f059f3cf03d4b8e13b526845",
+  "validation_shard_provenance": {
+    "part0": {
+      "path": "/workspace/sajjad/sam_bts/runs/metrics/prod_val_part0_provenance.json",
+      "sha256": "f82088f7c38134a844d6c2c795d5f9d40bc21dcb0ab7ad791bc904db3628e96b",
+      "stability_root": "/workspace/sajjad/sam_bts/runs/production/hotfix_center_failed_v1/bundle/val"
+    },
+    "part1": {
+      "path": "/workspace/sajjad/sam_bts/runs/metrics/prod_val_part1_provenance.json",
+      "sha256": "f50df192dd6e149dc06eec851f2ec74aa17a57c73ce5cf0b9ba30b0bd13dd135",
+      "stability_root": "/workspace/sajjad/sam_bts/runs/production/hotfix_center_failed_v1/bundle/val"
+    },
+    "part2": {
+      "path": "/workspace/sajjad/sam_bts/runs/metrics/prod_val_part2_provenance.json",
+      "sha256": "7a08ed022b21e2985937f8262272c9c6d4c84938b77991905bff1cd120f812c3",
+      "stability_root": "/workspace/sajjad/sam_bts/runs/production/hotfix_center_failed_v1/bundle/val"
+    },
+    "part3": {
+      "path": "/workspace/sajjad/sam_bts/runs/metrics/prod_val_part3_provenance.json",
+      "sha256": "08a87bd982be074e84975ade415278815bbbf6cbc17fe04ad6b8def66c82a679",
+      "stability_root": "/workspace/sajjad/sam_bts/runs/production/hotfix_center_failed_v1/bundle/val"
+    }
+  }
+}

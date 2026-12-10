@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "single-point-bts"
+version = "1.0.0"
+description = "Single-point volumetric brain-tumour segmentation from multiparametric MRI with an adapted SAM 2.1 foundation model"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Sajjad Rahmani", email = "rahmani.sajjad.dev@gmail.com" },
+]
+keywords = [
+  "brain tumour segmentation",
+  "BraTS 2021",
+  "SAM 2.1",
+  "foundation model",
+  "point prompt",
+  "low-rank adaptation",
+  "medical image analysis",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.urls]
+Homepage = "https://github.com/RahmaniSajjad/BrainTumorSegmentation"
+"Bug Tracker" = "https://github.com/RahmaniSajjad/BrainTumorSegmentation/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["paths"]
+packages = ["sam21", "data", "eval", "fusion", "private"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+src = ["src", "scripts", "tests"]
+extend-exclude = [
+  "env",
+  "runs",
+  "artifacts",
+  "private_preprocessing/bts",
+]
+
+[tool.ruff.lint]
+# This is a research artifact whose code is preserved as it produced the frozen
+# results.  CI enforces the checks that catch real breakage (syntax errors and
+# undefined names); the full style set is available with `make lint-strict`.
+select = ["E9", "F63", "F7", "F82"]
+ignore = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-ra"
+markers = [
+  "gpu: requires a CUDA device",
+  "slow: long-running integration test",
+  "data: requires the BraTS 2021 data set",
+]

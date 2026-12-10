@@ -1,0 +1,31 @@
+# Environment for the private-case preprocessing package (`preprocessing/bts`).
+# This is the CPU pipeline used for DICOM conversion, registration,
+# brain extraction, normalisation and quality control. It is independent of the
+# GPU method environment in requirements/method.txt.
+#
+#   python3 -m venv .venv-preproc
+#   . .venv-preproc/bin/activate
+#   pip install -r requirements/preprocessing.txt
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.8.0
+torchvision==0.23.0
+
+pydicom==3.0.2
+nibabel==5.4.2
+SimpleITK==2.5.6
+dcm2niix==1.0.20260724
+
+numpy==2.4.4
+scipy==1.18.0
+scikit-image==0.26.0
+scikit-learn==1.9.0
+matplotlib==3.11.1
+Pillow==12.2.0
+
+# Brain extraction (pulls nnunetv2 + batchgenerators).
+HD-BET==2.0.1
+
+# Algebraic-multigrid preconditioner for skimage's random_walker cg_mg mode.
+pyamg>=5.2

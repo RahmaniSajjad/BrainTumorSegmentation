@@ -1,0 +1,1252 @@
+{
+  "eligible": [
+    "BraTS-GLI-00020-100",
+    "BraTS-GLI-00096-100",
+    "BraTS-GLI-00469-100",
+    "BraTS-GLI-00517-100",
+    "BraTS-GLI-00528-100",
+    "BraTS-GLI-00557-100",
+    "BraTS-GLI-02060-100",
+    "BraTS-GLI-02071-100",
+    "BraTS-GLI-02091-100",
+    "BraTS-GLI-02102-100",
+    "BraTS-GLI-02108-100",
+    "BraTS-GLI-02116-100",
+    "BraTS-GLI-02120-100",
+    "BraTS-GLI-02132-100",
+    "BraTS-GLI-02139-100",
+    "BraTS-GLI-02141-100",
+    "BraTS-GLI-02143-100",
+    "BraTS-GLI-02156-100",
+    "BraTS-GLI-02157-100"
+  ],
+  "skipped": [
+    {
+      "case": "BraTS-GLI-00005-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 22.96,
+        "cavity": 4.25,
+        "healthy": 1181.78
+      }
+    },
+    {
+      "case": "BraTS-GLI-00006-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 17.91,
+        "cavity": 22.07,
+        "healthy": 1393.91
+      }
+    },
+    {
+      "case": "BraTS-GLI-00008-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.14,
+        "necrotic": 0.0,
+        "edema": 6.98,
+        "cavity": 1.82,
+        "healthy": 1371.75
+      }
+    },
+    {
+      "case": "BraTS-GLI-00009-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 6.31,
+        "necrotic": 0.18,
+        "edema": 73.17,
+        "cavity": 2.98,
+        "healthy": 1199.21
+      }
+    },
+    {
+      "case": "BraTS-GLI-00027-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 4.39,
+        "necrotic": 0.0,
+        "edema": 35.04,
+        "cavity": 3.23,
+        "healthy": 1550.03
+      }
+    },
+    {
+      "case": "BraTS-GLI-00033-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 14.26,
+        "cavity": 71.53,
+        "healthy": 1329.05
+      }
+    },
+    {
+      "case": "BraTS-GLI-00046-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 6.19,
+        "necrotic": 0.06,
+        "edema": 20.85,
+        "cavity": 4.29,
+        "healthy": 1259.29
+      }
+    },
+    {
+      "case": "BraTS-GLI-00060-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 9.8,
+        "necrotic": 0.17,
+        "edema": 65.04,
+        "cavity": 1.64,
+        "healthy": 1540.04
+      }
+    },
+    {
+      "case": "BraTS-GLI-00063-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.87,
+        "necrotic": 0.11,
+        "edema": 9.93,
+        "cavity": 0.0,
+        "healthy": 1698.23
+      }
+    },
+    {
+      "case": "BraTS-GLI-00078-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 67.56,
+        "cavity": 4.77,
+        "healthy": 1450.42
+      }
+    },
+    {
+      "case": "BraTS-GLI-00080-100",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 9.2,
+        "necrotic": 4.11,
+        "edema": 25.18,
+        "cavity": 1.53,
+        "healthy": 1329.72
+      }
+    },
+    {
+      "case": "BraTS-GLI-00085-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 12.47,
+        "cavity": 15.51,
+        "healthy": 1597.18
+      }
+    },
+    {
+      "case": "BraTS-GLI-00463-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 15.67,
+        "necrotic": 0.31,
+        "edema": 32.99,
+        "cavity": 2.04,
+        "healthy": 1589.59
+      }
+    },
+    {
+      "case": "BraTS-GLI-00472-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 10.09,
+        "cavity": 15.52,
+        "healthy": 1662.2
+      }
+    },
+    {
+      "case": "BraTS-GLI-00483-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.71,
+        "necrotic": 0.0,
+        "edema": 55.27,
+        "cavity": 1.54,
+        "healthy": 1515.82
+      }
+    },
+    {
+      "case": "BraTS-GLI-00485-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 2.83,
+        "necrotic": 0.43,
+        "edema": 14.95,
+        "cavity": 3.74,
+        "healthy": 1357.64
+      }
+    },
+    {
+      "case": "BraTS-GLI-00491-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 8.81,
+        "necrotic": 0.0,
+        "edema": 43.24,
+        "cavity": 7.94,
+        "healthy": 1489.39
+      }
+    },
+    {
+      "case": "BraTS-GLI-00498-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 4.82,
+        "necrotic": 0.01,
+        "edema": 13.72,
+        "cavity": 16.25,
+        "healthy": 1426.15
+      }
+    },
+    {
+      "case": "BraTS-GLI-00505-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.08,
+        "necrotic": 0.0,
+        "edema": 25.44,
+        "cavity": 13.81,
+        "healthy": 1330.83
+      }
+    },
+    {
+      "case": "BraTS-GLI-00506-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 20.46,
+        "necrotic": 0.0,
+        "edema": 4.03,
+        "cavity": 43.05,
+        "healthy": 1457.93
+      }
+    },
+    {
+      "case": "BraTS-GLI-00507-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.7,
+        "necrotic": 0.0,
+        "edema": 14.44,
+        "cavity": 5.83,
+        "healthy": 1289.86
+      }
+    },
+    {
+      "case": "BraTS-GLI-00511-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 13.37,
+        "cavity": 8.84,
+        "healthy": 1816.35
+      }
+    },
+    {
+      "case": "BraTS-GLI-00512-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.12,
+        "necrotic": 0.0,
+        "edema": 46.98,
+        "cavity": 18.12,
+        "healthy": 1254.03
+      }
+    },
+    {
+      "case": "BraTS-GLI-00518-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.5,
+        "necrotic": 0.0,
+        "edema": 3.43,
+        "cavity": 4.37,
+        "healthy": 1543.39
+      }
+    },
+    {
+      "case": "BraTS-GLI-00529-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.5,
+        "necrotic": 0.0,
+        "edema": 43.5,
+        "cavity": 1.25,
+        "healthy": 1505.07
+      }
+    },
+    {
+      "case": "BraTS-GLI-00533-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 31.75,
+        "necrotic": 2.97,
+        "edema": 26.84,
+        "cavity": 2.06,
+        "healthy": 1472.98
+      }
+    },
+    {
+      "case": "BraTS-GLI-00543-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 37.88,
+        "cavity": 12.85,
+        "healthy": 1372.9
+      }
+    },
+    {
+      "case": "BraTS-GLI-00547-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 16.88,
+        "necrotic": 2.45,
+        "edema": 167.02,
+        "cavity": 0.65,
+        "healthy": 1172.42
+      }
+    },
+    {
+      "case": "BraTS-GLI-00548-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 13.18,
+        "cavity": 11.51,
+        "healthy": 1498.99
+      }
+    },
+    {
+      "case": "BraTS-GLI-00549-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 7.97,
+        "cavity": 5.74,
+        "healthy": 1446.64
+      }
+    },
+    {
+      "case": "BraTS-GLI-00553-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 13.45,
+        "cavity": 19.34,
+        "healthy": 1513.5
+      }
+    },
+    {
+      "case": "BraTS-GLI-00556-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 2.4,
+        "necrotic": 0.0,
+        "edema": 31.07,
+        "cavity": 0.67,
+        "healthy": 1617.52
+      }
+    },
+    {
+      "case": "BraTS-GLI-02061-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.43,
+        "necrotic": 0.0,
+        "edema": 21.29,
+        "cavity": 8.38,
+        "healthy": 1360.6
+      }
+    },
+    {
+      "case": "BraTS-GLI-02062-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.06,
+        "necrotic": 0.0,
+        "edema": 26.52,
+        "cavity": 2.79,
+        "healthy": 1251.59
+      }
+    },
+    {
+      "case": "BraTS-GLI-02063-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 10.02,
+        "necrotic": 0.06,
+        "edema": 98.22,
+        "cavity": 1.63,
+        "healthy": 1405.08
+      }
+    },
+    {
+      "case": "BraTS-GLI-02064-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 16.1,
+        "cavity": 18.79,
+        "healthy": 1313.95
+      }
+    },
+    {
+      "case": "BraTS-GLI-02066-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 27.9,
+        "necrotic": 0.85,
+        "edema": 141.96,
+        "cavity": 0.0,
+        "healthy": 1104.54
+      }
+    },
+    {
+      "case": "BraTS-GLI-02068-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.22,
+        "necrotic": 0.0,
+        "edema": 28.52,
+        "cavity": 11.58,
+        "healthy": 1409.37
+      }
+    },
+    {
+      "case": "BraTS-GLI-02069-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.96,
+        "necrotic": 0.0,
+        "edema": 55.9,
+        "cavity": 0.86,
+        "healthy": 1195.28
+      }
+    },
+    {
+      "case": "BraTS-GLI-02070-100",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 19.52,
+        "necrotic": 15.99,
+        "edema": 32.5,
+        "cavity": 4.43,
+        "healthy": 1239.57
+      }
+    },
+    {
+      "case": "BraTS-GLI-02072-100",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 10.49,
+        "necrotic": 0.82,
+        "edema": 22.85,
+        "cavity": 2.54,
+        "healthy": 1174.22
+      }
+    },
+    {
+      "case": "BraTS-GLI-02074-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 17.65,
+        "necrotic": 0.42,
+        "edema": 63.88,
+        "cavity": 3.34,
+        "healthy": 1318.39
+      }
+    },
+    {
+      "case": "BraTS-GLI-02076-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 14.3,
+        "necrotic": 0.0,
+        "edema": 157.66,
+        "cavity": 23.53,
+        "healthy": 886.81
+      }
+    },
+    {
+      "case": "BraTS-GLI-02077-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.58,
+        "necrotic": 0.0,
+        "edema": 57.47,
+        "cavity": 16.65,
+        "healthy": 1059.93
+      }
+    },
+    {
+      "case": "BraTS-GLI-02078-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 21.07,
+        "necrotic": 0.4,
+        "edema": 111.68,
+        "cavity": 38.91,
+        "healthy": 1209.15
+      }
+    },
+    {
+      "case": "BraTS-GLI-02079-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.26,
+        "necrotic": 0.12,
+        "edema": 250.54,
+        "cavity": 0.37,
+        "healthy": 1368.01
+      }
+    },
+    {
+      "case": "BraTS-GLI-02081-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.34,
+        "necrotic": 0.0,
+        "edema": 34.63,
+        "cavity": 22.19,
+        "healthy": 1305.58
+      }
+    },
+    {
+      "case": "BraTS-GLI-02082-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.41,
+        "necrotic": 0.0,
+        "edema": 107.08,
+        "cavity": 0.42,
+        "healthy": 1275.72
+      }
+    },
+    {
+      "case": "BraTS-GLI-02083-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.15,
+        "necrotic": 0.0,
+        "edema": 13.72,
+        "cavity": 1.99,
+        "healthy": 1398.95
+      }
+    },
+    {
+      "case": "BraTS-GLI-02084-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 3.85,
+        "necrotic": 0.02,
+        "edema": 17.55,
+        "cavity": 1.79,
+        "healthy": 1469.55
+      }
+    },
+    {
+      "case": "BraTS-GLI-02085-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 12.4,
+        "necrotic": 0.77,
+        "edema": 62.37,
+        "cavity": 3.48,
+        "healthy": 1332.46
+      }
+    },
+    {
+      "case": "BraTS-GLI-02086-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 26.34,
+        "necrotic": 5.15,
+        "edema": 63.76,
+        "cavity": 0.0,
+        "healthy": 1180.76
+      }
+    },
+    {
+      "case": "BraTS-GLI-02087-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 17.51,
+        "necrotic": 0.48,
+        "edema": 74.29,
+        "cavity": 0.39,
+        "healthy": 1367.47
+      }
+    },
+    {
+      "case": "BraTS-GLI-02088-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 5.06,
+        "necrotic": 2.4,
+        "edema": 114.84,
+        "cavity": 0.09,
+        "healthy": 1335.61
+      }
+    },
+    {
+      "case": "BraTS-GLI-02089-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.81,
+        "necrotic": 0.0,
+        "edema": 212.92,
+        "cavity": 21.45,
+        "healthy": 1032.59
+      }
+    },
+    {
+      "case": "BraTS-GLI-02092-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 11.54,
+        "necrotic": 0.0,
+        "edema": 59.12,
+        "cavity": 6.82,
+        "healthy": 1330.91
+      }
+    },
+    {
+      "case": "BraTS-GLI-02093-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 3.39,
+        "necrotic": 0.0,
+        "edema": 35.88,
+        "cavity": 40.67,
+        "healthy": 1518.88
+      }
+    },
+    {
+      "case": "BraTS-GLI-02096-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 18.95,
+        "necrotic": 0.0,
+        "edema": 139.93,
+        "cavity": 49.2,
+        "healthy": 1256.07
+      }
+    },
+    {
+      "case": "BraTS-GLI-02099-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 4.79,
+        "necrotic": 0.0,
+        "edema": 101.0,
+        "cavity": 0.2,
+        "healthy": 1283.21
+      }
+    },
+    {
+      "case": "BraTS-GLI-02100-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 12.43,
+        "cavity": 5.21,
+        "healthy": 1316.92
+      }
+    },
+    {
+      "case": "BraTS-GLI-02101-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.88,
+        "necrotic": 0.03,
+        "edema": 23.49,
+        "cavity": 20.13,
+        "healthy": 1304.46
+      }
+    },
+    {
+      "case": "BraTS-GLI-02103-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 3.23,
+        "necrotic": 0.26,
+        "edema": 26.01,
+        "cavity": 0.48,
+        "healthy": 1445.43
+      }
+    },
+    {
+      "case": "BraTS-GLI-02104-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 7.57,
+        "necrotic": 0.33,
+        "edema": 93.91,
+        "cavity": 3.11,
+        "healthy": 925.26
+      }
+    },
+    {
+      "case": "BraTS-GLI-02105-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.68,
+        "necrotic": 0.0,
+        "edema": 15.13,
+        "cavity": 0.45,
+        "healthy": 1372.96
+      }
+    },
+    {
+      "case": "BraTS-GLI-02106-100",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 6.56,
+        "necrotic": 0.94,
+        "edema": 34.68,
+        "cavity": 0.0,
+        "healthy": 1059.09
+      }
+    },
+    {
+      "case": "BraTS-GLI-02110-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 3.86,
+        "necrotic": 0.16,
+        "edema": 35.1,
+        "cavity": 0.0,
+        "healthy": 1257.47
+      }
+    },
+    {
+      "case": "BraTS-GLI-02111-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.06,
+        "necrotic": 0.0,
+        "edema": 17.22,
+        "cavity": 10.09,
+        "healthy": 1454.5
+      }
+    },
+    {
+      "case": "BraTS-GLI-02112-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 4.06,
+        "necrotic": 0.2,
+        "edema": 61.35,
+        "cavity": 1.34,
+        "healthy": 1173.03
+      }
+    },
+    {
+      "case": "BraTS-GLI-02114-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.24,
+        "necrotic": 0.0,
+        "edema": 101.59,
+        "cavity": 9.34,
+        "healthy": 1285.07
+      }
+    },
+    {
+      "case": "BraTS-GLI-02115-100",
+      "reasons": [
+        "infiltrative_edema: needs 2 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "reactive_edema: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 2.99,
+        "necrotic": 0.88,
+        "edema": 2.46,
+        "cavity": 0.07,
+        "healthy": 1405.56
+      }
+    },
+    {
+      "case": "BraTS-GLI-02118-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 45.84,
+        "necrotic": 1.42,
+        "edema": 110.08,
+        "cavity": 0.0,
+        "healthy": 1132.46
+      }
+    },
+    {
+      "case": "BraTS-GLI-02119-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 13.76,
+        "necrotic": 0.56,
+        "edema": 130.39,
+        "cavity": 0.19,
+        "healthy": 1149.59
+      }
+    },
+    {
+      "case": "BraTS-GLI-02123-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 12.67,
+        "cavity": 5.54,
+        "healthy": 1117.65
+      }
+    },
+    {
+      "case": "BraTS-GLI-02124-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 6.61,
+        "necrotic": 0.46,
+        "edema": 15.06,
+        "cavity": 7.77,
+        "healthy": 1253.25
+      }
+    },
+    {
+      "case": "BraTS-GLI-02128-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.13,
+        "necrotic": 0.0,
+        "edema": 60.99,
+        "cavity": 19.11,
+        "healthy": 1122.83
+      }
+    },
+    {
+      "case": "BraTS-GLI-02129-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.83,
+        "necrotic": 0.09,
+        "edema": 75.58,
+        "cavity": 0.0,
+        "healthy": 1307.89
+      }
+    },
+    {
+      "case": "BraTS-GLI-02131-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.0,
+        "necrotic": 0.0,
+        "edema": 10.87,
+        "cavity": 7.75,
+        "healthy": 1310.28
+      }
+    },
+    {
+      "case": "BraTS-GLI-02135-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 9.67,
+        "necrotic": 0.64,
+        "edema": 54.55,
+        "cavity": 0.0,
+        "healthy": 1277.2
+      }
+    },
+    {
+      "case": "BraTS-GLI-02136-100",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 15.12,
+        "necrotic": 5.45,
+        "edema": 14.97,
+        "cavity": 1.41,
+        "healthy": 1341.13
+      }
+    },
+    {
+      "case": "BraTS-GLI-02137-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 2.86,
+        "necrotic": 0.0,
+        "edema": 29.3,
+        "cavity": 27.7,
+        "healthy": 1411.25
+      }
+    },
+    {
+      "case": "BraTS-GLI-02138-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.74,
+        "necrotic": 0.12,
+        "edema": 27.29,
+        "cavity": 0.29,
+        "healthy": 1396.85
+      }
+    },
+    {
+      "case": "BraTS-GLI-02144-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 3.59,
+        "necrotic": 0.0,
+        "edema": 47.89,
+        "cavity": 1.69,
+        "healthy": 1454.69
+      }
+    },
+    {
+      "case": "BraTS-GLI-02145-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.99,
+        "necrotic": 0.0,
+        "edema": 22.71,
+        "cavity": 1.21,
+        "healthy": 1383.92
+      }
+    },
+    {
+      "case": "BraTS-GLI-02146-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.39,
+        "necrotic": 0.0,
+        "edema": 14.97,
+        "cavity": 0.0,
+        "healthy": 1424.06
+      }
+    },
+    {
+      "case": "BraTS-GLI-02147-100",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 9.14,
+        "necrotic": 4.35,
+        "edema": 29.94,
+        "cavity": 0.0,
+        "healthy": 1285.33
+      }
+    },
+    {
+      "case": "BraTS-GLI-02149-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.14,
+        "necrotic": 0.0,
+        "edema": 13.21,
+        "cavity": 5.46,
+        "healthy": 1100.71
+      }
+    },
+    {
+      "case": "BraTS-GLI-02151-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 39.88,
+        "necrotic": 3.82,
+        "edema": 143.48,
+        "cavity": 4.43,
+        "healthy": 1207.35
+      }
+    },
+    {
+      "case": "BraTS-GLI-02152-100",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 11.32,
+        "necrotic": 2.47,
+        "edema": 22.4,
+        "cavity": 6.93,
+        "healthy": 1421.75
+      }
+    },
+    {
+      "case": "BraTS-GLI-02153-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.22,
+        "necrotic": 0.0,
+        "edema": 7.96,
+        "cavity": 12.53,
+        "healthy": 1408.02
+      }
+    },
+    {
+      "case": "BraTS-GLI-02154-100",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 3.23,
+        "necrotic": 0.0,
+        "edema": 60.2,
+        "cavity": 73.87,
+        "healthy": 1437.28
+      }
+    },
+    {
+      "case": "BraTS-GLI-02155-100",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 2.09,
+        "necrotic": 0.09,
+        "edema": 40.66,
+        "cavity": 7.03,
+        "healthy": 1530.8
+      }
+    }
+  ]
+}

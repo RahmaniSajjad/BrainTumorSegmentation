@@ -1,0 +1,92 @@
+{
+  "artifact": "locked_state5_timing_v1",
+  "artifact_identity": {
+    "full_fusion_checkpoint": "/workspace/sajjad/sam_bts/runs/checkpoints/fusion_full_main/fusion_final.pt",
+    "full_fusion_sha256": "a9d3ad70adf7801c54eb6f6b0f39cf2afb7010da2d6e0d9a797645c09b2686a6",
+    "hotfix_lock": "/workspace/sajjad/sam_bts/runs/production/hotfix_center_failed_v1/HOTFIX_LOCK.json",
+    "hotfix_lock_sha256": "ad452338e0b251726ba3c3c797f857f91e128407dd194d25e838f1ce82f8c0d2",
+    "lora_checkpoint": "/workspace/sajjad/sam_bts/runs/checkpoints/lora_main/lora_best.pt",
+    "lora_sha256": "f57b9c73b93fecc99e9fa86e5a6589eaf770b4f0c83a8d60bacc87f51b4b4f7c",
+    "selection_lock": "/workspace/sajjad/sam_bts/runs/metrics/prod_val_selection_lock.json",
+    "selection_lock_sha256": "892de7dcb94312520f4682d34dcc372e01df529d9cdc4317a7d2aec5c9b73ac7"
+  },
+  "case_id": "BraTS2021_00030",
+  "environment": {
+    "cuda": "13.0"
+  },
+  "execution_contract": {
+    "cache_policy": "fresh CaseRunner per repetition; predictor and fusion checkpoint remain resident",
+    "candidate_execution": "shared axial embedding for each central prompt and its six perturbations; independent prompt outputs reset between calls",
+    "cold_warm_definition": "each measured repetition reloads and normalizes the four image volumes; model weights are loaded once before warmup",
+    "hotfix_id": "center_failed_v1",
+    "measured_repetitions": 3,
+    "precision": "runtime default; SAM2 uses its configured inference precision",
+    "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "stability_contract": "online center_failed_v1 repair before learned fusion",
+    "synchronization": "CUDA synchronized at every measurement boundary",
+    "warmup_repetitions": 1
+  },
+  "one_off_model_load_seconds": {
+    "adapted_sam2": 3.0077428929507732,
+    "full_fusion": 0.026298505254089832
+  },
+  "per_repetition": [
+    {
+      "center_failed_hotfix": 8.856039494276047e-05,
+      "fusion_input_and_inference": 11.36046727374196,
+      "load_and_normalize_four_modalities": 0.7147203683853149,
+      "online_center_failed_modalities_repaired": 0,
+      "online_overall_perturbation_failure_rate": 0.0,
+      "operational_failure": false,
+      "postprocess": 0.0745791019871831,
+      "sam_candidates_and_24_perturbations": 164.86963948234916,
+      "total_end_to_end": 177.01949478685856
+    },
+    {
+      "center_failed_hotfix": 8.391588926315308e-05,
+      "fusion_input_and_inference": 11.346805789507926,
+      "load_and_normalize_four_modalities": 0.6975623602047563,
+      "online_center_failed_modalities_repaired": 0,
+      "online_overall_perturbation_failure_rate": 0.0,
+      "operational_failure": false,
+      "postprocess": 0.07287512253969908,
+      "sam_candidates_and_24_perturbations": 164.638346074149,
+      "total_end_to_end": 176.75567326229066
+    },
+    {
+      "center_failed_hotfix": 8.366722613573074e-05,
+      "fusion_input_and_inference": 11.550051586702466,
+      "load_and_normalize_four_modalities": 0.687122461386025,
+      "online_center_failed_modalities_repaired": 0,
+      "online_overall_perturbation_failure_rate": 0.0,
+      "operational_failure": false,
+      "postprocess": 0.07463954389095306,
+      "sam_candidates_and_24_perturbations": 164.7466855077073,
+      "total_end_to_end": 177.05858276691288
+    }
+  ],
+  "point_bank_index": 0,
+  "point_ijk": [
+    96,
+    140,
+    87
+  ],
+  "scope": "one locked validation case, one positive point; repeated online State-5 inference",
+  "seconds_mean": {
+    "center_failed_hotfix": 8.538117011388142e-05,
+    "fusion_input_and_inference": 11.419108216650784,
+    "load_and_normalize_four_modalities": 0.699801729992032,
+    "postprocess": 0.07403125613927841,
+    "sam_candidates_and_24_perturbations": 164.75155702140182,
+    "total_end_to_end": 176.94458360535404
+  },
+  "seconds_std": {
+    "center_failed_hotfix": 2.2503423772329368e-06,
+    "fusion_input_and_inference": 0.09275876834829144,
+    "load_and_normalize_four_modalities": 0.011377527571737999,
+    "postprocess": 0.000817882216862565,
+    "sam_candidates_and_24_perturbations": 0.09448794950844845,
+    "total_end_to_end": 0.13452956511097736
+  },
+  "selected_state": "state5"
+}

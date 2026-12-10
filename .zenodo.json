@@ -1,0 +1,29 @@
+{
+  "title": "single-point-bts: single-point volumetric brain tumour segmentation with an adapted SAM 2.1 foundation model",
+  "description": "<p>Reference implementation and frozen result artifacts for single-point volumetric whole-tumour segmentation from four co-registered MRI sequences (T1, T1ce, T2, FLAIR). SAM 2.1 Hiera Base+ is adapted to MRI with low-rank adaptation, propagates one positive 3D point through axial, coronal and sagittal views, and produces twelve candidate probability volumes. The candidates are combined by equal averaging (State 3), learned hierarchical fusion (State 4) or stability-aware fusion (State 5); a fallback chain over States 5→4→3 is also provided.</p><p>The archive contains the Python implementation, the immutable BraTS 2021 split and point-bank manifests, the per-patient result records behind every reported number, and the scripts that rebuild every table.</p><p>Private clinical data are not included for patient-privacy reasons. BraTS 2021 is available from the RSNA-ASNR-MICCAI challenge after registration.</p>",
+  "creators": [
+    { "name": "Rahmani, Sajjad", "affiliation": "Sharif University of Technology" }
+  ],
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "brain tumour segmentation",
+    "BraTS 2021",
+    "SAM 2.1",
+    "foundation model",
+    "point prompt",
+    "low-rank adaptation",
+    "medical image analysis"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/RahmaniSajjad/BrainTumorSegmentation",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "version": "1.0.0",
+  "publication_date": "2026-12-10"
+}

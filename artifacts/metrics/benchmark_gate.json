@@ -1,0 +1,11 @@
+{
+ "split": "train",
+ "case": "BraTS2021_00000",
+ "n_prompts": 10,
+ "uses_ground_truth": false,
+ "total_seconds": 626.2888815402985,
+ "per_prompt_seconds": 62.628888154029845,
+ "failure_count": 0,
+ "gate": "PASS",
+ "gate_limit_seconds": 720
+}

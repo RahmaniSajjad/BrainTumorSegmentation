@@ -1,0 +1,361 @@
+{
+  "kind": "test10_state_comparison_v1",
+  "part": "1",
+  "records": {
+    "BraTS2021_00066": {
+      "point_ijk": [
+        68,
+        100,
+        77
+      ],
+      "point_bank_index": 8,
+      "point_type": "inner",
+      "subregion": "ED",
+      "seconds": 200.691237449646,
+      "states": {
+        "state3": {
+          "metrics": {
+            "dice": 0.9618350137961268,
+            "iou": 0.9264760674631759,
+            "sensitivity": 0.9634499147595185,
+            "precision": 0.9602255174544331,
+            "volume_rel_err": 0.0033579583613163196,
+            "pred_volume_ml": 38.844,
+            "gt_volume_ml": 38.714,
+            "hd95": 1.0,
+            "nsd": 0.993340782122905,
+            "drift_outside_extent_frac": 0.0,
+            "drift_max_mm": 0.0,
+            "failed": false
+          },
+          "stage06_dice": 0.9619277232701159,
+          "dice_delta_vs_stage06": -9.270947398909435e-05,
+          "failed": false
+        },
+        "state4": {
+          "metrics": {
+            "dice": 0.0,
+            "iou": 0.0,
+            "sensitivity": 0.0,
+            "precision": null,
+            "volume_rel_err": 1.0,
+            "pred_volume_ml": 0.0,
+            "gt_volume_ml": 38.714,
+            "hd95": null,
+            "nsd": null,
+            "drift_outside_extent_frac": null,
+            "drift_max_mm": null,
+            "failed": true
+          },
+          "stage06_dice": 0.0,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": true
+        },
+        "state5": {
+          "metrics": {
+            "dice": 0.0,
+            "iou": 0.0,
+            "sensitivity": 0.0,
+            "precision": null,
+            "volume_rel_err": 1.0,
+            "pred_volume_ml": 0.0,
+            "gt_volume_ml": 38.714,
+            "hd95": null,
+            "nsd": null,
+            "drift_outside_extent_frac": null,
+            "drift_max_mm": null,
+            "failed": true
+          },
+          "stage06_dice": 0.0,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": true
+        }
+      },
+      "runtime_hotfix_changed_modalities": 0
+    },
+    "BraTS2021_00402": {
+      "point_ijk": [
+        104,
+        103,
+        29
+      ],
+      "point_bank_index": 4,
+      "point_type": "boundary",
+      "subregion": "ET",
+      "seconds": 188.69671535491943,
+      "states": {
+        "state3": {
+          "metrics": {
+            "dice": 0.8881823405477878,
+            "iou": 0.7988561190738699,
+            "sensitivity": 0.8517338842118001,
+            "precision": 0.9278897536217555,
+            "volume_rel_err": 0.08207426487112555,
+            "pred_volume_ml": 212.397,
+            "gt_volume_ml": 231.388,
+            "hd95": 5.0990195135927845,
+            "nsd": 0.8311995790950544,
+            "drift_outside_extent_frac": 0.0,
+            "drift_max_mm": 0.0,
+            "failed": false
+          },
+          "stage06_dice": 0.8882079106636683,
+          "dice_delta_vs_stage06": -2.5570115880557687e-05,
+          "failed": false
+        },
+        "state4": {
+          "metrics": {
+            "dice": 0.0,
+            "iou": 0.0,
+            "sensitivity": 0.0,
+            "precision": null,
+            "volume_rel_err": 1.0,
+            "pred_volume_ml": 0.0,
+            "gt_volume_ml": 231.388,
+            "hd95": null,
+            "nsd": null,
+            "drift_outside_extent_frac": null,
+            "drift_max_mm": null,
+            "failed": true
+          },
+          "stage06_dice": 0.0,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": true
+        },
+        "state5": {
+          "metrics": {
+            "dice": 0.0,
+            "iou": 0.0,
+            "sensitivity": 0.0,
+            "precision": null,
+            "volume_rel_err": 1.0,
+            "pred_volume_ml": 0.0,
+            "gt_volume_ml": 231.388,
+            "hd95": null,
+            "nsd": null,
+            "drift_outside_extent_frac": null,
+            "drift_max_mm": null,
+            "failed": true
+          },
+          "stage06_dice": 0.0,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": true
+        }
+      },
+      "runtime_hotfix_changed_modalities": 1
+    },
+    "BraTS2021_00607": {
+      "point_ijk": [
+        128,
+        144,
+        95
+      ],
+      "point_bank_index": 2,
+      "point_type": "boundary",
+      "subregion": "ED",
+      "seconds": 189.30806851387024,
+      "states": {
+        "state3": {
+          "metrics": {
+            "dice": 0.26130370578721607,
+            "iou": 0.150287147132573,
+            "sensitivity": 0.1631112281625845,
+            "precision": 0.6565371024734983,
+            "volume_rel_err": 0.7515582477394435,
+            "pred_volume_ml": 22.64,
+            "gt_volume_ml": 91.128,
+            "hd95": 50.20956084253277,
+            "nsd": 0.3335701063326015,
+            "drift_outside_extent_frac": 0.011219081272084805,
+            "drift_max_mm": 5.0,
+            "failed": false
+          },
+          "stage06_dice": 0.26130370578721607,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": false
+        },
+        "state4": {
+          "metrics": {
+            "dice": 0.2609612179631548,
+            "iou": 0.1500606085722278,
+            "sensitivity": 0.15894126942322886,
+            "precision": 0.7286813905518942,
+            "volume_rel_err": 0.7818782372048109,
+            "pred_volume_ml": 19.877,
+            "gt_volume_ml": 91.128,
+            "hd95": 48.95916665957459,
+            "nsd": 0.38815888838544027,
+            "drift_outside_extent_frac": 0.0029179453639885293,
+            "drift_max_mm": 3.0,
+            "failed": false
+          },
+          "stage06_dice": 0.2609612179631548,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": false
+        },
+        "state5": {
+          "metrics": {
+            "dice": 0.26022304832713755,
+            "iou": 0.14957264957264957,
+            "sensitivity": 0.1574708102888245,
+            "precision": 0.7488779876839579,
+            "volume_rel_err": 0.7897243437801773,
+            "pred_volume_ml": 19.162,
+            "gt_volume_ml": 91.128,
+            "hd95": 50.16971197844373,
+            "nsd": 0.3859771063663416,
+            "drift_outside_extent_frac": 0.0030268239223463105,
+            "drift_max_mm": 3.0,
+            "failed": false
+          },
+          "stage06_dice": 0.26022304832713755,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": false
+        }
+      },
+      "runtime_hotfix_changed_modalities": 0
+    },
+    "BraTS2021_01179": {
+      "point_ijk": [
+        150,
+        88,
+        32
+      ],
+      "point_bank_index": 1,
+      "point_type": "boundary",
+      "subregion": "ED",
+      "seconds": 188.6288754940033,
+      "states": {
+        "state3": {
+          "metrics": {
+            "dice": 0.0,
+            "iou": 0.0,
+            "sensitivity": 0.0,
+            "precision": null,
+            "volume_rel_err": 1.0,
+            "pred_volume_ml": 0.0,
+            "gt_volume_ml": 101.486,
+            "hd95": null,
+            "nsd": null,
+            "drift_outside_extent_frac": null,
+            "drift_max_mm": null,
+            "failed": true
+          },
+          "stage06_dice": 0.0,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": true
+        },
+        "state4": {
+          "metrics": {
+            "dice": 0.0,
+            "iou": 0.0,
+            "sensitivity": 0.0,
+            "precision": null,
+            "volume_rel_err": 1.0,
+            "pred_volume_ml": 0.0,
+            "gt_volume_ml": 101.486,
+            "hd95": null,
+            "nsd": null,
+            "drift_outside_extent_frac": null,
+            "drift_max_mm": null,
+            "failed": true
+          },
+          "stage06_dice": 0.0,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": true
+        },
+        "state5": {
+          "metrics": {
+            "dice": 0.0,
+            "iou": 0.0,
+            "sensitivity": 0.0,
+            "precision": null,
+            "volume_rel_err": 1.0,
+            "pred_volume_ml": 0.0,
+            "gt_volume_ml": 101.486,
+            "hd95": null,
+            "nsd": null,
+            "drift_outside_extent_frac": null,
+            "drift_max_mm": null,
+            "failed": true
+          },
+          "stage06_dice": 0.0,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": true
+        }
+      },
+      "runtime_hotfix_changed_modalities": 0
+    },
+    "BraTS2021_01640": {
+      "point_ijk": [
+        163,
+        120,
+        91
+      ],
+      "point_bank_index": 8,
+      "point_type": "inner",
+      "subregion": "NCR",
+      "seconds": 188.83759188652039,
+      "states": {
+        "state3": {
+          "metrics": {
+            "dice": 0.7095268693564206,
+            "iou": 0.5498191729126265,
+            "sensitivity": 0.5779295906561622,
+            "precision": 0.9187248204589245,
+            "volume_rel_err": 0.37094374965566634,
+            "pred_volume_ml": 11.418000000000001,
+            "gt_volume_ml": 18.151,
+            "hd95": 10.198039027185569,
+            "nsd": 0.6554362104937794,
+            "drift_outside_extent_frac": 0.00017516202487300754,
+            "drift_max_mm": 1.0,
+            "failed": false
+          },
+          "stage06_dice": 0.7095268693564206,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": false
+        },
+        "state4": {
+          "metrics": {
+            "dice": 0.0,
+            "iou": 0.0,
+            "sensitivity": 0.0,
+            "precision": null,
+            "volume_rel_err": 1.0,
+            "pred_volume_ml": 0.0,
+            "gt_volume_ml": 18.151,
+            "hd95": null,
+            "nsd": null,
+            "drift_outside_extent_frac": null,
+            "drift_max_mm": null,
+            "failed": true
+          },
+          "stage06_dice": 0.0,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": true
+        },
+        "state5": {
+          "metrics": {
+            "dice": 0.7231013705886248,
+            "iou": 0.5662950479647394,
+            "sensitivity": 0.6016748388518539,
+            "precision": 0.905931148900871,
+            "volume_rel_err": 0.33584926450333313,
+            "pred_volume_ml": 12.055,
+            "gt_volume_ml": 18.151,
+            "hd95": 8.306623862918075,
+            "nsd": 0.6724241513968159,
+            "drift_outside_extent_frac": 0.002903359601824969,
+            "drift_max_mm": 2.0,
+            "failed": false
+          },
+          "stage06_dice": 0.7231013705886248,
+          "dice_delta_vs_stage06": 0.0,
+          "failed": false
+        }
+      },
+      "runtime_hotfix_changed_modalities": 0
+    }
+  }
+}

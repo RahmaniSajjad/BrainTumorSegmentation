@@ -1,0 +1,48 @@
+{
+  "source_sha256": "02bc156e064a0c98bd05bb8d4f01af6ff0156807d29e36db3924efee9c1347af",
+  "sam21_local_source": {
+    "path": "/workspace/sajjad/sam_bts/env/sam2_repo",
+    "source_tree_sha256": "d93664d763bde7e2115a555baaba58c7f6762ebbbbad220c4d20e7d13e414071",
+    "n_source_files": 103,
+    "git_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4"
+  },
+  "python": "3.10.12",
+  "torch": "2.14.0+cu130",
+  "numpy": "2.2.6",
+  "nibabel": "5.4.2",
+  "scipy": "1.15.3",
+  "cuda": "13.0",
+  "gpu_names": [],
+  "sam21_config": "configs/sam2.1/sam2.1_hiera_b+.yaml",
+  "sam21_base_checkpoint": "/workspace/sajjad/downloads/sam2/sam2.1_hiera_base_plus.pt",
+  "sam21_base_checkpoint_sha256": "a2345aede8715ab1d5d31b4a509fb160c5a4af1970f199d9054ccfb746c004c5",
+  "args": {
+    "kind": "test",
+    "parts": [
+      "runs/metrics/prod_test_part0.json",
+      "runs/metrics/prod_test_part1.json",
+      "runs/metrics/prod_test_part2.json",
+      "runs/metrics/prod_test_part3.json"
+    ],
+    "tag": "prod_test",
+    "selection_lock": "runs/metrics/prod_val_selection_lock.json",
+    "bootstrap": 10000,
+    "compare_with": null,
+    "paired_reference": [
+      "state2=runs/metrics/prod_test_state2_all_records.json",
+      "state3=runs/metrics/prod_test_state3_all_records.json",
+      "state4=runs/metrics/prod_test_state4_all_records.json"
+    ],
+    "method_state": "state5"
+  },
+  "records_sha256": "885b4848f38e3a19a0baf40ca79ee93402100f46bca561e6375cddaecd4253fc",
+  "summary_sha256": "490d560b2431a070b375e09a9b168f9fa9d5b6e6751f8b4e760bc56ca97252b7",
+  "run_signature": "ce8e3d02444df1e301502eb5143f52db004add1beb4ef8cde2aba86ec3a50b13",
+  "center_failed_runtime_hotfix": {
+    "hotfix_id": "center_failed_v1",
+    "rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+    "hotfix_lock_sha256": "ad452338e0b251726ba3c3c797f857f91e128407dd194d25e838f1ce82f8c0d2",
+    "runtime_adapter_sha256": "f3d2e9e9ac4f8715b6f6c827dcffa51abe00308b5db2175036ccef42231327bf",
+    "sitecustomize_sha256": "3880e0cefc70b4ea14e33f61426b9a0cd1c5bf846653a0b1e19dc818b6eeb7b6"
+  }
+}

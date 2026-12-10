@@ -1,0 +1,37 @@
+{
+ "locked_at_utc": "2026-09-24T03:53:27.058319+00:00",
+ "selected_state": "state5",
+ "selected_validation_patient_mean_dice": 0.8797749758228455,
+ "selected_validation_patient_mean_hd95_successful": 5.310187819549692,
+ "checkpoints": {
+  "lora": {
+   "path": "/workspace/sajjad/sam_bts/runs/checkpoints/lora_main/lora_best.pt",
+   "sha256": "f57b9c73b93fecc99e9fa86e5a6589eaf770b4f0c83a8d60bacc87f51b4b4f7c"
+  },
+  "fusion_full": {
+   "path": "/workspace/sajjad/sam_bts/runs/checkpoints/fusion_full_main/fusion_final.pt",
+   "sha256": "a9d3ad70adf7801c54eb6f6b0f39cf2afb7010da2d6e0d9a797645c09b2686a6"
+  }
+ },
+ "all_checkpoint_hashes": {
+  "lora": "f57b9c73b93fecc99e9fa86e5a6589eaf770b4f0c83a8d60bacc87f51b4b4f7c",
+  "fusion_basic": "c771998040adebf0717d44d03ba7401b5cd2f57e086296e80a70deb3b11e20ba",
+  "fusion_full": "a9d3ad70adf7801c54eb6f6b0f39cf2afb7010da2d6e0d9a797645c09b2686a6",
+  "combined": "6f58a2b28febb0e18a7d03f36926ea4cf71753096f96ca3b32d3cc3a05a13c0a"
+ },
+ "threshold": 0.5,
+ "postprocess": "26-connected component containing prompt",
+ "manifest_sha256": "52e716795d2bd6ef098262d673ed522647e1f2f68478d10354544e547af01eee",
+ "points_sha256": "3b51df026e3b350a81632f7a21896602b270ae3f26047e3f6bdfd597427a6df4",
+ "test_points_sha256": "d46c0a91e0ecc89a9f734cb9b9548358ab34668655bb69e67a30928c692bba29",
+ "frozen_result_sha256": {
+  "/workspace/sajjad/sam_bts/runs/metrics/prod_frozen_val_part0_val.json": "0e445f96e6a2edf64e551780d4b94b196327999455cea350557ff8c951b8af49",
+  "/workspace/sajjad/sam_bts/runs/metrics/prod_frozen_val_part1_val.json": "56f54bcb46456c39803f6431674f222c59b8d41ad1c5cc8c04f035d3a7454145",
+  "/workspace/sajjad/sam_bts/runs/metrics/prod_frozen_val_part2_val.json": "fdd387df2f36f4b1280bb57121afc22a37174f4f9ca942ab34016275de437c3a",
+  "/workspace/sajjad/sam_bts/runs/metrics/prod_frozen_val_part3_val.json": "537db7a00533d41f8397c30d9a52b1c9844bfebad18445941f405ffb6ed736ae"
+ },
+ "records_sha256": "5eb39051324ba9e84d89b5f8e68d0e24111ba0e7e97f062216c4a8d5c5286a6d",
+ "summary_sha256": "89325bf5dbed511d0f75b02aca9e8bd35a25ffc55a1144fd7d3bd2746d976f57",
+ "test_results_seen": false,
+ "note": "This lock must be created before the first test-set inference."
+}

@@ -1,0 +1,46 @@
+# Third-party notices
+
+This repository contains or depends on the following third-party components.
+Their licences apply to those components; nothing here changes them.
+
+## SAM 2 / SAM 2.1
+
+- Project: <https://github.com/facebookresearch/sam2>
+- Copyright: Meta Platforms, Inc. and affiliates
+- Licence: Apache License 2.0
+- The pinned source bundle used for the reported results is
+  `third_party/sam2_local_source_v1.zip` (commit
+  `2b90b9f5ceec907a1c18123530e92e794ad901a4`, SHA-256 recorded in
+  `artifacts/production/source_lock.json`).
+- Checkpoint: `sam2.1_hiera_base_plus.pt`, distributed by Meta under the SAM 2
+  licence. The checkpoint is **not** included in this repository; see
+  `docs/REPRODUCIBILITY.md`.
+
+## BraTS 2021
+
+- Project: RSNA-ASNR-MICCAI Brain Tumor Segmentation Challenge 2021
+- Data: <https://www.synapse.org/Synapse:syn25829067>
+- The BraTS 2021 data are **not** redistributed in this repository. They are
+  available to registered users under the challenge data-use terms. Derived
+  per-patient metrics and masks are provided only where the challenge terms
+  allow it; raw NIfTI volumes are never committed.
+
+## HD-BET
+
+- Project: <https://github.com/MIC-DKFZ/HD-BET>
+- Licence: Apache License 2.0
+- Used for brain extraction in the private-case preprocessing pipeline.
+
+## nnU-Net
+
+- Project: <https://github.com/MIC-DKFZ/nnUNet>
+- Licence: Apache License 2.0
+- Pulled in by HD-BET.
+
+## Python dependencies
+
+The packages in `requirements/` keep their own licences. The most important
+ones are PyTorch (BSD-3-Clause), NumPy (BSD-3-Clause), SciPy (BSD-3-Clause),
+scikit-image (BSD-3-Clause), scikit-learn (BSD-3-Clause), SimpleITK
+(Apache-2.0), nibabel (MIT), pydicom (MIT), Hydra (MIT), timm (Apache-2.0) and
+Matplotlib (PSF-based).

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, data or the accompanying results, please cite it as below."
+title: "single-point-bts: single-point volumetric brain tumour segmentation with an adapted SAM 2.1 foundation model"
+abstract: >-
+  Reference implementation and frozen result artifacts for single-point
+  volumetric whole-tumour
+  segmentation from four co-registered MRI sequences (T1, T1ce, T2, FLAIR).
+  A single positive 3D point is propagated through three views with SAM 2.1,
+  adapted to MRI with low-rank adaptation; twelve candidate volumes are fused
+  hierarchically, optionally using stability under controlled ±2 mm prompt
+  shifts.
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+license-url: "https://opensource.org/licenses/MIT"
+repository-code: "https://github.com/RahmaniSajjad/BrainTumorSegmentation"
+keywords:
+  - brain tumour segmentation
+  - BraTS 2021
+  - SAM 2.1
+  - foundation model
+  - point prompt
+  - low-rank adaptation
+  - medical image analysis
+authors:
+  - family-names: Rahmani
+    given-names: Sajjad
+    affiliation: "Department of Computer Engineering, Sharif University of Technology, Tehran, Iran"
+    email: rahmani.sajjad.dev@gmail.com

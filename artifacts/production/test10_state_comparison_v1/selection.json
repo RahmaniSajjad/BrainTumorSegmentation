@@ -1,0 +1,23 @@
+{
+  "kind": "test10_state_comparison_v1",
+  "selection_rule": "10 smallest SHA256(test10_state_comparison_v1|case) from locked test split; independent of metrics",
+  "n_cases": 10,
+  "cases": [
+    "BraTS2021_01007",
+    "BraTS2021_00740",
+    "BraTS2021_01359",
+    "BraTS2021_00085",
+    "BraTS2021_01444",
+    "BraTS2021_00390",
+    "BraTS2021_00309",
+    "BraTS2021_01556",
+    "BraTS2021_00628",
+    "BraTS2021_01078"
+  ],
+  "states": [
+    "state3",
+    "state4",
+    "state5"
+  ],
+  "gt": "WT connected component containing the locked main positive point"
+}

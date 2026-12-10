@@ -1,0 +1,28 @@
+{
+  "kind": "low_dice_state45_visuals_v1",
+  "selection_rule": "union of locked Stage-06 test cases with State 4 Dice < 0.30 or State 5 Dice < 0.30",
+  "threshold_dice_strictly_less_than": 0.3,
+  "n_cases": 14,
+  "cases": [
+    "BraTS2021_00044",
+    "BraTS2021_00066",
+    "BraTS2021_00117",
+    "BraTS2021_00336",
+    "BraTS2021_00402",
+    "BraTS2021_00537",
+    "BraTS2021_00542",
+    "BraTS2021_00607",
+    "BraTS2021_00805",
+    "BraTS2021_00840",
+    "BraTS2021_01179",
+    "BraTS2021_01405",
+    "BraTS2021_01448",
+    "BraTS2021_01640"
+  ],
+  "states": [
+    "state3",
+    "state4",
+    "state5"
+  ],
+  "gt": "WT connected component containing the locked main positive point"
+}

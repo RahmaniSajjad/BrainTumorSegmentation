@@ -1,0 +1,837 @@
+{
+  "eligible": [
+    "BraTS2021_00002",
+    "BraTS2021_00003",
+    "BraTS2021_00005",
+    "BraTS2021_00006",
+    "BraTS2021_00016",
+    "BraTS2021_00030",
+    "BraTS2021_00031",
+    "BraTS2021_00032",
+    "BraTS2021_00036",
+    "BraTS2021_00043",
+    "BraTS2021_00048",
+    "BraTS2021_00049",
+    "BraTS2021_00051",
+    "BraTS2021_00052",
+    "BraTS2021_00053",
+    "BraTS2021_00056",
+    "BraTS2021_00059",
+    "BraTS2021_00060",
+    "BraTS2021_00064",
+    "BraTS2021_00068",
+    "BraTS2021_00070",
+    "BraTS2021_00074",
+    "BraTS2021_00077",
+    "BraTS2021_00087",
+    "BraTS2021_00088",
+    "BraTS2021_00094",
+    "BraTS2021_00095",
+    "BraTS2021_00096",
+    "BraTS2021_00100",
+    "BraTS2021_00101",
+    "BraTS2021_00103",
+    "BraTS2021_00106",
+    "BraTS2021_00107",
+    "BraTS2021_00109",
+    "BraTS2021_00112",
+    "BraTS2021_00116",
+    "BraTS2021_00117",
+    "BraTS2021_00118",
+    "BraTS2021_00123",
+    "BraTS2021_00126",
+    "BraTS2021_00127",
+    "BraTS2021_00128",
+    "BraTS2021_00130",
+    "BraTS2021_00131",
+    "BraTS2021_00132",
+    "BraTS2021_00137",
+    "BraTS2021_00138",
+    "BraTS2021_00143",
+    "BraTS2021_00146",
+    "BraTS2021_00147",
+    "BraTS2021_00150"
+  ],
+  "skipped": [
+    {
+      "case": "BraTS2021_00000",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 32.73,
+        "necrotic": 11.74,
+        "edema": 12.84,
+        "cavity": 0.0,
+        "healthy": 1370.9
+      }
+    },
+    {
+      "case": "BraTS2021_00008",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.31,
+        "necrotic": 0.02,
+        "edema": 18.14,
+        "cavity": 0.0,
+        "healthy": 1389.13
+      }
+    },
+    {
+      "case": "BraTS2021_00009",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.48,
+        "necrotic": 0.39,
+        "edema": 25.59,
+        "cavity": 0.0,
+        "healthy": 1346.48
+      }
+    },
+    {
+      "case": "BraTS2021_00011",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 9.35,
+        "necrotic": 0.02,
+        "edema": 60.81,
+        "cavity": 0.0,
+        "healthy": 1306.84
+      }
+    },
+    {
+      "case": "BraTS2021_00012",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 0.22,
+        "necrotic": 171.72,
+        "edema": 91.86,
+        "cavity": 0.0,
+        "healthy": 1240.24
+      }
+    },
+    {
+      "case": "BraTS2021_00014",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 2.56,
+        "necrotic": 0.0,
+        "edema": 35.8,
+        "cavity": 0.0,
+        "healthy": 1338.54
+      }
+    },
+    {
+      "case": "BraTS2021_00017",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.73,
+        "necrotic": 0.08,
+        "edema": 97.58,
+        "cavity": 0.0,
+        "healthy": 1408.14
+      }
+    },
+    {
+      "case": "BraTS2021_00018",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 64.58,
+        "necrotic": 30.01,
+        "edema": 65.62,
+        "cavity": 0.0,
+        "healthy": 1224.18
+      }
+    },
+    {
+      "case": "BraTS2021_00019",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 10.38,
+        "necrotic": 1.6,
+        "edema": 131.02,
+        "cavity": 0.0,
+        "healthy": 1370.24
+      }
+    },
+    {
+      "case": "BraTS2021_00020",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 20.41,
+        "necrotic": 11.64,
+        "edema": 27.87,
+        "cavity": 0.0,
+        "healthy": 1463.68
+      }
+    },
+    {
+      "case": "BraTS2021_00021",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 6.77,
+        "necrotic": 0.87,
+        "edema": 81.62,
+        "cavity": 0.0,
+        "healthy": 1252.81
+      }
+    },
+    {
+      "case": "BraTS2021_00022",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 47.86,
+        "necrotic": 17.46,
+        "edema": 47.63,
+        "cavity": 0.0,
+        "healthy": 1128.37
+      }
+    },
+    {
+      "case": "BraTS2021_00024",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 5.68,
+        "necrotic": 0.24,
+        "edema": 95.53,
+        "cavity": 0.0,
+        "healthy": 1490.35
+      }
+    },
+    {
+      "case": "BraTS2021_00025",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 5.15,
+        "necrotic": 0.3,
+        "edema": 25.11,
+        "cavity": 0.0,
+        "healthy": 1550.67
+      }
+    },
+    {
+      "case": "BraTS2021_00026",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 30.97,
+        "necrotic": 2.64,
+        "edema": 37.95,
+        "cavity": 0.0,
+        "healthy": 1593.78
+      }
+    },
+    {
+      "case": "BraTS2021_00028",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 13.66,
+        "necrotic": 0.87,
+        "edema": 6.72,
+        "cavity": 0.0,
+        "healthy": 1323.17
+      }
+    },
+    {
+      "case": "BraTS2021_00033",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 3.82,
+        "necrotic": 0.0,
+        "edema": 159.99,
+        "cavity": 0.0,
+        "healthy": 1250.62
+      }
+    },
+    {
+      "case": "BraTS2021_00035",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 8.78,
+        "necrotic": 5.0,
+        "edema": 24.25,
+        "cavity": 0.0,
+        "healthy": 1217.62
+      }
+    },
+    {
+      "case": "BraTS2021_00044",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 4.83,
+        "necrotic": 0.6,
+        "edema": 11.2,
+        "cavity": 0.0,
+        "healthy": 1399.89
+      }
+    },
+    {
+      "case": "BraTS2021_00045",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 7.86,
+        "necrotic": 3.34,
+        "edema": 22.99,
+        "cavity": 0.0,
+        "healthy": 1638.33
+      }
+    },
+    {
+      "case": "BraTS2021_00046",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 6.84,
+        "necrotic": 0.77,
+        "edema": 26.18,
+        "cavity": 0.0,
+        "healthy": 1259.78
+      }
+    },
+    {
+      "case": "BraTS2021_00054",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 55.84,
+        "necrotic": 33.62,
+        "edema": 11.03,
+        "cavity": 0.0,
+        "healthy": 1137.69
+      }
+    },
+    {
+      "case": "BraTS2021_00058",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 8.0,
+        "necrotic": 2.66,
+        "edema": 16.75,
+        "cavity": 0.0,
+        "healthy": 1265.69
+      }
+    },
+    {
+      "case": "BraTS2021_00061",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 5.57,
+        "necrotic": 3.74,
+        "edema": 10.16,
+        "cavity": 0.0,
+        "healthy": 1591.41
+      }
+    },
+    {
+      "case": "BraTS2021_00062",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 6.05,
+        "necrotic": 0.24,
+        "edema": 118.02,
+        "cavity": 0.0,
+        "healthy": 1284.78
+      }
+    },
+    {
+      "case": "BraTS2021_00063",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 9.9,
+        "necrotic": 0.82,
+        "edema": 14.02,
+        "cavity": 0.0,
+        "healthy": 1667.46
+      }
+    },
+    {
+      "case": "BraTS2021_00066",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 5.67,
+        "necrotic": 1.87,
+        "edema": 31.18,
+        "cavity": 0.0,
+        "healthy": 1357.47
+      }
+    },
+    {
+      "case": "BraTS2021_00071",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 33.78,
+        "necrotic": 13.27,
+        "edema": 44.95,
+        "cavity": 0.0,
+        "healthy": 1512.28
+      }
+    },
+    {
+      "case": "BraTS2021_00072",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 33.42,
+        "necrotic": 16.35,
+        "edema": 24.53,
+        "cavity": 0.0,
+        "healthy": 1547.66
+      }
+    },
+    {
+      "case": "BraTS2021_00078",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 18.86,
+        "necrotic": 8.12,
+        "edema": 41.12,
+        "cavity": 0.0,
+        "healthy": 1438.66
+      }
+    },
+    {
+      "case": "BraTS2021_00081",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 27.23,
+        "necrotic": 0.51,
+        "edema": 52.06,
+        "cavity": 0.0,
+        "healthy": 1179.25
+      }
+    },
+    {
+      "case": "BraTS2021_00084",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 26.03,
+        "necrotic": 2.12,
+        "edema": 38.92,
+        "cavity": 0.0,
+        "healthy": 1152.84
+      }
+    },
+    {
+      "case": "BraTS2021_00085",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion",
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.13,
+        "necrotic": 0.75,
+        "edema": 75.53,
+        "cavity": 0.0,
+        "healthy": 1483.88
+      }
+    },
+    {
+      "case": "BraTS2021_00089",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 18.86,
+        "necrotic": 2.15,
+        "edema": 14.09,
+        "cavity": 0.0,
+        "healthy": 1272.4
+      }
+    },
+    {
+      "case": "BraTS2021_00090",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 7.82,
+        "necrotic": 1.23,
+        "edema": 88.58,
+        "cavity": 0.0,
+        "healthy": 1318.1
+      }
+    },
+    {
+      "case": "BraTS2021_00097",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 15.67,
+        "necrotic": 7.59,
+        "edema": 18.65,
+        "cavity": 0.0,
+        "healthy": 1352.83
+      }
+    },
+    {
+      "case": "BraTS2021_00098",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 39.21,
+        "necrotic": 13.26,
+        "edema": 13.7,
+        "cavity": 0.0,
+        "healthy": 1267.58
+      }
+    },
+    {
+      "case": "BraTS2021_00099",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 10.11,
+        "necrotic": 8.46,
+        "edema": 65.38,
+        "cavity": 0.0,
+        "healthy": 1157.54
+      }
+    },
+    {
+      "case": "BraTS2021_00102",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.04,
+        "necrotic": 0.2,
+        "edema": 11.71,
+        "cavity": 0.0,
+        "healthy": 1472.85
+      }
+    },
+    {
+      "case": "BraTS2021_00104",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 29.52,
+        "necrotic": 6.32,
+        "edema": 39.15,
+        "cavity": 0.0,
+        "healthy": 1278.39
+      }
+    },
+    {
+      "case": "BraTS2021_00105",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 36.51,
+        "necrotic": 30.89,
+        "edema": 98.75,
+        "cavity": 0.0,
+        "healthy": 1122.81
+      }
+    },
+    {
+      "case": "BraTS2021_00108",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 3.22,
+        "necrotic": 0.05,
+        "edema": 70.53,
+        "cavity": 0.0,
+        "healthy": 1377.58
+      }
+    },
+    {
+      "case": "BraTS2021_00110",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 15.09,
+        "necrotic": 0.57,
+        "edema": 75.08,
+        "cavity": 0.0,
+        "healthy": 1043.78
+      }
+    },
+    {
+      "case": "BraTS2021_00111",
+      "reasons": [
+        "tumor_core: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 5.9,
+        "necrotic": 31.61,
+        "edema": 131.24,
+        "cavity": 0.0,
+        "healthy": 1218.98
+      }
+    },
+    {
+      "case": "BraTS2021_00113",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 1.66,
+        "necrotic": 0.38,
+        "edema": 36.27,
+        "cavity": 0.0,
+        "healthy": 1360.65
+      }
+    },
+    {
+      "case": "BraTS2021_00115",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 31.53,
+        "necrotic": 19.92,
+        "edema": 33.39,
+        "cavity": 0.0,
+        "healthy": 1247.0
+      }
+    },
+    {
+      "case": "BraTS2021_00120",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 39.51,
+        "necrotic": 17.11,
+        "edema": 34.94,
+        "cavity": 0.0,
+        "healthy": 1115.62
+      }
+    },
+    {
+      "case": "BraTS2021_00121",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 17.94,
+        "necrotic": 0.74,
+        "edema": 48.14,
+        "cavity": 0.0,
+        "healthy": 1099.38
+      }
+    },
+    {
+      "case": "BraTS2021_00122",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 14.7,
+        "necrotic": 11.69,
+        "edema": 17.49,
+        "cavity": 0.0,
+        "healthy": 1310.56
+      }
+    },
+    {
+      "case": "BraTS2021_00124",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 39.01,
+        "necrotic": 76.83,
+        "edema": 60.22,
+        "cavity": 0.0,
+        "healthy": 1238.41
+      }
+    },
+    {
+      "case": "BraTS2021_00133",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 18.88,
+        "necrotic": 11.78,
+        "edema": 49.55,
+        "cavity": 0.0,
+        "healthy": 1279.81
+      }
+    },
+    {
+      "case": "BraTS2021_00134",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 11.99,
+        "necrotic": 97.83,
+        "edema": 47.93,
+        "cavity": 0.0,
+        "healthy": 1363.53
+      }
+    },
+    {
+      "case": "BraTS2021_00136",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 15.11,
+        "necrotic": 4.16,
+        "edema": 37.9,
+        "cavity": 0.0,
+        "healthy": 1328.46
+      }
+    },
+    {
+      "case": "BraTS2021_00139",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 17.28,
+        "necrotic": 8.97,
+        "edema": 54.52,
+        "cavity": 0.0,
+        "healthy": 1110.2
+      }
+    },
+    {
+      "case": "BraTS2021_00140",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 2.64,
+        "necrotic": 0.06,
+        "edema": 14.05,
+        "cavity": 0.0,
+        "healthy": 1390.12
+      }
+    },
+    {
+      "case": "BraTS2021_00142",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 31.25,
+        "necrotic": 18.79,
+        "edema": 38.61,
+        "cavity": 0.0,
+        "healthy": 1369.41
+      }
+    },
+    {
+      "case": "BraTS2021_00144",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 19.46,
+        "necrotic": 24.73,
+        "edema": 20.16,
+        "cavity": 0.0,
+        "healthy": 1306.23
+      }
+    },
+    {
+      "case": "BraTS2021_00148",
+      "reasons": [
+        "necrosis: needs 1 point(s) but the region has 0 voxel(s) left after 3.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 20.16,
+        "necrotic": 1.59,
+        "edema": 37.07,
+        "cavity": 0.0,
+        "healthy": 1370.96
+      }
+    },
+    {
+      "case": "BraTS2021_00149",
+      "reasons": [
+        "MRS edema box: no edema survives 15.0 mm erosion"
+      ],
+      "counts_mL": {
+        "enhancing": 4.36,
+        "necrotic": 4.35,
+        "edema": 15.72,
+        "cavity": 0.0,
+        "healthy": 1255.23
+      }
+    }
+  ],
+  "first": {
+    "MRS edema box": 31,
+    "tumor_core": 5,
+    "necrosis": 23
+  },
+  "all": {
+    "MRS edema box": 31,
+    "tumor_core": 5,
+    "necrosis": 25
+  },
+  "n": 110
+}

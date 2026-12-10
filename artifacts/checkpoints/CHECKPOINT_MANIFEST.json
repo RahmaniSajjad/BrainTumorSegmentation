@@ -1,0 +1,82 @@
+{
+  "kind": "checkpoint_manifest_v1",
+  "note": "Weights are not stored in Git. This manifest lets scripts/fetch_checkpoints.sh verify a release archive. Paths are relative to a checkout root; the code looks in checkpoints/ by default (override with SAM21_CKPT / BTS_CHECKPOINT_ROOT).",
+  "base_model": {
+    "name": "SAM 2.1 Hiera Base+",
+    "file": "sam2.1_hiera_base_plus.pt",
+    "sha256": "a2345aede8715ab1d5d31b4a509fb160c5a4af1970f199d9054ccfb746c004c5",
+    "source": "facebookresearch/sam2",
+    "required": true
+  },
+  "adapted_sam": {
+    "file": "lora_main/lora_best.pt",
+    "bytes": 325724210,
+    "sha256": "f57b9c73b93fecc99e9fa86e5a6589eaf770b4f0c83a8d60bacc87f51b4b4f7c",
+    "selected_epoch": 7,
+    "role": "adapted SAM 2.1 used to generate the twelve candidates",
+    "required": true
+  },
+  "resume_states": [
+    {
+      "file": "lora_main/lora_auto.pt",
+      "bytes": 422494557,
+      "sha256": "4405cfe4b59d21acd622cce5555eb28eb2133863e7a56fc03dc3cf0d984c56cb",
+      "role": "optimiser + history, for resuming LoRA training",
+      "required": false
+    }
+  ],
+  "fusion_state4": {
+    "file": "fusion_basic_main/fusion_final.pt",
+    "bytes": 4420587,
+    "sha256": "c771998040adebf0717d44d03ba7401b5cd2f57e086296e80a70deb3b11e20ba",
+    "selected_epoch": 7,
+    "role": "State 4 (learned fusion without stability)",
+    "required": true
+  },
+  "fusion_state5": {
+    "file": "fusion_full_main/fusion_final.pt",
+    "bytes": 4420587,
+    "sha256": "a9d3ad70adf7801c54eb6f6b0f39cf2afb7010da2d6e0d9a797645c09b2686a6",
+    "selected_epoch": 8,
+    "role": "State 5 (stability-aware fusion; full method)",
+    "required": true
+  },
+  "fusion_best_copies": [
+    {
+      "file": "fusion_basic_main/fusion_best.pt",
+      "bytes": 4421883,
+      "sha256": "f7b1311c6c334d94de0d35c97357c895cad625cff0c03a7a779560591a592f38",
+      "required": false
+    },
+    {
+      "file": "fusion_full_main/fusion_best.pt",
+      "bytes": 4421883,
+      "sha256": "8597ab34919f5bdd031a3c4f6b91c74b22ab83ff8ea6e48819eab60d478b0621",
+      "required": false
+    }
+  ],
+  "fusion_resume_states": [
+    {
+      "file": "fusion_basic_main/fusion_auto.pt",
+      "bytes": 13275697,
+      "sha256": "9548300cbae7cae8d9d75cdf8ecd7316d8121a55810b664e748ec461f9835538",
+      "required": false
+    },
+    {
+      "file": "fusion_full_main/fusion_auto.pt",
+      "bytes": 13275697,
+      "sha256": "9950e14c5428c3bf6bce87e7bb3a06291e6e12b537b27dfc2e425a505db1e570",
+      "required": false
+    }
+  ],
+  "selection_locks": {
+    "validation_selection": {
+      "file": "artifacts/metrics/prod_val_selection_lock.json",
+      "sha256": "892de7dcb94312520f4682d34dcc372e01df529d9cdc4317a7d2aec5c9b73ac7"
+    },
+    "center_failed_hotfix": {
+      "file": "artifacts/production/hotfix_center_failed_v1/HOTFIX_LOCK.json",
+      "sha256": "ad452338e0b251726ba3c3c797f857f91e128407dd194d25e838f1ce82f8c0d2"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+.venv-preproc
+env/sam2_repo
+data
+runs
+checkpoints
+private
+downloads
+__pycache__
+*.pyc
+*.pt
+*.nii.gz

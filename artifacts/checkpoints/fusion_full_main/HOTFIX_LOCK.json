@@ -1,0 +1,52 @@
+{
+  "audit_sha256": "7fe0bd54b0c9e4952ef20b25244571a2008eddfb0241ab2a65a554baa43ae78e",
+  "bundle_sha256_note": "Per-packet SHA-256 values are recorded for all changed packets in audit.json; unchanged packets are immutable symlinks to raw Stage-03 files.",
+  "candidate_artifacts_modified": false,
+  "candidate_roots": {
+    "train": "/workspace/sajjad/sam_bts/runs/candidates/prod_lora_train",
+    "val": "/workspace/sajjad/sam_bts/runs/candidates/prod_lora_val"
+  },
+  "center_failed_modality_cases": 44,
+  "changed_packets": 35,
+  "derived_bundle_assertions": "PASS (packet count, symlink/raw preservation, repair rule, candidate identity, bank_index, ijk, finite/range, audit hash)",
+  "derived_validator_sha256": "72e9748b86ca5ba4042710090ba005ed363660949457f035616b4395d9b25435",
+  "fusion_prefetch_workers": 6,
+  "hotfix_id": "center_failed_v1",
+  "packet_count": 2002,
+  "raw_input_roots": {
+    "train": "/workspace/sajjad/sam_bts/runs/candidates/prod_lora_train_stab",
+    "val": "/workspace/sajjad/sam_bts/runs/candidates/prod_lora_val_stab"
+  },
+  "readme_sha256": "a826af023efc118879ad80feaccaa59f9f779af02969f74f73ae783d3d273bdc",
+  "repair_rule": "if center_failed: relative_volume_changes = clip(old_relative_volume_changes, 0.0, 1.0)",
+  "runtime_adapter_rule": "online make_stability_many outputs are repaired only where diagnostics[modality].center_failed=true; only relative_volume_changes changes via clip(raw, 0.0, 1.0)",
+  "runtime_adapter_sha256": "f3d2e9e9ac4f8715b6f6c827dcffa51abe00308b5db2175036ccef42231327bf",
+  "runtime_adapter_status": "ready; opt-in external runtime adapter is required for State-5 online test, jitter, sensitivity, and private evaluation",
+  "runtime_adapter_test_sha256": "ce17598f13005eeb60b594c87c30d6068a1afa92229a521b1bc160690f5efb2f",
+  "runtime_launchers_sha256": {
+    "run_06_run_locked_test.sh": "78a84aaa2d49deae2ea19c7383f8e0e3d5d519d4ca8528a979dfb20e55832998",
+    "run_07_run_jitter.sh": "9fa1d7b03b36fe5328a7b336a4164c4f74b0d98a8556fc6009be0395eccaf8d1",
+    "run_08_run_sensitivity.sh": "1bde4ab72c98bf3587ad2d998a86ff868b80e2a8b877deeb2d6dcd44e9f03b2c",
+    "run_09_run_private_sub01.sh": "ac9d862da723fe70412af71ce0db3f7be11f751289fc5e076e80ce1be93f84cd",
+    "run_stage04_repaired.sh": "8640a76f41cda9c3c76cd3d383a4d50156af822a7829f750092ec8684e0dab46",
+    "run_stage05_repaired.sh": "1d903bf38e50802e65ffe73b436ab069e6f5fadcff1133bff031d8ae0372c824"
+  },
+  "runtime_sitecustomize_sha256": "3880e0cefc70b4ea14e33f61426b9a0cd1c5bf846653a0b1e19dc818b6eeb7b6",
+  "script_sha256": "277da700575478c0dd6d1f50ba46e88a0af1572475af954e14ce6b83066ebdc7",
+  "source_drift_compatibility": "Scoped to external Stages 04--09; retains data, point, checkpoint, and packet identity checks while allowing Fusion source revisions.",
+  "source_sha256": "1cd93ade7d75d7c42d90a5ef898a26e6dea9dba5f059f3cf03d4b8e13b526845",
+  "source_tree_modified": false,
+  "stage04_launcher_sha256": "8640a76f41cda9c3c76cd3d383a4d50156af822a7829f750092ec8684e0dab46",
+  "stage05_binding_tool_sha256": "109c9ce47639b52e2af72e0ec1ae3bb2842e415ebbcc61a50685412551d0e329",
+  "stage05_freshness_guard_sha256": "f2165716b6789bd2880d291c5d0ddc81de65d13cd74849e11d914ab807d5495f",
+  "stage05_guard_test_sha256": "6d7ac4d2e7cd855f697cccf5ab8f88faf0dce1e641729d28a7a2c3bece2d745b",
+  "stage05_launcher_sha256": "1d903bf38e50802e65ffe73b436ab069e6f5fadcff1133bff031d8ae0372c824",
+  "unchanged_symlinked_packets": 1967,
+  "upstream_raw_artifacts_modified": false,
+  "validation_selection_contract": "Stage 05 fails closed if canonical validation outputs exist; it uses bundle/val and the sidecar verifies Full Fusion training provenance and all four validation-shard provenances.",
+  "stage04_execution_mode": "sequential Basic then Full; resume from verified epoch-1 fusion_auto.pt checkpoints; 9 fixed epochs",
+  "stage04_memory_rationale": "The parallel 6+6-worker run reached the environment memory limit and was OOM-killed. Sequential execution limits one arm at a time; prefetch depth is six workers.",
+  "fusion_epochs": 9,
+  "fusion_stage_schedule": "fixed: stage 1 epochs 1--3; stage 2 epochs 4--6; stage 3 epochs 7--9; validation and model selection occur only in stage 3",
+  "stage04_protocol_change": "Before any Fusion validation or test observation, the fixed epoch budget was changed from 12 to 9. The preserved epoch-1 checkpoint is stage 1 under both schedules; resume begins at epoch 2."
+}

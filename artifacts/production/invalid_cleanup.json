@@ -1,0 +1,9 @@
+{
+  "cleaned_at_utc": "2026-09-20T21:20:26.332234+00:00",
+  "removed": [],
+  "preserved_valid_legacy": [
+    "runs/metrics/historical_classic.json",
+    "runs/manifest",
+    "runs/predictions/sub01_frozen_simple"
+  ]
+}

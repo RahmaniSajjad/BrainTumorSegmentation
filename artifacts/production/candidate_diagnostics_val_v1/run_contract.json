@@ -1,0 +1,14 @@
+{
+  "candidate_root": "/workspace/sajjad/sam_bts/runs/candidates/prod_lora_val",
+  "kind": "validation_12candidate_diagnostics",
+  "n_candidates_per_prompt": 12,
+  "n_cases": 125,
+  "n_prompts_expected": 250,
+  "no_gpu_required": true,
+  "no_sam_inference": true,
+  "read_only_inputs": true,
+  "schema_version": 1,
+  "validation_records": "/workspace/sajjad/sam_bts/runs/metrics/prod_val_all_records.json",
+  "weight_audit": "/workspace/sajjad/sam_bts/runs/production/fusion_weight_audit_val_v1/fusion_weight_audit_val_records.json",
+  "workers": 4
+}

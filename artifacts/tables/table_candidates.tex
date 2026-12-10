@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Independent performance of each of the twelve candidates (adapted model, 125 validation patients, 250 prompts).}
+\label{tab:candidates}
+\scriptsize
+\begin{tabular}{lccccc}
+\toprule
+Candidate & Dice & IoU & HD95 (mm) & NSD & Failure rate \\
+\midrule
+t1/axial & 0.729 & 0.597 & 16.55 & 0.603 & 0.008 \\
+t1/coronal & 0.708 & 0.572 & 23.07 & 0.576 & 0.008 \\
+t1/sagittal & 0.722 & 0.591 & 15.92 & 0.598 & 0.008 \\
+t1ce/axial & 0.746 & 0.623 & 15.05 & 0.644 & 0.004 \\
+t1ce/coronal & 0.734 & 0.609 & 19.80 & 0.629 & 0.004 \\
+t1ce/sagittal & 0.741 & 0.620 & 15.34 & 0.638 & 0.000 \\
+t2/axial & 0.821 & 0.721 & 11.65 & 0.776 & 0.004 \\
+t2/coronal & 0.830 & 0.732 & 11.38 & 0.786 & 0.004 \\
+t2/sagittal & 0.824 & 0.727 & 8.77 & 0.796 & 0.012 \\
+flair/axial & 0.857 & 0.771 & 7.70 & 0.840 & 0.004 \\
+flair/coronal & 0.866 & 0.786 & 7.48 & 0.857 & 0.004 \\
+flair/sagittal & 0.873 & 0.786 & 6.98 & 0.850 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

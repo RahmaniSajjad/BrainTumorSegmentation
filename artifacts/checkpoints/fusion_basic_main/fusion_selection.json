@@ -1,0 +1,2389 @@
+{
+  "selected_epoch": 7,
+  "validation": {
+    "n_cases": 125,
+    "n_prompts": 250,
+    "patient_mean_dice": 0.8749703384577444,
+    "patient_mean_hd95_mm": 9.592920160296094,
+    "n_failure": 3,
+    "per_case": {
+      "BraTS2021_00030": {
+        "dice": 0.9491218765095772,
+        "hd95_mm": 2.23606797749979,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9483208557936007,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9499228972255538,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00031": {
+        "dice": 0.9236513608767751,
+        "hd95_mm": 3.08113883008419,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9244663836691048,
+            "hd95_mm": 3.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9228363380844453,
+            "hd95_mm": 3.1622776601683795,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00033": {
+        "dice": 0.9607064869956545,
+        "hd95_mm": 2.3660254037844384,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9579413478587387,
+            "hd95_mm": 3.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9634716261325703,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00048": {
+        "dice": 0.949062725885556,
+        "hd95_mm": 2.23606797749979,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9491228070175438,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.949002644753568,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00054": {
+        "dice": 0.89354819634565,
+        "hd95_mm": 3.7796327387373423,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8922884218523804,
+            "hd95_mm": 3.3166247903554,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8948079708389195,
+            "hd95_mm": 4.242640687119285,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00112": {
+        "dice": 0.8950736590368273,
+        "hd95_mm": 4.699255818133161,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8822042408781873,
+            "hd95_mm": 5.656854249492381,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9079430771954674,
+            "hd95_mm": 3.7416573867739413,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00124": {
+        "dice": 0.8595425041554836,
+        "hd95_mm": 9.460407056280872,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8633561267200166,
+            "hd95_mm": 9.433981132056603,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8557288815909505,
+            "hd95_mm": 9.486832980505138,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00128": {
+        "dice": 0.9471130768671616,
+        "hd95_mm": 2.23606797749979,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9441300663545228,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9500960873798003,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00183": {
+        "dice": 0.9558434181194443,
+        "hd95_mm": 1.8660254037844386,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9522774528710793,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9594093833678092,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00184": {
+        "dice": 0.9448874631036719,
+        "hd95_mm": 1.8660254037844386,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9440653829484242,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9457095432589194,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00192": {
+        "dice": 0.9488665199067048,
+        "hd95_mm": 1.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9498418055262603,
+            "hd95_mm": 1.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9478912342871493,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00196": {
+        "dice": 0.958436246532131,
+        "hd95_mm": 1.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9573208541128959,
+            "hd95_mm": 1.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9595516389513661,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00231": {
+        "dice": 0.9401743065441919,
+        "hd95_mm": 1.8660254037844386,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9396351575456053,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9407134555427784,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00234": {
+        "dice": 0.870229424843449,
+        "hd95_mm": 6.041381265149109,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8656406238022639,
+            "hd95_mm": 6.082762530298219,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.874818225884634,
+            "hd95_mm": 6.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00235": {
+        "dice": 0.0,
+        "hd95_mm": 373.1286641361127,
+        "n_failure": 2,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.0,
+            "hd95_mm": 373.1286641361127,
+            "failed": true
+          },
+          {
+            "point_index": 1,
+            "dice": 0.0,
+            "hd95_mm": 373.1286641361127,
+            "failed": true
+          }
+        ]
+      },
+      "BraTS2021_00236": {
+        "dice": 0.8949803785700472,
+        "hd95_mm": 10.949890842564631,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8925055021429399,
+            "hd95_mm": 11.423638696625488,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8974552549971544,
+            "hd95_mm": 10.476142988503774,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00242": {
+        "dice": 0.68160253124008,
+        "hd95_mm": 43.51982207150299,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.7174120476319771,
+            "hd95_mm": 42.74517496230578,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.6457930148481829,
+            "hd95_mm": 44.294469180700204,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00247": {
+        "dice": 0.9248801901053758,
+        "hd95_mm": 2.6389584337646843,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.925249959197576,
+            "hd95_mm": 2.449489742783178,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9245104210131757,
+            "hd95_mm": 2.8284271247461903,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00262": {
+        "dice": 0.9365723889816183,
+        "hd95_mm": 1.2071067811865475,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9318250478332383,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9413197301299984,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00269": {
+        "dice": 0.9499633694816232,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.951772647455317,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9481540915079294,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00273": {
+        "dice": 0.9357061889669251,
+        "hd95_mm": 2.23606797749979,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9362330249950797,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9351793529387705,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00314": {
+        "dice": 0.7853387663065361,
+        "hd95_mm": 15.623535752144534,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.7565478746243023,
+            "hd95_mm": 18.918243498351114,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8141296579887698,
+            "hd95_mm": 12.328828005937952,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00320": {
+        "dice": 0.7905886851663744,
+        "hd95_mm": 6.555664084966109,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.7959784099455824,
+            "hd95_mm": 6.708203932499369,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.7851989603871662,
+            "hd95_mm": 6.4031242374328485,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00340": {
+        "dice": 0.7989420004313998,
+        "hd95_mm": 5.5124853351222765,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.7973428580966051,
+            "hd95_mm": 6.782329983125268,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8005411427661945,
+            "hd95_mm": 4.242640687119285,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00373": {
+        "dice": 0.8983779500242841,
+        "hd95_mm": 2.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.902280466412135,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8944754336364331,
+            "hd95_mm": 2.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00387": {
+        "dice": 0.9095345750623092,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9046611615368867,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9144079885877318,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00397": {
+        "dice": 0.9231748730777741,
+        "hd95_mm": 5.561552812808831,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9293741896720741,
+            "hd95_mm": 4.123105625617661,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9169755564834742,
+            "hd95_mm": 7.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00409": {
+        "dice": 0.9352703100959902,
+        "hd95_mm": 2.23606797749979,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.937425386309754,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9331152338822263,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00410": {
+        "dice": 0.8555266905044745,
+        "hd95_mm": 6.298129396112492,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8721639684556662,
+            "hd95_mm": 3.1622776601683795,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8388894125532829,
+            "hd95_mm": 9.433981132056603,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00426": {
+        "dice": 0.9539115633552928,
+        "hd95_mm": 1.5731321849709863,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9566077974008664,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9512153293097193,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00429": {
+        "dice": 0.9064609014623831,
+        "hd95_mm": 2.8058837014757785,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9116889950792161,
+            "hd95_mm": 2.449489742783178,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9012328078455502,
+            "hd95_mm": 3.1622776601683795,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00431": {
+        "dice": 0.8999812557436229,
+        "hd95_mm": 2.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8980051387164757,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9019573727707699,
+            "hd95_mm": 2.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00443": {
+        "dice": 0.9496206557649025,
+        "hd95_mm": 2.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9490526033665005,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9501887081633044,
+            "hd95_mm": 2.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00470": {
+        "dice": 0.9670049100178384,
+        "hd95_mm": 1.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9667318035831753,
+            "hd95_mm": 1.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9672780164525016,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00472": {
+        "dice": 0.8661973858990374,
+        "hd95_mm": 4.539178721633998,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8452908429902295,
+            "hd95_mm": 5.916079783099616,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8871039288078453,
+            "hd95_mm": 3.1622776601683795,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00481": {
+        "dice": 0.9490103269693788,
+        "hd95_mm": 2.53224755112299,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9486372924942025,
+            "hd95_mm": 2.8284271247461903,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9493833614445552,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00488": {
+        "dice": 0.9074874197598843,
+        "hd95_mm": 3.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9112260083183882,
+            "hd95_mm": 3.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9037488312013804,
+            "hd95_mm": 3.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00493": {
+        "dice": 0.3677408387995317,
+        "hd95_mm": 28.899970263374705,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.39527656929770044,
+            "hd95_mm": 27.386127875258307,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.3402051083013629,
+            "hd95_mm": 30.4138126514911,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00512": {
+        "dice": 0.9316591624364786,
+        "hd95_mm": 2.23606797749979,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9325537139349294,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9307646109380279,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00519": {
+        "dice": 0.9401020688427277,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.939114287772433,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9410898499130224,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00547": {
+        "dice": 0.9195356491742925,
+        "hd95_mm": 1.8251407699364424,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9123282425884744,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9267430557601107,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00555": {
+        "dice": 0.7773797003661088,
+        "hd95_mm": 7.549543939705895,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.7785363772135695,
+            "hd95_mm": 7.483314773547883,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.7762230235186481,
+            "hd95_mm": 7.615773105863909,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00620": {
+        "dice": 0.955042402888209,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9553079815054831,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9547768242709348,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00622": {
+        "dice": 0.9113815793195537,
+        "hd95_mm": 3.1462643699419726,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9176435185818436,
+            "hd95_mm": 2.8284271247461903,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9051196400572636,
+            "hd95_mm": 3.4641016151377544,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00625": {
+        "dice": 0.9460861800290423,
+        "hd95_mm": 2.118033988749895,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9512779578898369,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9408944021682477,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00667": {
+        "dice": 0.9567810844763762,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9579521165307668,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9556100524219857,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00690": {
+        "dice": 0.8818991498428227,
+        "hd95_mm": 4.495358041299246,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8994412826568726,
+            "hd95_mm": 3.605551275463989,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8643570170287728,
+            "hd95_mm": 5.385164807134504,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00692": {
+        "dice": 0.943130234861038,
+        "hd95_mm": 2.121320343559643,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9507918811185607,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9354685886035151,
+            "hd95_mm": 2.8284271247461903,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00697": {
+        "dice": 0.5580600707444839,
+        "hd95_mm": 20.07661543540653,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8182198230971206,
+            "hd95_mm": 5.656854249492381,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.2979003183918472,
+            "hd95_mm": 34.49637662132068,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00704": {
+        "dice": 0.9712860043348455,
+        "hd95_mm": 1.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.972293142779448,
+            "hd95_mm": 1.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.970278865890243,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00731": {
+        "dice": 0.6721082199246036,
+        "hd95_mm": 8.801162633521313,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.6643529995042142,
+            "hd95_mm": 8.602325267042627,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.6798634403449928,
+            "hd95_mm": 9.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00735": {
+        "dice": 0.8550146271544283,
+        "hd95_mm": 3.9633576589174195,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8283801408573167,
+            "hd95_mm": 5.477225575051661,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8816491134515398,
+            "hd95_mm": 2.449489742783178,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00750": {
+        "dice": 0.9455947826511266,
+        "hd95_mm": 1.5731321849709863,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9479427549194991,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.943246810382754,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00764": {
+        "dice": 0.22757024624698957,
+        "hd95_mm": 48.22325511708055,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.3984087304787248,
+            "hd95_mm": 38.948684188300895,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.056731762015254296,
+            "hd95_mm": 57.4978260458602,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00768": {
+        "dice": 0.9699004769779498,
+        "hd95_mm": 1.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.970193261439655,
+            "hd95_mm": 1.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9696076925162445,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00830": {
+        "dice": 0.9651930473513901,
+        "hd95_mm": 1.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9625759753668343,
+            "hd95_mm": 1.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9678101193359461,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_00837": {
+        "dice": 0.9335768407303968,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9310411999610402,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9361124814997533,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01000": {
+        "dice": 0.9589600948466198,
+        "hd95_mm": 1.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9579860267465328,
+            "hd95_mm": 1.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9599341629467069,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01001": {
+        "dice": 0.9380574621816359,
+        "hd95_mm": 1.5731321849709863,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.937449402352493,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9386655220107788,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01005": {
+        "dice": 0.9370200625011629,
+        "hd95_mm": 2.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9383429859680491,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9356971390342765,
+            "hd95_mm": 2.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01009": {
+        "dice": 0.9409103457375133,
+        "hd95_mm": 2.118033988749895,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9447909447909448,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9370297466840818,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01012": {
+        "dice": 0.8232367682945665,
+        "hd95_mm": 7.964101615137754,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8137443718037741,
+            "hd95_mm": 9.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8327291647853589,
+            "hd95_mm": 6.928203230275509,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01014": {
+        "dice": 0.9445942438273693,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9456844820817677,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9435040055729711,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01018": {
+        "dice": 0.9671003303575657,
+        "hd95_mm": 1.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9668878161923624,
+            "hd95_mm": 1.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.967312844522769,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01028": {
+        "dice": 0.889809997087579,
+        "hd95_mm": 3.9921490369466133,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8951969129659725,
+            "hd95_mm": 3.7416573867739413,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8844230812091856,
+            "hd95_mm": 4.242640687119285,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01029": {
+        "dice": 0.4853093834882711,
+        "hd95_mm": 187.2714388492429,
+        "n_failure": 1,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.0,
+            "hd95_mm": 373.1286641361127,
+            "failed": true
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9706187669765421,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01049": {
+        "dice": 0.8357242098004884,
+        "hd95_mm": 4.983870251045172,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8357805790275662,
+            "hd95_mm": 4.58257569495584,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8356678405734106,
+            "hd95_mm": 5.385164807134504,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01051": {
+        "dice": 0.9151332278191844,
+        "hd95_mm": 6.464101615137754,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9113173421887508,
+            "hd95_mm": 6.928203230275509,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9189491134496179,
+            "hd95_mm": 6.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01055": {
+        "dice": 0.9399984372103365,
+        "hd95_mm": 1.2071067811865475,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9381830927572252,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9418137816634479,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01064": {
+        "dice": 0.676645228702674,
+        "hd95_mm": 10.298744812239871,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.6104479707906193,
+            "hd95_mm": 13.96424004376894,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.7428424866147286,
+            "hd95_mm": 6.6332495807108,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01072": {
+        "dice": 0.9292023410247786,
+        "hd95_mm": 3.1583123951777,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9277194698147145,
+            "hd95_mm": 3.3166247903554,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9306852122348427,
+            "hd95_mm": 3.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01079": {
+        "dice": 0.9521460144383944,
+        "hd95_mm": 2.118033988749895,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9499341124250096,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9543579164517793,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01085": {
+        "dice": 0.956547038880921,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9559667590027701,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9571273187590718,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01091": {
+        "dice": 0.550327189423006,
+        "hd95_mm": 12.524466569718228,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.6843296109773009,
+            "hd95_mm": 3.7416573867739413,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.41632476786871087,
+            "hd95_mm": 21.307275752662516,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01114": {
+        "dice": 0.8914394024351835,
+        "hd95_mm": 3.3839144678161843,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8937038112756963,
+            "hd95_mm": 3.1622776601683795,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8891749935946708,
+            "hd95_mm": 3.605551275463989,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01149": {
+        "dice": 0.8509687756950736,
+        "hd95_mm": 3.6736043311189652,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8524231906414707,
+            "hd95_mm": 3.7416573867739413,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8495143607486765,
+            "hd95_mm": 3.605551275463989,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01153": {
+        "dice": 0.9573543243186675,
+        "hd95_mm": 1.7320508075688772,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9573371968573307,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9573714517800044,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01167": {
+        "dice": 0.7952028301010703,
+        "hd95_mm": 8.332291507670588,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.7995195884086158,
+            "hd95_mm": 8.06225774829855,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.7908860717935249,
+            "hd95_mm": 8.602325267042627,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01173": {
+        "dice": 0.9335727661596911,
+        "hd95_mm": 2.449489742783178,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9335335752096592,
+            "hd95_mm": 2.449489742783178,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9336119571097229,
+            "hd95_mm": 2.449489742783178,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01174": {
+        "dice": 0.8469330145575396,
+        "hd95_mm": 6.8896358721824225,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.840477608847678,
+            "hd95_mm": 7.0710678118654755,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8533884202674011,
+            "hd95_mm": 6.708203932499369,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01176": {
+        "dice": 0.957846369430877,
+        "hd95_mm": 2.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9563901780785509,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9593025607832032,
+            "hd95_mm": 2.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01178": {
+        "dice": 0.93074299065059,
+        "hd95_mm": 1.9330127018922192,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.931439218996353,
+            "hd95_mm": 1.8660254037844386,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9300467623048269,
+            "hd95_mm": 2.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01193": {
+        "dice": 0.8970803430397623,
+        "hd95_mm": 4.118033988749895,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8622174719436673,
+            "hd95_mm": 6.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9319432141358571,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01200": {
+        "dice": 0.9678461741247623,
+        "hd95_mm": 1.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9669202696851611,
+            "hd95_mm": 1.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9687720785643634,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01219": {
+        "dice": 0.9030685106591332,
+        "hd95_mm": 2.7147459101575624,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8999664552567733,
+            "hd95_mm": 2.8284271247461903,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9061705660614932,
+            "hd95_mm": 2.601064695568934,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01221": {
+        "dice": 0.8977588875187412,
+        "hd95_mm": 4.527355824977709,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8967797645373939,
+            "hd95_mm": 4.58257569495584,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8987380105000885,
+            "hd95_mm": 4.47213595499958,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01240": {
+        "dice": 0.6070651272713958,
+        "hd95_mm": 17.219022332636413,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.60217335626212,
+            "hd95_mm": 17.291616465790582,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.6119568982806717,
+            "hd95_mm": 17.146428199482248,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01246": {
+        "dice": 0.9456868694736102,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.945257306462408,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9461164324848124,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01253": {
+        "dice": 0.8563869274045195,
+        "hd95_mm": 5.77999405267494,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8539170050510052,
+            "hd95_mm": 6.082762530298219,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8588568497580339,
+            "hd95_mm": 5.477225575051661,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01262": {
+        "dice": 0.6875099334760744,
+        "hd95_mm": 35.29788881072483,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.6992299358340659,
+            "hd95_mm": 35.11338762302932,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.6757899311180827,
+            "hd95_mm": 35.482389998420345,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01265": {
+        "dice": 0.9183785886175323,
+        "hd95_mm": 4.453420153353204,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9160002090847316,
+            "hd95_mm": 5.744562646538029,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.920756968150333,
+            "hd95_mm": 3.1622776601683795,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01271": {
+        "dice": 0.9073744606843366,
+        "hd95_mm": 2.914213562373095,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9067243472981178,
+            "hd95_mm": 3.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9080245740705555,
+            "hd95_mm": 2.8284271247461903,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01281": {
+        "dice": 0.9549259288209078,
+        "hd95_mm": 1.8660254037844386,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.952646277133953,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9572055805078625,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01300": {
+        "dice": 0.8253353535797264,
+        "hd95_mm": 5.477225575051661,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8256018523773311,
+            "hd95_mm": 5.477225575051661,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8250688547821218,
+            "hd95_mm": 5.477225575051661,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01309": {
+        "dice": 0.9523708480804886,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9524924797447138,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9522492164162633,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01313": {
+        "dice": 0.9579501767851022,
+        "hd95_mm": 2.118033988749895,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9626998322310497,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9532005213391548,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01367": {
+        "dice": 0.5254850975004092,
+        "hd95_mm": 41.98762315855204,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.24779724972283274,
+            "hd95_mm": 49.4064773081425,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8031729452779856,
+            "hd95_mm": 34.56876900896158,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01408": {
+        "dice": 0.9527123885615485,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9517879148082313,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9536368623148656,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01416": {
+        "dice": 0.9328177469860287,
+        "hd95_mm": 2.8284271247461903,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.932241978449428,
+            "hd95_mm": 2.8284271247461903,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9333935155226294,
+            "hd95_mm": 2.8284271247461903,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01417": {
+        "dice": 0.8623538949178942,
+        "hd95_mm": 3.822821082744905,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.849634619104081,
+            "hd95_mm": 5.196152422706632,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8750731707317073,
+            "hd95_mm": 2.449489742783178,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01418": {
+        "dice": 0.9329721242537672,
+        "hd95_mm": 2.342778860141484,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.932838523288055,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9331057252194792,
+            "hd95_mm": 2.449489742783178,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01426": {
+        "dice": 0.8912249437853528,
+        "hd95_mm": 5.572623681503181,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.895037510419561,
+            "hd95_mm": 3.4641016151377544,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8874123771511446,
+            "hd95_mm": 7.681145747868608,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01427": {
+        "dice": 0.9151722853166578,
+        "hd95_mm": 2.342778860141484,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9182039879500788,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9121405826832368,
+            "hd95_mm": 2.449489742783178,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01440": {
+        "dice": 0.8974215583812397,
+        "hd95_mm": 2.23606797749979,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8953817408846586,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8994613758778209,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01450": {
+        "dice": 0.9069703198724255,
+        "hd95_mm": 2.883057266569289,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9010870093867029,
+            "hd95_mm": 3.3166247903554,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9128536303581479,
+            "hd95_mm": 2.449489742783178,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01451": {
+        "dice": 0.6940962372361906,
+        "hd95_mm": 6.977495149740631,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.6684748591696223,
+            "hd95_mm": 5.830951894845301,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.7197176153027589,
+            "hd95_mm": 8.12403840463596,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01468": {
+        "dice": 0.9318151317610754,
+        "hd95_mm": 2.118033988749895,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9360595810081945,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9275706825139565,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01511": {
+        "dice": 0.7879074727044786,
+        "hd95_mm": 9.7169905660283,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.7963100827518207,
+            "hd95_mm": 9.433981132056603,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.7795048626571366,
+            "hd95_mm": 10.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01524": {
+        "dice": 0.9209707710228723,
+        "hd95_mm": 10.1478150704935,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9193679128475098,
+            "hd95_mm": 10.295630140987,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9225736291982348,
+            "hd95_mm": 10.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01526": {
+        "dice": 0.9418614923494331,
+        "hd95_mm": 1.8660254037844386,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9419484714658011,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9417745132330652,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01550": {
+        "dice": 0.9234158039406835,
+        "hd95_mm": 1.7320508075688772,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9226279954018923,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9242036124794746,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01554": {
+        "dice": 0.960141169433903,
+        "hd95_mm": 2.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.960381296481774,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9599010423860322,
+            "hd95_mm": 2.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01563": {
+        "dice": 0.9516799375886646,
+        "hd95_mm": 1.8660254037844386,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9523308613404863,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.951029013836843,
+            "hd95_mm": 2.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01564": {
+        "dice": 0.9684141666239162,
+        "hd95_mm": 1.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9678152632158701,
+            "hd95_mm": 1.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9690130700319624,
+            "hd95_mm": 1.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01567": {
+        "dice": 0.9047402975534109,
+        "hd95_mm": 6.049509756796392,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.908392635264882,
+            "hd95_mm": 5.0990195135927845,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9010879598419399,
+            "hd95_mm": 7.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01569": {
+        "dice": 0.9623389949986678,
+        "hd95_mm": 1.4142135623730951,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.964368043520238,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9603099464770976,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01597": {
+        "dice": 0.9388890859651349,
+        "hd95_mm": 3.1622776601683795,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9375886583484629,
+            "hd95_mm": 3.1622776601683795,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9401895135818067,
+            "hd95_mm": 3.1622776601683795,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01598": {
+        "dice": 0.855644466444325,
+        "hd95_mm": 6.7525231060378275,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9105039087340605,
+            "hd95_mm": 3.605551275463989,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8007850241545894,
+            "hd95_mm": 9.899494936611665,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01601": {
+        "dice": 0.9451401023500062,
+        "hd95_mm": 1.8660254037844386,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9451221176149542,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9451580870850582,
+            "hd95_mm": 1.7320508075688772,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01624": {
+        "dice": 0.8899098151027713,
+        "hd95_mm": 2.914213562373095,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8941685309470544,
+            "hd95_mm": 2.8284271247461903,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8856510992584884,
+            "hd95_mm": 3.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01644": {
+        "dice": 0.8850302209366002,
+        "hd95_mm": 6.046684369816937,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9010325379609544,
+            "hd95_mm": 5.385164807134504,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.869027903912246,
+            "hd95_mm": 6.708203932499369,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01646": {
+        "dice": 0.8811313335116459,
+        "hd95_mm": 4.352285394528387,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.8857048720526489,
+            "hd95_mm": 3.605551275463989,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.8765577949706428,
+            "hd95_mm": 5.0990195135927845,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01648": {
+        "dice": 0.9438168187118368,
+        "hd95_mm": 2.118033988749895,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9435222618263646,
+            "hd95_mm": 2.23606797749979,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.944111375597309,
+            "hd95_mm": 2.0,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01652": {
+        "dice": 0.9695446935962486,
+        "hd95_mm": 1.2071067811865475,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9704210688013108,
+            "hd95_mm": 1.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9686683183911863,
+            "hd95_mm": 1.4142135623730951,
+            "failed": false
+          }
+        ]
+      },
+      "BraTS2021_01664": {
+        "dice": 0.9687200074421926,
+        "hd95_mm": 2.0,
+        "n_failure": 0,
+        "prompts": [
+          {
+            "point_index": 0,
+            "dice": 0.9695098768935845,
+            "hd95_mm": 2.0,
+            "failed": false
+          },
+          {
+            "point_index": 1,
+            "dice": 0.9679301379908006,
+            "hd95_mm": 2.0,
+            "failed": false
+          }
+        ]
+      }
+    }
+  },
+  "selection_rule": "maximum patient-mean Dice; patient-mean HD95 tie-break",
+  "validation_is_full_split": true
+}
